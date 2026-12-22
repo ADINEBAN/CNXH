@@ -1,0 +1,1043 @@
+{
+  "id": 4,
+  "number": "Chương 4",
+  "shortTitle": "Dân chủ & Nhà nước XHCN",
+  "title": "Dân chủ xã hội chủ nghĩa và nhà nước xã hội chủ nghĩa",
+  "icon": "Scale",
+  "accentColor": "#10B981",
+  "pdfStartPage": 27,
+  "pdfEndPage": 41,
+  "slideRange": "Slide 105 – 163",
+  "description": "Nghiên cứu quan niệm về dân chủ và tiến trình lịch sử của các nền dân chủ; quá trình ra đời, bản chất của nền dân chủ XHCN; sự ra đời, bản chất, chức năng của nhà nước XHCN và mối quan hệ biện chứng giữa chúng; đặc biệt là bản chất nền dân chủ XHCN, 6 đặc điểm Nhà nước pháp quyền XHCN và các định hướng, giải pháp phát huy dân chủ ở Việt Nam hiện nay.",
+  "abbreviations": [
+    {
+      "short": "XHCN",
+      "full": "Xã hội chủ nghĩa",
+      "note": "Dùng trong dân chủ XHCN, nhà nước XHCN, chế độ XHCN"
+    },
+    {
+      "short": "CNXH",
+      "full": "Chủ nghĩa xã hội",
+      "note": "Giai đoạn thấp của hình thái kinh tế – xã hội cộng sản chủ nghĩa"
+    },
+    {
+      "short": "DC",
+      "full": "Dân chủ",
+      "note": "Xuất hiện nhiều trong các sơ đồ và tiêu đề slide (Nền DC chủ nô, Nền DC tư sản, Nền DC XHCN)"
+    },
+    {
+      "short": "NN",
+      "full": "Nhà nước",
+      "note": "Tổ chức quyền lực chính trị đặc biệt của giai cấp thống trị"
+    },
+    {
+      "short": "NNPQ",
+      "full": "Nhà nước pháp quyền",
+      "note": "Kiểu nhà nước đặt Hiến pháp và pháp luật ở vị trí tối thượng"
+    },
+    {
+      "short": "GCCN",
+      "full": "Giai cấp công nhân",
+      "note": "Giai cấp giữ vai trò lãnh đạo và quy định bản chất chính trị của nền DC XHCN, NN XHCN"
+    },
+    {
+      "short": "GCVS",
+      "full": "Giai cấp vô sản",
+      "note": "Lực lượng giữ địa vị thống trị về chính trị trong xã hội XHCN"
+    },
+    {
+      "short": "ND / NDLĐ",
+      "full": "Nhân dân / Nhân dân lao động",
+      "note": "Chủ thể tối cao của quyền lực nhà nước và quyền làm chủ"
+    },
+    {
+      "short": "ĐCS / ĐCSVN",
+      "full": "Đảng Cộng sản / Đảng Cộng sản Việt Nam",
+      "note": "Đội tiên phong của GCCN, lực lượng lãnh đạo Nhà nước và xã hội"
+    },
+    {
+      "short": "CSNT",
+      "full": "Cộng sản nguyên thủy",
+      "note": "Chế độ xã hội đầu tiên, chưa có nền dân chủ (chỉ có 'dân chủ nguyên thủy')"
+    },
+    {
+      "short": "PK",
+      "full": "Phong kiến",
+      "note": "Chế độ gắn với nền quân chủ chuyên chế, không có nền dân chủ"
+    },
+    {
+      "short": "TBCN",
+      "full": "Tư bản chủ nghĩa",
+      "note": "Chế độ gắn với nền dân chủ tư sản"
+    },
+    {
+      "short": "CSCN",
+      "full": "Cộng sản chủ nghĩa",
+      "note": "Chế độ xã hội tương lai khi không còn giai cấp, không còn nhà nước nên không còn nền dân chủ"
+    },
+    {
+      "short": "TT-VHXH",
+      "full": "Tư tưởng – Văn hóa – Xã hội",
+      "note": "Một trong ba phương diện bản chất của dân chủ XHCN và nhà nước XHCN"
+    },
+    {
+      "short": "TLSX",
+      "full": "Tư liệu sản xuất",
+      "note": "Cơ sở kinh tế của NN XHCN và DC XHCN là chế độ công hữu / sở hữu xã hội về TLSX chủ yếu"
+    },
+    {
+      "short": "LLSX",
+      "full": "Lực lượng sản xuất",
+      "note": "Sự phát triển của LLSX dẫn đến tư hữu, giai cấp và sự ra đời các kiểu nhà nước"
+    },
+    {
+      "short": "QHSX",
+      "full": "Quan hệ sản xuất",
+      "note": "Mâu thuẫn giữa QHSX tư bản tư nhân với tính chất xã hội hóa cao của LLSX là nguyên nhân sâu xa dẫn tới NN XHCN"
+    },
+    {
+      "short": "HĐND",
+      "full": "Hội đồng nhân dân",
+      "note": "Cơ quan quyền lực nhà nước ở địa phương do nhân dân trực tiếp bầu ra"
+    },
+    {
+      "short": "ĐBQH",
+      "full": "Đại biểu Quốc hội",
+      "note": "Người đại diện cho ý chí, nguyện vọng của nhân dân tại cơ quan quyền lực nhà nước cao nhất"
+    },
+    {
+      "short": "CM",
+      "full": "Cách mạng",
+      "note": "Cách mạng vô sản, Cách mạng tháng Mười Nga (1917)"
+    },
+    {
+      "short": "TCN",
+      "full": "Trước Công nguyên",
+      "note": "Thuật ngữ dân chủ ra đời khoảng thế kỷ VII – VI TCN"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ch4-4.1.1",
+      "code": "4.1.1",
+      "title": "Dân chủ và sự ra đời, phát triển của các nền dân chủ",
+      "sourcePages": [27, 28, 29, 30, 31, 32, 33, 34],
+      "keywords": [
+        "demoskratos",
+        "Hy Lạp cổ đại",
+        "thế kỷ VII – VI TCN",
+        "3 phương diện dân chủ",
+        "dân chủ trực tiếp",
+        "dân chủ đại diện",
+        "kinh tế và chính trị",
+        "Hồ Chí Minh",
+        "3 nền dân chủ",
+        "dân chủ nguyên thủy",
+        "dân chủ quân sự",
+        "Ph.Ăngghen",
+        "Aten",
+        "V.I.Lênin"
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "title": "Nghĩa gốc của thuật ngữ dân chủ",
+          "text": "Thuật ngữ dân chủ ra đời vào khoảng thế kỷ thứ VII – VI trước Công nguyên (TCN). Các nhà tư tưởng Hy Lạp cổ đại đã dùng cụm từ \"demoskratos\" để nói đến dân chủ, trong đó \"demos\" là nhân dân (danh từ) và \"kratos\" là cai trị (động từ). Theo nghĩa gốc, dân chủ được hiểu là nhân dân cai trị và sau này được các nhà chính trị gọi giản lược là quyền lực của nhân dân hay quyền lực thuộc về nhân dân.",
+          "sourcePage": 27
+        },
+        {
+          "type": "list",
+          "title": "Quan niệm về dân chủ của chủ nghĩa Mác – Lênin (3 phương diện cơ bản)",
+          "items": [
+            "Thứ nhất, về phương diện quyền lực: dân chủ là quyền lực thuộc về nhân dân, nhân dân là chủ nhân của nhà nước.",
+            "Thứ hai, trên phương diện chế độ xã hội và trong lĩnh vực chính trị: dân chủ là một hình thức hay hình thái nhà nước, là chính thể dân chủ hay chế độ dân chủ (gồm dân chủ trực tiếp và dân chủ đại diện).",
+            "Thứ ba, trên phương diện tổ chức và quản lý xã hội: dân chủ là một nguyên tắc – nguyên tắc dân chủ."
+          ],
+          "sourcePage": 30
+        },
+        {
+          "type": "table",
+          "title": "So sánh Dân chủ trực tiếp và Dân chủ đại diện",
+          "sourcePage": 28,
+          "table": {
+            "title": "Hai hình thức thực hiện dân chủ",
+            "headers": ["Tiêu chí", "Dân chủ trực tiếp", "Dân chủ đại diện"],
+            "rows": [
+              [
+                "Khái niệm",
+                "Hình thức mọi công dân trực tiếp thể hiện ý chí và nguyện vọng của mình một cách bình đẳng, không phân biệt giới tính, lứa tuổi, địa vị xã hội...",
+                "Phương thức tôn trọng và thực hiện dân chủ trong các tổ chức, cộng đồng, xã hội (chủ yếu trong các cơ quan đại biểu, cơ quan quyền lực nhà nước) thông qua các đại diện."
+              ],
+              [
+                "Cách thức thực thi quyền lực",
+                "Nhân dân với tư cách chủ thể tối cao và duy nhất của quyền lực nhà nước tham gia trực tiếp, tích cực, chủ động vào hoạt động của Nhà nước trên các lĩnh vực kinh tế, chính trị, văn hóa, xã hội.",
+                "Quyền dân chủ của các thành viên được thực hiện gián tiếp thông qua các đại diện của họ được bầu chọn hoặc chỉ định trong số các thành viên."
+              ],
+              [
+                "Hoạt động tiêu biểu (theo slide)",
+                "Trưng cầu ý dân, sáng kiến công dân, sáng kiến nghị sự, bãi miễn...",
+                "Người dân tiến hành bầu cử Đại biểu Quốc hội và Hội đồng nhân dân các cấp."
+              ]
+            ],
+            "sourcePage": 28
+          }
+        },
+        {
+          "type": "callout",
+          "title": "Hai lĩnh vực quan trọng hàng đầu của dân chủ",
+          "text": "Dân chủ phải bao quát tất cả các lĩnh vực của đời sống kinh tế – xã hội (kinh tế, chính trị, xã hội, văn hóa – tinh thần, tư tưởng). Trong đó, hai lĩnh vực quan trọng hàng đầu và nổi bật nhất là dân chủ trong kinh tế và dân chủ trong chính trị. Hai lĩnh vực này quy định và quyết định dân chủ trong xã hội và đời sống văn hóa – tinh thần, tư tưởng; đồng thời thể hiện trực tiếp quyền con người (nhân quyền) và quyền công dân (dân quyền) của người dân.",
+          "sourcePage": 29
+        },
+        {
+          "type": "list",
+          "title": "Quan niệm về dân chủ của Hồ Chí Minh và định nghĩa tổng quát",
+          "items": [
+            "Hồ Chí Minh khẳng định: Dân chủ trước hết là một giá trị nhân loại.",
+            "Hồ Chí Minh nhấn mạnh bản chất: Dân chủ nghĩa là dân là chủ, dân làm chủ.",
+            "Định nghĩa tổng quát (slide 117): Dân chủ là một giá trị xã hội phản ánh những quyền cơ bản của con người; là một hình thức tổ chức nhà nước của giai cấp cầm quyền; có quá trình ra đời, phát triển cùng với lịch sử xã hội nhân loại."
+          ],
+          "sourcePage": 29
+        },
+        {
+          "type": "timeline",
+          "title": "Tiến trình 6 hình thái kinh tế – xã hội và sự phát triển các nền dân chủ",
+          "sourcePage": 34,
+          "timeline": [
+            {
+              "period": "1. Chế độ Cộng sản nguyên thủy",
+              "title": "Chưa có nền dân chủ (xuất hiện 'dân chủ nguyên thủy')",
+              "description": "Con người kết hợp sản xuất, sống quây quần, có quyền bầu ra hay bãi miễn người đứng đầu (già làng, trưởng bản). Ph.Ăngghen gọi hình thức manh nha này là 'dân chủ nguyên thủy' hay 'dân chủ quân sự'.",
+              "sourcePage": 31
+            },
+            {
+              "period": "2. Chế độ Chiếm hữu nô lệ",
+              "title": "Nền dân chủ chủ nô (Nền dân chủ thứ 1)",
+              "description": "LLSX phát triển → tư hữu → phân chia 2 giai cấp cơ bản (chủ nô và nô lệ) → 'dân chủ nguyên thủy' tan rã. Giai cấp chủ nô lập Nhà nước dân chủ ở Aten (Hy Lạp cổ đại) với đặc trưng là dân tham gia bầu ra Nhà nước (nhưng thực chất là dân chủ của chủ nô thống trị).",
+              "sourcePage": 33
+            },
+            {
+              "period": "3. Chế độ Phong kiến",
+              "title": "Nền quân chủ phong kiến (chuyên chế) — Không có nền dân chủ",
+              "description": "Chế độ phong kiến thay thế chiếm hữu nô lệ bằng thể chế quân chủ chuyên chế; quyền lực tập trung vào vua chúa, không hình thành nền dân chủ.",
+              "sourcePage": 33
+            },
+            {
+              "period": "4. Chế độ Tư bản chủ nghĩa",
+              "title": "Nền dân chủ tư sản (Nền dân chủ thứ 2)",
+              "description": "Nền dân chủ tư sản ra đời gắn với chế độ tư bản chủ nghĩa, là bước tiến lịch sử so với chuyên chế phong kiến nhưng vẫn mang bản chất giai cấp tư sản.",
+              "sourcePage": 34
+            },
+            {
+              "period": "5. Chế độ Xã hội chủ nghĩa",
+              "title": "Nền dân chủ vô sản / XHCN (Nền dân chủ thứ 3)",
+              "description": "Gắn với chế độ xã hội chủ nghĩa, là nền dân chủ cao hơn về chất, quyền lực thực sự thuộc về nhân dân lao động.",
+              "sourcePage": 34
+            },
+            {
+              "period": "6. Chế độ Xã hội cộng sản chủ nghĩa",
+              "title": "Không còn nền dân chủ",
+              "description": "Nền dân chủ (với tư cách một hình thái nhà nước) mất đi vì giai cấp và nhà nước không còn tồn tại.",
+              "sourcePage": 34
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "title": "Bảng tổng hợp so sánh các hình thái xã hội và 3 nền dân chủ trong lịch sử",
+          "sourcePage": 30,
+          "table": {
+            "title": "Phân biệt các chế độ chính trị gắn với từng hình thái xã hội",
+            "headers": ["Hình thái / Chế độ xã hội", "Có nền (chế độ) dân chủ không?", "Tên gọi chế độ chính trị / Hình thức dân chủ", "Đặc điểm nhận diện cốt lõi"],
+            "rows": [
+              ["Cộng sản nguyên thủy", "Chưa có nền DC", "Manh nha: 'Dân chủ nguyên thủy' / 'Dân chủ quân sự' (Ph.Ăngghen)", "Chưa có giai cấp, nhà nước; cộng đồng bầu/bãi miễn người đứng đầu"],
+              ["Chiếm hữu nô lệ", "Có (Nền DC thứ 1)", "Nền dân chủ chủ nô", "Xã hội chia 2 giai cấp (chủ nô – nô lệ); điển hình ở Aten, Hy Lạp cổ đại"],
+              ["Phong kiến", "Không có nền DC", "Nền quân chủ phong kiến (chuyên chế)", "Quyền lực chuyên chế phong kiến, không tồn tại chế độ dân chủ"],
+              ["Tư bản chủ nghĩa", "Có (Nền DC thứ 2)", "Nền dân chủ tư sản", "Gắn với chế độ TBCN, tiến bộ hơn quân chủ chuyên chế"],
+              ["Xã hội chủ nghĩa", "Có (Nền DC thứ 3)", "Nền dân chủ vô sản (XHCN)", "Gắn với chế độ XHCN, quyền lực thuộc về đại đa số nhân dân"],
+              ["Cộng sản chủ nghĩa", "Không còn nền DC", "Nền DC tự tiêu vong (mất đi)", "Không còn giai cấp, không còn nhà nước nên không còn nền DC"]
+            ],
+            "sourcePage": 34
+          }
+        },
+        {
+          "type": "quote",
+          "title": "Con đường biện chứng của quá trình phát triển dân chủ",
+          "text": "Con đường biện chứng của quá trình phát triển dân chủ là: \"Từ chuyên chế đến dân chủ tư sản, từ dân chủ tư sản đến dân chủ vô sản; từ dân chủ vô sản đến không còn dân chủ nữa\".",
+          "author": "V.I.Lênin",
+          "sourcePage": 34
+        },
+        {
+          "type": "example_ai",
+          "title": "[Ví dụ minh họa do AI bổ sung – không có trong slide gốc] Phân biệt dân chủ với tư cách 'giá trị xã hội' và 'nền dân chủ'",
+          "text": "Ở xã hội cộng sản nguyên thủy, con người đã cùng nhau bàn bạc và bầu ra thủ lĩnh bộ lạc nên có giá trị dân chủ sơ khai ('dân chủ nguyên thủy'), nhưng chưa có nhà nước nên chưa có 'nền dân chủ'. Ngược lại, trong tương lai ở xã hội cộng sản chủ nghĩa, khi giai cấp và nhà nước tiêu vong thì 'nền dân chủ' (với tư cách hình thái nhà nước) không còn nữa, còn tinh thần dân chủ tự quản lại hòa nhập thành thói quen sống hàng ngày của con người.",
+          "sourcePage": 34
+        }
+      ],
+      "quickCheckQuestionIds": ["ch4-q001", "ch4-q005", "ch4-q010", "ch4-q014", "ch4-q019"]
+    },
+    {
+      "id": "ch4-4.1.2",
+      "code": "4.1.2",
+      "title": "Dân chủ xã hội chủ nghĩa",
+      "sourcePages": [35, 36],
+      "keywords": [
+        "Công xã Pari 1871",
+        "Cách mạng tháng Mười Nga 1917",
+        "2 giai đoạn ra đời",
+        "cao hơn về chất",
+        "thống nhất biện chứng",
+        "bản chất chính trị",
+        "bản chất kinh tế",
+        "bản chất TT-VHXH",
+        "dân chủ gián tiếp",
+        "dân chủ trực tiếp"
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "title": "4.1.2.1. Quá trình ra đời của nền dân chủ xã hội chủ nghĩa",
+          "items": [
+            "Phôi thai lịch sử (slide 137): Bộ máy Hội đồng Công xã Pari (tháng 4/1871) với các ủy ban Đối ngoại, An ninh xã hội, Tư pháp, Quân sự, Lương thực, Công tác xã hội, Giáo dục, Thương nghiệp, Tài chính.",
+            "Giai đoạn 1: Giai cấp công nhân làm cách mạng giành lấy dân chủ.",
+            "Giai đoạn 2: Giai cấp công nhân dùng dân chủ tổ chức Nhà nước của giai cấp công nhân và nhân dân lao động – Nhà nước XHCN.",
+            "Dấu mốc chính thức ra đời: Dân chủ XHCN ra đời từ sau thắng lợi của Cách mạng tháng Mười Nga năm 1917."
+          ],
+          "sourcePage": 35
+        },
+        {
+          "type": "quote",
+          "title": "Khái niệm Dân chủ xã hội chủ nghĩa",
+          "text": "Dân chủ XHCN là nền dân chủ cao hơn về chất so với nền dân chủ tư sản, là nền dân chủ mà ở đó, mọi quyền lực thuộc về nhân dân, dân là chủ và dân làm chủ; dân chủ và pháp luật nằm trong sự thống nhất biện chứng; được thực hiện bằng nhà nước pháp quyền xã hội chủ nghĩa, đặt dưới sự lãnh đạo của Đảng Cộng sản.",
+          "sourcePage": 35
+        },
+        {
+          "type": "table",
+          "title": "Ba phương diện bản chất của nền dân chủ xã hội chủ nghĩa",
+          "sourcePage": 36,
+          "table": {
+            "title": "Tổng hợp bản chất nền Dân chủ XHCN",
+            "headers": ["Phương diện", "Nội dung cốt lõi theo bài giảng", "Trang PDF"],
+            "rows": [
+              [
+                "Bản chất chính trị",
+                "Đặt dưới sự lãnh đạo duy nhất của một đảng của giai cấp công nhân (đảng Mác – Lênin). Nhân dân lao động là những người làm chủ những quan hệ chính trị trong xã hội. Vừa có bản chất giai cấp công nhân, vừa có tính nhân dân rộng rãi, tính dân tộc sâu sắc.",
+                "Trang 35 (Slide 140)"
+              ],
+              [
+                "Bản chất kinh tế",
+                "Dựa trên chế độ công hữu về tư liệu sản xuất chủ yếu và thực hiện chế độ phân phối lợi ích theo kết quả lao động là chủ yếu.",
+                "Trang 36 (Slide 142)"
+              ],
+              [
+                "Bản chất tư tưởng – văn hóa – xã hội (TT-VHXH)",
+                "Lấy hệ tư tưởng Mác – Lênin (hệ tư tưởng của giai cấp công nhân) làm chủ đạo đối với mọi hình thái ý thức xã hội khác trong xã hội mới. Kế thừa, phát huy tinh hoa văn hóa truyền thống dân tộc; tiếp thu giá trị tư tưởng – văn hóa, văn minh, tiến bộ xã hội.",
+                "Trang 36 (Slide 143)"
+              ]
+            ],
+            "sourcePage": 36
+          }
+        },
+        {
+          "type": "list",
+          "title": "Hai hình thức thực hiện bản chất dân chủ XHCN ở Việt Nam",
+          "items": [
+            "Hình thức dân chủ gián tiếp: Là hình thức dân chủ đại diện, được thực hiện do nhân dân \"ủy quyền\", giao quyền lực của mình cho tổ chức mà nhân dân trực tiếp bầu ra.",
+            "Hình thức dân chủ trực tiếp: Là hình thức thông qua đó, nhân dân bằng hành động trực tiếp của mình thực hiện quyền làm chủ nhà nước và xã hội."
+          ],
+          "sourcePage": 36
+        },
+        {
+          "type": "callout",
+          "title": "Điểm nhấn dễ ra câu hỏi trắc nghiệm",
+          "text": "Không nhầm lẫn giữa mốc phôi thai (Công xã Pari năm 1871) với mốc chính thức ra đời của nền dân chủ XHCN (sau thắng lợi Cách mạng tháng Mười Nga năm 1917). Đồng thời lưu ý về kinh tế: phân phối lợi ích theo kết quả lao động là chủ yếu (không phải phân phối bình quân hay theo nhu cầu).",
+          "sourcePage": 35
+        },
+        {
+          "type": "example_ai",
+          "title": "[Ví dụ minh họa do AI bổ sung – không có trong slide gốc] Phân biệt dân chủ gián tiếp và trực tiếp trong thực tiễn Việt Nam",
+          "text": "Khi cử tri bỏ phiếu bầu đại biểu Quốc hội và đại biểu HĐND để các đại biểu đó thay mặt mình quyết định ngân sách và ban hành luật là thực hiện dân chủ gián tiếp ('ủy quyền'). Khi người dân trong thôn, tổ dân phố trực tiếp họp biểu quyết mức đóng góp làm đường giao thông nông thôn hoặc trực tiếp đóng góp ý kiến vào dự thảo Luật Đất đai là thực hiện dân chủ trực tiếp.",
+          "sourcePage": 36
+        }
+      ],
+      "quickCheckQuestionIds": ["ch4-q021", "ch4-q024", "ch4-q027", "ch4-q029", "ch4-q031"]
+    },
+    {
+      "id": "ch4-4.2.1",
+      "code": "4.2.1",
+      "title": "Sự ra đời, bản chất và chức năng của nhà nước xã hội chủ nghĩa",
+      "sourcePages": [36, 37, 38],
+      "keywords": [
+        "mâu thuẫn QHSX và LLSX",
+        "thống trị của đa số đối với thiểu số",
+        "sở hữu xã hội về TLSX chủ yếu",
+        "3 tiêu chí phân loại chức năng",
+        "đối nội – đối ngoại",
+        "chức năng giai cấp (trấn áp)",
+        "chức năng xã hội (tổ chức và xây dựng)",
+        "cải tạo xã hội cũ, xây dựng xã hội mới"
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "title": "4.2.1.1. Sự ra đời của nhà nước xã hội chủ nghĩa",
+          "items": [
+            "Khát vọng lịch sử: Khát vọng về một xã hội công bằng, dân chủ, bình đẳng và bác ái đã xuất hiện từ lâu trong lịch sử.",
+            "Nguyên nhân kinh tế – xã hội sâu xa: Khi xã hội tư bản chủ nghĩa xuất hiện, những mâu thuẫn giữa quan hệ sản xuất tư bản tư nhân về tư liệu sản xuất với tính chất xã hội hóa ngày càng cao của lực lượng sản xuất trở nên ngày càng gay gắt.",
+            "Con đường ra đời trực tiếp: Nhà nước xã hội chủ nghĩa ra đời là kết quả của cuộc cách mạng do giai cấp vô sản và nhân dân lao động tiến hành dưới sự lãnh đạo của Đảng Cộng sản."
+          ],
+          "sourcePage": 37
+        },
+        {
+          "type": "list",
+          "title": "Bản chất của nhà nước xã hội chủ nghĩa (3 phương diện)",
+          "items": [
+            "Về chính trị: Mang bản chất của giai cấp công nhân – giai cấp có lợi ích phù hợp với lợi ích chung của quần chúng nhân dân lao động. Sự thống trị chính trị của GCVS khác biệt về chất so với các giai cấp bóc lột trước đây: là sự thống trị của ĐA SỐ đối với THIỂU SỐ giai cấp bóc lột nhằm giải phóng giai cấp mình và giải phóng tất cả các tầng lớp nhân dân lao động khác. Do đó, NN XHCN là đại biểu cho ý chí chung của nhân dân lao động.",
+            "Về kinh tế: Chịu sự quy định của cơ sở kinh tế của xã hội XHCN, đó là chế độ sở hữu xã hội về tư liệu sản xuất chủ yếu. Việc chăm lo cho lợi ích của đại đa số nhân dân lao động trở thành mục tiêu hàng đầu của NN XHCN.",
+            "Về tư tưởng – văn hóa – xã hội: Nền tảng tinh thần là lý luận của chủ nghĩa Mác – Lênin và những giá trị văn hóa tiên tiến, tiến bộ của nhân loại, đồng thời mang những bản sắc riêng của dân tộc."
+          ],
+          "sourcePage": 37
+        },
+        {
+          "type": "table",
+          "title": "Phân loại chức năng của Nhà nước xã hội chủ nghĩa theo 3 tiêu chí",
+          "sourcePage": 38,
+          "table": {
+            "title": "Hệ thống chức năng của Nhà nước XHCN (Slide 151)",
+            "headers": ["Tiêu chí phân loại", "Các chức năng cụ thể", "Trọng tâm nhận diện"],
+            "rows": [
+              [
+                "Căn cứ vào phạm vi tác động của quyền lực NN",
+                "1. Chức năng đối nội\n2. Chức năng đối ngoại",
+                "Phạm vi bên trong lãnh thổ quốc gia và quan hệ quốc tế bên ngoài"
+              ],
+              [
+                "Căn cứ vào lĩnh vực tác động của quyền lực NN",
+                "1. Chức năng kinh tế\n2. Chức năng chính trị\n3. Chức năng văn hóa, xã hội",
+                "Ba lĩnh vực trụ cột của đời sống xã hội"
+              ],
+              [
+                "Căn cứ vào tính chất quyền lực NN",
+                "1. Chức năng giai cấp (trấn áp)\n2. Chức năng xã hội (tổ chức và xây dựng)",
+                "Trấn áp thiểu số bóc lột chống phá và tổ chức xây dựng xã hội mới"
+              ]
+            ],
+            "sourcePage": 38
+          }
+        },
+        {
+          "type": "quote",
+          "title": "Nội dung chủ yếu và mục đích cuối cùng của Nhà nước XHCN",
+          "text": "Cải tạo xã hội cũ, xây dựng thành công xã hội mới là nội dung chủ yếu và mục đích cuối cùng của nhà nước xã hội chủ nghĩa.",
+          "sourcePage": 38
+        },
+        {
+          "type": "callout",
+          "title": "So sánh sự thống trị giai cấp trong lịch sử",
+          "text": "Các kiểu nhà nước bóc lột trước đây (chủ nô, phong kiến, tư sản): thống trị của THIỂU SỐ bóc lột đối với ĐA SỐ nhân dân lao động để bảo vệ và duy trì địa vị của mình. Nhà nước XHCN: thống trị của ĐA SỐ (GCVS và nhân dân lao động) đối với THIỂU SỐ giai cấp bóc lột để giải phóng mình và toàn xã hội.",
+          "sourcePage": 37
+        },
+        {
+          "type": "example_ai",
+          "title": "[Ví dụ minh họa do AI bổ sung – không có trong slide gốc] Phân loại hoạt động thực tế của Nhà nước theo 3 tiêu chí",
+          "text": "Khi Nhà nước đầu tư xây dựng hệ thống đường cao tốc, trường học và bệnh viện công để nâng cao đời sống nhân dân, hoạt động đó đồng thời thể hiện: chức năng đối nội (theo phạm vi), chức năng kinh tế & văn hóa – xã hội (theo lĩnh vực), và chức năng xã hội – tổ chức và xây dựng (theo tính chất quyền lực). Trong khi đó, việc xử lý các hành vi phá hoại an ninh quốc gia thể hiện chức năng giai cấp (trấn áp) trên lĩnh vực chính trị.",
+          "sourcePage": 38
+        }
+      ],
+      "quickCheckQuestionIds": ["ch4-q033", "ch4-q036", "ch4-q040", "ch4-q043", "ch4-q045"]
+    },
+    {
+      "id": "ch4-4.2.2",
+      "code": "4.2.2",
+      "title": "Mối quan hệ giữa dân chủ xã hội chủ nghĩa và nhà nước xã hội chủ nghĩa",
+      "sourcePages": [39],
+      "keywords": [
+        "cơ sở, nền tảng",
+        "công cụ quan trọng",
+        "thực thi quyền làm chủ",
+        "quan hệ biện chứng"
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "title": "Mối quan hệ tác động qua lại hai chiều",
+          "text": "Dân chủ xã hội chủ nghĩa và nhà nước xã hội chủ nghĩa gắn bó hữu cơ, tác động biện chứng lẫn nhau trong suốt quá trình xây dựng chủ nghĩa xã hội: dân chủ là nền tảng để lập nên nhà nước, còn nhà nước là phương tiện hiện thực hóa quyền làm chủ của nhân dân.",
+          "sourcePage": 39
+        },
+        {
+          "type": "table",
+          "title": "Hai chiều quan hệ giữa Dân chủ XHCN và Nhà nước XHCN",
+          "sourcePage": 39,
+          "table": {
+            "title": "Đối chiếu hai chiều tác động (Slide 153 – 154)",
+            "headers": ["Chiều quan hệ", "Luận điểm cốt lõi trong bài giảng", "Ý nghĩa thực tiễn"],
+            "rows": [
+              [
+                "Chiều 1: Dân chủ XHCN → Nhà nước XHCN",
+                "Dân chủ xã hội chủ nghĩa là cơ sở, nền tảng cho việc xây dựng và hoạt động của nhà nước xã hội chủ nghĩa.",
+                "Chỉ trong nền dân chủ XHCN, nhân dân mới thực sự có điều kiện lựa chọn, giám sát, kiểm soát bộ máy nhà nước để bộ máy hoạt động hiệu quả và trong sạch."
+              ],
+              [
+                "Chiều 2: Nhà nước XHCN → Dân chủ XHCN",
+                "Nhà nước xã hội chủ nghĩa trở thành công cụ quan trọng cho việc thực thi quyền làm chủ của người dân.",
+                "Thông qua hệ thống pháp luật, chính sách và cơ quan công quyền, Nhà nước thể chế hóa ý chí nhân dân thành hành động thực tế và bảo vệ quyền làm chủ hợp pháp của công dân."
+              ]
+            ],
+            "sourcePage": 39
+          }
+        },
+        {
+          "type": "callout",
+          "title": "Mẹo phân biệt nhanh hai chiều",
+          "text": "Nhớ cặp từ khóa cố định: Dân chủ XHCN = 'CƠ SỞ, NỀN TẢNG' (của NN XHCN); Nhà nước XHCN = 'CÔNG CỤ QUAN TRỌNG' (để thực thi quyền làm chủ của người dân). Đảo ngược hai cụm từ này là bẫy trắc nghiệm thường gặp.",
+          "sourcePage": 39
+        },
+        {
+          "type": "example_ai",
+          "title": "[Ví dụ minh họa do AI bổ sung – không có trong slide gốc] Sự tương tác hai chiều qua bầu cử và thực thi pháp luật",
+          "text": "Nhờ có nền dân chủ XHCN (cơ sở, nền tảng), cử tri cả nước tự do ứng cử, bầu cử chọn ra đại biểu xứng đáng vào Quốc hội và HĐND các cấp. Sau khi được thành lập, Nhà nước XHCN (công cụ quan trọng) lại ban hành Bộ luật Lao động, Luật Bảo vệ quyền lợi người tiêu dùng và xử phạt các hành vi vi phạm để bảo đảm quyền làm chủ và lợi ích chính đáng của người dân trên thực tế.",
+          "sourcePage": 39
+        }
+      ],
+      "quickCheckQuestionIds": ["ch4-q047", "ch4-q048", "ch4-q049", "ch4-q051", "ch4-q052"]
+    },
+    {
+      "id": "ch4-4.3.1",
+      "code": "4.3.1",
+      "title": "Dân chủ xã hội chủ nghĩa ở Việt Nam",
+      "sourcePages": [39, 40],
+      "keywords": [
+        "dân là gốc, là chủ, dân làm chủ",
+        "mục tiêu",
+        "bản chất",
+        "động lực",
+        "gắn với pháp luật",
+        "kỷ luật, kỷ cương",
+        "đời sống thực tiễn"
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "title": "4.3.1.1. Sự ra đời, phát triển của nền dân chủ xã hội chủ nghĩa ở Việt Nam",
+          "text": "Sự ra đời và phát triển của nền dân chủ XHCN ở Việt Nam gắn liền với tiến trình cách mạng dân tộc dưới sự lãnh đạo của Đảng và Chủ tịch Hồ Chí Minh: từ thắng lợi Cách mạng Tháng Tám 1945 khai sinh nước Việt Nam mới với chân lý \"Không có gì quý hơn độc lập tự do\", đến Đại thắng mùa Xuân năm 1975 thống nhất đất nước, và quá trình Đổi mới, xây dựng đất nước hướng tới mục tiêu dân giàu, nước mạnh, dân chủ, công bằng, văn minh.",
+          "sourcePage": 39
+        },
+        {
+          "type": "needs_check",
+          "title": "Lưu ý về phạm vi thông tin trên slide 155",
+          "text": "Slide 155 trình bày mục 4.3.1.1 chủ yếu bằng hình ảnh minh họa các cột mốc (Tuyên ngôn độc lập 1945, Đại thắng mùa Xuân 1975, Đại hội XII) mà không ghi văn bản liệt kê chi tiết các năm 1945, 1976, 1986. Sinh viên nên đối chiếu thêm giáo trình CNXHKH bản in nếu đề thi kiểm tra chi tiết từng mốc đại hội Đảng.",
+          "sourcePage": 39
+        },
+        {
+          "type": "quote",
+          "title": "4.3.1.2. Bản chất chung của nền dân chủ XHCN ở Việt Nam",
+          "text": "Cũng như bản chất của nền dân chủ xã hội chủ nghĩa nói chung, ở Việt Nam, bản chất dân chủ xã hội chủ nghĩa là dựa vào Nhà nước xã hội chủ nghĩa và sự ủng hộ, giúp đỡ của nhân dân. Đây là nền dân chủ mà con người là thành viên trong xã hội với tư cách công dân, tư cách của người làm chủ. Quyền làm chủ của nhân dân là tất cả quyền lực đều thuộc về nhân dân, dân là gốc, là chủ, dân làm chủ.",
+          "sourcePage": 39
+        },
+        {
+          "type": "list",
+          "title": "Năm nội dung biểu hiện bản chất nền dân chủ XHCN ở Việt Nam (Slide 157)",
+          "items": [
+            "1. Dân chủ là MỤC TIÊU của chế độ XHCN (dân giàu, nước mạnh, dân chủ, công bằng, văn minh).",
+            "2. Dân chủ là BẢN CHẤT của chế độ XHCN (do nhân dân làm chủ, quyền lực thuộc về nhân dân).",
+            "3. Dân chủ là ĐỘNG LỰC để xây dựng CNXH (phát huy sức mạnh của nhân dân, của dân tộc).",
+            "4. Dân chủ GẮN VỚI PHÁP LUẬT (gắn liền với kỷ luật, kỷ cương).",
+            "5. Dân chủ phải được THỰC HIỆN TRONG ĐỜI SỐNG THỰC TIỄN ở tất cả các cấp, mọi lĩnh vực."
+          ],
+          "sourcePage": 40
+        },
+        {
+          "type": "callout",
+          "title": "Công thức ghi nhớ 5 điểm bản chất DC XHCN ở Việt Nam",
+          "text": "Ghi nhớ chuỗi 5 từ khóa: MỤC TIÊU – BẢN CHẤT – ĐỘNG LỰC – PHÁP LUẬT (kỷ luật, kỷ cương) – THỰC TIỄN (mọi cấp, mọi lĩnh vực).",
+          "sourcePage": 40
+        },
+        {
+          "type": "example_ai",
+          "title": "[Ví dụ minh họa do AI bổ sung – không có trong slide gốc] Dân chủ gắn với kỷ luật, kỷ cương",
+          "text": "Trong môi trường số hiện nay, công dân có quyền bày tỏ ý kiến, phản ánh tiêu cực tới cơ quan chức năng (thực hiện dân chủ), nhưng đồng thời phải tuân thủ Luật An ninh mạng, không vu khống, bịa đặt hay kích động gây rối trật tự công cộng. Điều này minh họa rõ bản chất 'dân chủ gắn với pháp luật, gắn liền với kỷ luật, kỷ cương'.",
+          "sourcePage": 40
+        }
+      ],
+      "quickCheckQuestionIds": ["ch4-q053", "ch4-q055", "ch4-q057", "ch4-q058", "ch4-q060"]
+    },
+    {
+      "id": "ch4-4.3.2",
+      "code": "4.3.2",
+      "title": "Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam",
+      "sourcePages": [40, 41],
+      "keywords": [
+        "nhà nước pháp quyền",
+        "của dân, do dân, vì dân",
+        "6 đặc điểm NNPQ XHCN VN",
+        "pháp luật tối thượng",
+        "lập pháp, hành pháp, tư pháp",
+        "Điều 4 Hiến pháp 2013",
+        "Dân biết, dân bàn, dân làm, dân kiểm tra",
+        "quyền con người",
+        "nguyên tắc tập trung dân chủ",
+        "điểm khác biệt"
+      ],
+      "blocks": [
+        {
+          "type": "quote",
+          "title": "Quan niệm chung về Nhà nước pháp quyền và chủ trương của Đảng",
+          "text": "Nhà nước pháp quyền được hiểu là một kiểu nhà nước mà ở đó, tất cả mọi công dân đều được giáo dục pháp luật và phải hiểu biết pháp luật, tuân thủ pháp luật, pháp luật phải đảm bảo tính nghiêm minh; trong hoạt động của các cơ quan nhà nước, phải có sự phân công, phối hợp, kiểm soát lẫn nhau, tất cả vì mục tiêu phục vụ nhân dân. Theo tiến trình đổi mới, Đảng ta khẳng định chủ trương: \"Xây dựng Nhà nước pháp quyền Việt Nam của dân, do dân, vì dân\".",
+          "sourcePage": 40
+        },
+        {
+          "type": "list",
+          "title": "6 đặc điểm của Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam (Slide 159 – 160)",
+          "items": [
+            "Đặc điểm 1: Xây dựng nhà nước do nhân dân lao động làm chủ, đó là Nhà nước của dân, do dân, vì dân.",
+            "Đặc điểm 2: Nhà nước được tổ chức và hoạt động dựa trên cơ sở của Hiến pháp và pháp luật. Trong tất cả các hoạt động của xã hội, pháp luật được đặt ở vị trí tối thượng để điều chỉnh các quan hệ xã hội.",
+            "Đặc điểm 3: Quyền lực nhà nước là thống nhất, có sự phân công rõ ràng, có cơ chế phối hợp nhịp nhàng và kiểm soát giữa các cơ quan: lập pháp, hành pháp và tư pháp.",
+            "Đặc điểm 4: Nhà nước pháp quyền XHCN ở Việt Nam phải do Đảng Cộng sản Việt Nam lãnh đạo, phù hợp với Điều 4 Hiến pháp năm 2013. Hoạt động của Nhà nước được giám sát bởi nhân dân với phương châm: \"Dân biết, dân bàn, dân làm, dân kiểm tra\" thông qua các tổ chức, các cá nhân được nhân dân ủy nhiệm.",
+            "Đặc điểm 5: Nhà nước pháp quyền XHCN Việt Nam tôn trọng quyền con người, coi con người là chủ thể, là trung tâm của sự phát triển.",
+            "Đặc điểm 6: Tổ chức và hoạt động của bộ máy Nhà nước theo nguyên tắc tập trung dân chủ, có sự phân công, phân cấp, phối hợp và kiểm soát lẫn nhau, nhưng bảo đảm quyền lực là thống nhất và sự chỉ đạo thống nhất của Trung ương."
+          ],
+          "sourcePage": 40
+        },
+        {
+          "type": "table",
+          "title": "Điểm chung và điểm khác biệt của NNPQ XHCN Việt Nam so với các NNPQ khác",
+          "sourcePage": 41,
+          "table": {
+            "title": "So sánh NNPQ nói chung và NNPQ XHCN Việt Nam (Slide 158 & 161)",
+            "headers": ["Khía cạnh", "Tinh thần chung của Nhà nước pháp quyền", "Điểm đặc thù / khác biệt của NNPQ XHCN Việt Nam"],
+            "rows": [
+              [
+                "Vị trí của pháp luật",
+                "Công dân hiểu biết, tuân thủ pháp luật; pháp luật nghiêm minh, giữ vị trí tối thượng.",
+                "Tổ chức và hoạt động dựa trên Hiến pháp và pháp luật XHCN vì mục tiêu phục vụ nhân dân."
+              ],
+              [
+                "Cơ chế quyền lực",
+                "Có sự phân công, phối hợp, kiểm soát lẫn nhau giữa các cơ quan nhà nước.",
+                "Quyền lực nhà nước là THỐNG NHẤT (không tam quyền phân lập đối trọng tách rời), có phân công, phối hợp, kiểm soát giữa lập pháp, hành pháp, tư pháp; hoạt động theo nguyên tắc tập trung dân chủ."
+              ],
+              [
+                "Bản chất giai cấp & sự lãnh đạo (Điểm khác biệt cốt lõi – Slide 161)",
+                "Các nhà nước pháp quyền tư sản mang bản chất giai cấp tư sản, thường đa đảng cạnh tranh.",
+                "Mang bản chất giai cấp công nhân, phục vụ lợi ích cho nhân dân; là công cụ chủ yếu để Đảng Cộng sản Việt Nam định hướng đi lên chủ nghĩa xã hội (phù hợp Điều 4 Hiến pháp 2013)."
+              ]
+            ],
+            "sourcePage": 41
+          }
+        },
+        {
+          "type": "callout",
+          "title": "Cẩn trọng với 2 chi tiết vàng dễ hỏi thi",
+          "text": "(1) Sự lãnh đạo của ĐCSVN đối với NNPQ XHCN VN được hiến định tại ĐIỀU 4 HIẾN PHÁP NĂM 2013. (2) Phương châm giám sát trong slide 160 gồm 4 vế: \"Dân biết, dân bàn, dân làm, dân kiểm tra\" (cần bám đúng văn bản slide khi làm câu hỏi điền khuyết).",
+          "sourcePage": 40
+        },
+        {
+          "type": "example_ai",
+          "title": "[Ví dụ minh họa do AI bổ sung – không có trong slide gốc] Cơ chế phân công, phối hợp và kiểm soát quyền lực",
+          "text": "Ở Việt Nam, Quốc hội thực hiện quyền lập pháp (làm luật và giám sát tối cao), Chính phủ thực hiện quyền hành pháp (tổ chức thi hành luật), Tòa án thực hiện quyền tư pháp (xét xử độc lập và chỉ tuân theo pháp luật). Ba cơ quan không triệt tiêu nhau mà phối hợp nhịp nhàng và kiểm soát lẫn nhau (như chất vấn của Quốc hội đối với Chính phủ, xét xử vụ án hành chính của Tòa án) dưới sự thống nhất của quyền lực thuộc về nhân dân.",
+          "sourcePage": 40
+        }
+      ],
+      "quickCheckQuestionIds": ["ch4-q061", "ch4-q065", "ch4-q066", "ch4-q069", "ch4-q071"]
+    },
+    {
+      "id": "ch4-4.3.3",
+      "code": "4.3.3",
+      "title": "Phát huy dân chủ, xây dựng Nhà nước pháp quyền XHCN ở Việt Nam hiện nay",
+      "sourcePages": [41],
+      "keywords": [
+        "điều kiện tiên quyết",
+        "điều kiện để thực thi",
+        "tổ chức chính trị – xã hội",
+        "giám sát, phản biện xã hội",
+        "cải cách thể chế",
+        "cán bộ, công chức",
+        "phòng, chống tham nhũng"
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "title": "Phát huy dân chủ ở Việt Nam hiện nay (4 nội dung – Slide 162)",
+          "items": [
+            "1. Xây dựng Đảng Cộng sản Việt Nam trong sạch, vững mạnh với tư cách ĐIỀU KIỆN TIÊN QUYẾT để xây dựng nền dân chủ XHCN Việt Nam.",
+            "2. Xây dựng Nhà nước pháp quyền XHCN vững mạnh với tư cách ĐIỀU KIỆN ĐỂ THỰC THI dân chủ XHCN.",
+            "3. Nâng cao vai trò của các tổ chức chính trị – xã hội trong xây dựng nền dân chủ XHCN.",
+            "4. Xây dựng và từng bước hoàn thiện các hệ thống giám sát, phản biện xã hội để phát huy quyền làm chủ của nhân dân."
+          ],
+          "sourcePage": 41
+        },
+        {
+          "type": "list",
+          "title": "Giải pháp xây dựng nền dân chủ và hoàn thiện NNPQ XHCN ở nước ta hiện nay (4 giải pháp – Slide 163)",
+          "items": [
+            "1. Xây dựng Nhà nước pháp quyền xã hội chủ nghĩa dưới sự lãnh đạo của Đảng.",
+            "2. Cải cách thể chế và phương thức hoạt động của Nhà nước.",
+            "3. Xây dựng đội ngũ cán bộ, công chức trong sạch, có năng lực.",
+            "4. Đấu tranh phòng, chống tham nhũng."
+          ],
+          "sourcePage": 41
+        },
+        {
+          "type": "table",
+          "title": "Phân biệt 2 nhóm nội dung ở mục 4.3.3 (Slide 162 vs Slide 163)",
+          "sourcePage": 41,
+          "table": {
+            "title": "Đối chiếu nhiệm vụ Phát huy dân chủ và Giải pháp xây dựng hiện nay",
+            "headers": ["Nhóm nội dung", "Số ý chính", "Các từ khóa trọng tâm cần phân biệt"],
+            "rows": [
+              [
+                "Phát huy dân chủ ở Việt Nam hiện nay (Slide 162)",
+                "4 ý",
+                "ĐCS trong sạch vững mạnh (điều kiện tiên quyết); NNPQ XHCN vững mạnh (điều kiện thực thi); tổ chức chính trị – xã hội; hệ thống giám sát, phản biện xã hội."
+              ],
+              [
+                "Giải pháp xây dựng nền dân chủ / NNPQ hiện nay (Slide 163)",
+                "4 giải pháp",
+                "NNPQ XHCN dưới sự lãnh đạo của Đảng; cải cách thể chế & phương thức hoạt động của NN; đội ngũ cán bộ công chức trong sạch có năng lực; đấu tranh phòng, chống tham nhũng."
+              ]
+            ],
+            "sourcePage": 41
+          }
+        },
+        {
+          "type": "callout",
+          "title": "Cặp khái niệm rất hay bẫy trong đề thi",
+          "text": "Phân biệt thật chắc hai cụm từ ở slide 162: Xây dựng ĐCSVN trong sạch, vững mạnh = ĐIỀU KIỆN TIÊN QUYẾT để xây dựng nền DC XHCN; còn Xây dựng NNPQ XHCN vững mạnh = ĐIỀU KIỆN ĐỂ THỰC THI dân chủ XHCN.",
+          "sourcePage": 41
+        },
+        {
+          "type": "example_ai",
+          "title": "[Ví dụ minh họa do AI bổ sung – không có trong slide gốc] Gắn cải cách thể chế với phòng, chống tham nhũng",
+          "text": "Việc triển khai Cổng Dịch vụ công Quốc gia trực tuyến giúp người dân thực hiện thủ tục minh bạch, giảm tiếp xúc trực tiếp và cắt giảm thủ tục rườm rà (cải cách thể chế và phương thức hoạt động của Nhà nước), qua đó góp phần ngăn ngừa nhũng nhiễu, tiêu cực (đấu tranh phòng, chống tham nhũng) và nâng cao sự hài lòng của người dân.",
+          "sourcePage": 41
+        }
+      ],
+      "quickCheckQuestionIds": ["ch4-q073", "ch4-q074", "ch4-q076", "ch4-q078", "ch4-q080"]
+    }
+  ],
+  "summary": {
+    "coreBullets": [
+      "Thuật ngữ dân chủ ra đời khoảng thế kỷ VII – VI TCN ở Hy Lạp cổ đại từ cụm từ 'demoskratos' (demos: nhân dân; kratos: cai trị), nghĩa gốc là quyền lực thuộc về nhân dân.",
+      "Theo chủ nghĩa Mác – Lênin, dân chủ gồm 3 phương diện: quyền lực (thuộc về nhân dân), chế độ xã hội/chính trị (hình thái nhà nước gồm dân chủ trực tiếp và dân chủ đại diện), tổ chức và quản lý xã hội (nguyên tắc dân chủ).",
+      "Hai lĩnh vực quan trọng hàng đầu của dân chủ là kinh tế và chính trị, quyết định dân chủ trong xã hội và đời sống văn hóa – tinh thần, tư tưởng.",
+      "Trong lịch sử nhân loại đến nay có 3 nền (chế độ) dân chủ: nền dân chủ chủ nô (Aten, Hy Lạp cổ đại), nền dân chủ tư sản, và nền dân chủ XHCN. CSNT chưa có nền DC (chỉ có 'dân chủ nguyên thủy'/'dân chủ quân sự'); phong kiến là quân chủ chuyên chế; CSCN không còn nền DC vì không còn giai cấp, nhà nước.",
+      "Nền dân chủ XHCN trải qua 2 giai đoạn ra đời (phôi thai ở Công xã Pari 1871, chính thức ra đời sau Cách mạng tháng Mười Nga 1917), mang bản chất trên 3 phương diện: chính trị (Đảng duy nhất của GCCN lãnh đạo), kinh tế (công hữu TLSX chủ yếu, phân phối theo lao động là chủ yếu), TT-VHXH (hệ tư tưởng Mác – Lênin chủ đạo).",
+      "Nhà nước XHCN ra đời từ mâu thuẫn gay gắt giữa QHSX tư bản tư nhân với tính chất xã hội hóa cao của LLSX, là kết quả cuộc cách mạng của GCVS và NDLĐ dưới sự lãnh đạo của ĐCS.",
+      "Bản chất chính trị của NN XHCN là sự thống trị của đa số đối với thiểu số bóc lột; chức năng phân loại theo 3 tiêu chí (phạm vi, lĩnh vực, tính chất quyền lực); nội dung chủ yếu và mục đích cuối cùng là cải tạo xã hội cũ, xây dựng thành công xã hội mới.",
+      "Quan hệ biện chứng 2 chiều: Dân chủ XHCN là cơ sở, nền tảng cho việc xây dựng và hoạt động của NN XHCN; NN XHCN là công cụ quan trọng để thực thi quyền làm chủ của người dân.",
+      "Nền dân chủ XHCN ở Việt Nam có 5 biểu hiện bản chất: mục tiêu, bản chất, động lực, gắn với pháp luật (kỷ luật, kỷ cương), và thực hiện trong đời sống thực tiễn ở mọi cấp, mọi lĩnh vực.",
+      "NNPQ XHCN Việt Nam có 6 đặc điểm (nổi bật: của dân do dân vì dân; Hiến pháp & pháp luật tối thượng; quyền lực thống nhất có phân công – phối hợp – kiểm soát lập pháp, hành pháp, tư pháp; ĐCSVN lãnh đạo theo Điều 4 Hiến pháp 2013 & phương châm 'Dân biết, dân bàn, dân làm, dân kiểm tra'; tôn trọng quyền con người; nguyên tắc tập trung dân chủ).",
+      "Điểm khác biệt của NNPQ XHCN Việt Nam so với các NNPQ khác: mang bản chất GCCN, phục vụ lợi ích nhân dân, là công cụ chủ yếu để ĐCSVN định hướng đi lên CNXH.",
+      "Phát huy dân chủ gồm 4 định hướng (ĐCS trong sạch vững mạnh là điều kiện tiên quyết; NNPQ vững mạnh là điều kiện thực thi; nâng cao vai trò tổ chức CT-XH; hoàn thiện hệ thống giám sát, phản biện xã hội) và 4 giải pháp xây dựng nền dân chủ/NNPQ hiện nay."
+    ],
+    "keyDefinitions": [
+      {
+        "term": "Dân chủ (nghĩa gốc)",
+        "definition": "Từ cụm từ Hy Lạp cổ đại 'demoskratos' ('demos': nhân dân, 'kratos': cai trị), hiểu là nhân dân cai trị, giản lược là quyền lực của nhân dân hay quyền lực thuộc về nhân dân.",
+        "sourcePage": 27
+      },
+      {
+        "term": "Dân chủ (định nghĩa tổng quát)",
+        "definition": "Là một giá trị xã hội phản ánh những quyền cơ bản của con người; là một hình thức tổ chức nhà nước của giai cấp cầm quyền; có quá trình ra đời, phát triển cùng với lịch sử xã hội nhân loại.",
+        "sourcePage": 30
+      },
+      {
+        "term": "Dân chủ trực tiếp",
+        "definition": "Hình thức mọi công dân trực tiếp thể hiện ý chí và nguyện vọng của mình một cách bình đẳng (không phân biệt giới tính, lứa tuổi, địa vị xã hội...) để tham gia tích cực, chủ động vào hoạt động của Nhà nước; nổi bật là trưng cầu ý dân, sáng kiến công dân, sáng kiến nghị sự, bãi miễn.",
+        "sourcePage": 28
+      },
+      {
+        "term": "Dân chủ đại diện (dân chủ gián tiếp)",
+        "definition": "Phương thức thực hiện dân chủ thông qua các đại diện được nhân dân bầu chọn hoặc chỉ định (ở Việt Nam, nhân dân 'ủy quyền', giao quyền lực cho tổ chức do nhân dân trực tiếp bầu ra).",
+        "sourcePage": 28
+      },
+      {
+        "term": "Dân chủ xã hội chủ nghĩa",
+        "definition": "Nền dân chủ cao hơn về chất so với nền dân chủ tư sản; ở đó mọi quyền lực thuộc về nhân dân, dân là chủ và dân làm chủ; dân chủ và pháp luật nằm trong sự thống nhất biện chứng; được thực hiện bằng NNPQ XHCN, đặt dưới sự lãnh đạo của Đảng Cộng sản.",
+        "sourcePage": 35
+      },
+      {
+        "term": "Nội dung chủ yếu & mục đích cuối cùng của NN XHCN",
+        "definition": "Cải tạo xã hội cũ, xây dựng thành công xã hội mới.",
+        "sourcePage": 38
+      },
+      {
+        "term": "Nhà nước pháp quyền (quan niệm chung)",
+        "definition": "Kiểu nhà nước mà mọi công dân đều được giáo dục, hiểu biết và tuân thủ pháp luật, pháp luật đảm bảo tính nghiêm minh; các cơ quan nhà nước có sự phân công, phối hợp, kiểm soát lẫn nhau, tất cả vì mục tiêu phục vụ nhân dân.",
+        "sourcePage": 40
+      },
+      {
+        "term": "Bản chất dân chủ XHCN ở Việt Nam",
+        "definition": "Dựa vào NN XHCN và sự ủng hộ, giúp đỡ của nhân dân; con người là thành viên xã hội với tư cách công dân, người làm chủ; tất cả quyền lực thuộc về nhân dân, dân là gốc, là chủ, dân làm chủ.",
+        "sourcePage": 39
+      }
+    ],
+    "keyDates": [
+      {
+        "date": "Thế kỷ VII – VI TCN",
+        "event": "Thuật ngữ dân chủ ('demoskratos') ra đời tại Hy Lạp cổ đại.",
+        "sourcePage": 27
+      },
+      {
+        "date": "Tháng 4/1871",
+        "event": "Hội đồng Công xã Pari – hình thức phôi thai của nhà nước và nền dân chủ XHCN.",
+        "sourcePage": 35
+      },
+      {
+        "date": "Năm 1917",
+        "event": "Thắng lợi Cách mạng tháng Mười Nga – dấu mốc chính thức ra đời nền dân chủ XHCN.",
+        "sourcePage": 35
+      },
+      {
+        "date": "Năm 1945",
+        "event": "Chủ tịch Hồ Chí Minh đọc Tuyên ngôn độc lập, mở ra kỷ nguyên nhân dân làm chủ đất nước (minh họa slide 109, 155).",
+        "sourcePage": 28
+      },
+      {
+        "date": "Năm 1975",
+        "event": "Đại thắng mùa Xuân thống nhất đất nước (minh họa tiến trình phát triển nền DC XHCN ở Việt Nam, slide 155).",
+        "sourcePage": 39
+      },
+      {
+        "date": "Năm 2013",
+        "event": "Hiến pháp năm 2013 – Điều 4 hiến định vai trò lãnh đạo của Đảng Cộng sản Việt Nam đối với Nhà nước pháp quyền XHCN Việt Nam.",
+        "sourcePage": 40
+      }
+    ],
+    "keyPeopleWorks": [
+      {
+        "name": "Các nhà tư tưởng Hy Lạp cổ đại",
+        "contribution": "Đưa ra thuật ngữ 'demoskratos' (demos: nhân dân, kratos: cai trị) khoảng thế kỷ VII – VI TCN; gắn với Nhà nước dân chủ chủ nô ở Aten.",
+        "sourcePage": 27
+      },
+      {
+        "name": "Ph.Ăngghen",
+        "contribution": "Gọi hình thức manh nha của dân chủ trong chế độ cộng sản nguyên thủy là 'dân chủ nguyên thủy' hay 'dân chủ quân sự'.",
+        "sourcePage": 31
+      },
+      {
+        "name": "V.I.Lênin",
+        "contribution": "Khái quát con đường biện chứng của quá trình phát triển dân chủ: 'Từ chuyên chế đến dân chủ tư sản, từ dân chủ tư sản đến dân chủ vô sản; từ dân chủ vô sản đến không còn dân chủ nữa'.",
+        "sourcePage": 34
+      },
+      {
+        "name": "Chủ tịch Hồ Chí Minh",
+        "contribution": "Khẳng định 2 luận điểm nền tảng: 'Dân chủ trước hết là một giá trị nhân loại' và 'Dân chủ: dân là chủ, dân làm chủ'.",
+        "sourcePage": 29
+      }
+    ],
+    "keyNumbers": [
+      {
+        "number": "3 phương diện",
+        "meaning": "Nội dung cơ bản của dân chủ theo Mác – Lênin: quyền lực; chế độ xã hội/chính trị (hình thái nhà nước); tổ chức và quản lý xã hội (nguyên tắc dân chủ).",
+        "sourcePage": 30
+      },
+      {
+        "number": "2 lĩnh vực hàng đầu",
+        "meaning": "Dân chủ trong kinh tế và dân chủ trong chính trị – quy định và quyết định dân chủ xã hội, văn hóa – tinh thần, tư tưởng.",
+        "sourcePage": 29
+      },
+      {
+        "number": "3 nền dân chủ",
+        "meaning": "Ba chế độ dân chủ trong lịch sử nhân loại đến nay: nền DC chủ nô, nền DC tư sản, nền DC XHCN.",
+        "sourcePage": 30
+      },
+      {
+        "number": "2 giai đoạn",
+        "meaning": "Quá trình ra đời của nền DC XHCN: GĐ1 GCCN làm CM giành dân chủ; GĐ2 GCCN dùng dân chủ tổ chức NN XHCN.",
+        "sourcePage": 35
+      },
+      {
+        "number": "3 tiêu chí (7 chức năng)",
+        "meaning": "Phân loại chức năng NN XHCN: phạm vi (đối nội, đối ngoại), lĩnh vực (kinh tế, chính trị, văn hóa – xã hội), tính chất quyền lực (giai cấp – trấn áp; xã hội – tổ chức & xây dựng).",
+        "sourcePage": 38
+      },
+      {
+        "number": "5 điểm bản chất",
+        "meaning": "Bản chất nền DC XHCN ở Việt Nam: mục tiêu, bản chất, động lực, gắn với pháp luật, thực hiện trong đời sống thực tiễn.",
+        "sourcePage": 40
+      },
+      {
+        "number": "6 đặc điểm & Điều 4",
+        "meaning": "6 đặc điểm NNPQ XHCN Việt Nam; Điều 4 Hiến pháp năm 2013 quy định sự lãnh đạo của ĐCSVN.",
+        "sourcePage": 40
+      },
+      {
+        "number": "4 định hướng & 4 giải pháp",
+        "meaning": "4 nội dung phát huy dân chủ ở Việt Nam hiện nay (slide 162) và 4 giải pháp xây dựng nền dân chủ/NNPQ hiện nay (slide 163).",
+        "sourcePage": 41
+      }
+    ],
+    "commonConfusions": [
+      {
+        "topic": "CSNT có 'dân chủ nguyên thủy' vs có 'nền dân chủ'",
+        "clarify": "Trong CSNT đã có hình thức manh nha ('dân chủ nguyên thủy'/'dân chủ quân sự' theo Ph.Ăngghen) nhưng CHƯA CÓ NỀN DÂN CHỦ vì chưa có giai cấp và nhà nước.",
+        "sourcePage": 31
+      },
+      {
+        "topic": "Chế độ phong kiến có nền dân chủ không?",
+        "clarify": "KHÔNG. Chế độ phong kiến gắn với nền quân chủ phong kiến (chuyên chế), không phải nền dân chủ. Lịch sử đến nay chỉ có 3 nền dân chủ (chủ nô, tư sản, XHCN).",
+        "sourcePage": 33
+      },
+      {
+        "topic": "Chế độ CSCN 'không còn dân chủ nữa' nghĩa là gì?",
+        "clarify": "Không phải quay lại chuyên chế, mà là nền dân chủ với tư cách một hình thái nhà nước mất đi vì giai cấp và nhà nước không còn tồn tại.",
+        "sourcePage": 34
+      },
+      {
+        "topic": "Công xã Pari (1871) vs Cách mạng tháng Mười Nga (1917)",
+        "clarify": "Công xã Pari (4/1871) chỉ là hình thức phôi thai đầu tiên; nền dân chủ XHCN CHÍNH THỨC ra đời sau thắng lợi của Cách mạng tháng Mười Nga (1917).",
+        "sourcePage": 35
+      },
+      {
+        "topic": "Thống trị của giai cấp bóc lột vs giai cấp vô sản",
+        "clarify": "Giai cấp bóc lột: thiểu số thống trị đa số nhân dân lao động để duy trì địa vị. Giai cấp vô sản: ĐA SỐ thống trị THIỂU SỐ bóc lột nhằm giải phóng mình và toàn xã hội.",
+        "sourcePage": 37
+      },
+      {
+        "topic": "Vai trò hai chiều giữa DC XHCN và NN XHCN",
+        "clarify": "Dân chủ XHCN là CƠ SỞ, NỀN TẢNG của NN XHCN; còn NN XHCN là CÔNG CỤ QUAN TRỌNG thực thi quyền làm chủ của người dân. Không được đảo vai trò.",
+        "sourcePage": 39
+      },
+      {
+        "topic": "Quyền lực thống nhất ở VN vs Tam quyền phân lập tư sản",
+        "clarify": "NNPQ XHCN Việt Nam khẳng định quyền lực nhà nước là THỐNG NHẤT, có phân công rõ ràng, phối hợp nhịp nhàng và kiểm soát giữa lập pháp, hành pháp, tư pháp — KHÔNG phải tam quyền phân lập tách rời đối trọng.",
+        "sourcePage": 40
+      },
+      {
+        "topic": "Điều kiện tiên quyết vs Điều kiện để thực thi dân chủ XHCN",
+        "clarify": "Xây dựng ĐCSVN trong sạch, vững mạnh là ĐIỀU KIỆN TIÊN QUYẾT để xây dựng nền DC XHCN; còn xây dựng NNPQ XHCN vững mạnh là ĐIỀU KIỆN ĐỂ THỰC THI dân chủ XHCN.",
+        "sourcePage": 41
+      }
+    ]
+  },
+  "cram": {
+    "estimatedMinutes": "15–20 phút",
+    "coreOverview": [
+      "4.1.1 Dân chủ: Demos (nhân dân) + Kratos (cai trị), TK VII–VI TCN; Mác–Lênin 3 phương diện (quyền lực, hình thái nhà nước gồm trực tiếp & đại diện, nguyên tắc); 2 lĩnh vực hàng đầu (kinh tế, chính trị); HCM (giá trị nhân loại; dân là chủ, dân làm chủ); 3 nền DC (chủ nô – tư sản – XHCN) trong 6 hình thái; câu nói biện chứng của Lênin.",
+      "4.1.2 Dân chủ XHCN: 2 giai đoạn ra đời, phôi thai Công xã Pari (1871), chính thức sau CM tháng Mười Nga (1917); bản chất 3 mặt (chính trị: 1 đảng GCCN lãnh đạo; kinh tế: công hữu TLSX chủ yếu + phân phối theo lao động; TT-VHXH: Mác–Lênin chủ đạo); VN thực hiện qua DC gián tiếp & trực tiếp.",
+      "4.2.1 Nhà nước XHCN: Ra đời từ mâu thuẫn QHSX tư bản tư nhân – LLSX xã hội hóa cao qua CM của GCVS & NDLĐ dưới lãnh đạo ĐCS; bản chất 3 mặt (chính trị: đa số thống trị thiểu số bóc lột; kinh tế: sở hữu xã hội về TLSX chủ yếu; TT-VHXH); chức năng theo 3 tiêu chí (phạm vi 2, lĩnh vực 3, tính chất 2); mục đích cuối cùng: cải tạo xã hội cũ, xây dựng thành công xã hội mới.",
+      "4.2.2 Mối quan hệ: DC XHCN = cơ sở, nền tảng của NN XHCN; NN XHCN = công cụ quan trọng thực thi quyền làm chủ của người dân.",
+      "4.3.1 DC XHCN ở VN: 5 điểm bản chất (mục tiêu – bản chất – động lực – gắn pháp luật/kỷ cương – thực hiện thực tiễn mọi cấp, mọi lĩnh vực); dân là gốc, là chủ, dân làm chủ.",
+      "4.3.2 NNPQ XHCN VN: 6 đặc điểm (của dân do dân vì dân; Hiến pháp & pháp luật tối thượng; quyền lực thống nhất có phân công – phối hợp – kiểm soát 3 nhánh; ĐCSVN lãnh đạo theo Điều 4 HP 2013 & phương châm 'Dân biết, dân bàn, dân làm, dân kiểm tra'; tôn trọng quyền con người; tập trung dân chủ); khác biệt ở bản chất GCCN và là công cụ định hướng đi lên CNXH.",
+      "4.3.3 Phát huy & Giải pháp: 4 định hướng phát huy (Đảng = tiên quyết; NNPQ = thực thi; tổ chức CT-XH; giám sát, phản biện) + 4 giải pháp (NNPQ dưới lãnh đạo Đảng; cải cách thể chế & phương thức; cán bộ công chức trong sạch có năng lực; phòng, chống tham nhũng)."
+    ],
+    "memoryTips": [
+      {
+        "title": "Công thức 6 hình thái → 3 nền DC (0 – 1 – 0 – 2 – 3 – 0)",
+        "tip": "CSNT (0: chưa có) → CHNL (1: DC chủ nô) → PK (0: quân chủ chuyên chế) → TBCN (2: DC tư sản) → XHCN (3: DC XHCN) → CSCN (0: không còn vì hết GC, NN)."
+      },
+      {
+        "title": "Mẹo nhớ 3 phương diện dân chủ (Mác – Lênin): Q – H – N",
+        "tip": "Q = Quyền lực (thuộc về nhân dân); H = Hình thức/hình thái nhà nước (trực tiếp & đại diện); N = Nguyên tắc (nguyên tắc dân chủ)."
+      },
+      {
+        "title": "Mẹo nhớ 3 tiêu chí chức năng NN XHCN: P(2) – L(3) – T(2)",
+        "tip": "Phạm vi (2: đối nội, đối ngoại) – Lĩnh vực (3: kinh tế, chính trị, văn hóa–xã hội) – Tính chất quyền lực (2: giai cấp trấn áp, xã hội tổ chức & xây dựng)."
+      },
+      {
+        "title": "Mẹo nhớ quan hệ DC XHCN ↔ NN XHCN: 'Dân nền – Nước cụ'",
+        "tip": "Dân chủ XHCN là cơ sở, NỀN tảng; Nhà nước XHCN là công CỤ quan trọng thực thi quyền làm chủ."
+      },
+      {
+        "title": "Mẹo nhớ 5 bản chất DC XHCN ở VN: M – B – Đ – P – T",
+        "tip": "Mục tiêu – Bản chất – Động lực – Pháp luật (kỷ luật, kỷ cương) – Thực tiễn (mọi cấp, mọi lĩnh vực)."
+      },
+      {
+        "title": "Mẹo nhớ 6 đặc điểm NNPQ XHCN VN: Dân – Luật – Thống nhất – Đảng (Đ4) – Người – Tập trung",
+        "tip": "1. Của dân/do dân/vì dân; 2. Hiến pháp & pháp luật tối thượng; 3. Quyền lực thống nhất (3 nhánh); 4. Đảng lãnh đạo (Điều 4 HP 2013 + 4 vế giám sát); 5. Tôn trọng quyền con người; 6. Tập trung dân chủ."
+      },
+      {
+        "title": "Mẹo phân biệt Slide 162: 'Đảng tiên – Nước thi'",
+        "tip": "Xây dựng ĐCSVN trong sạch vững mạnh = điều kiện TIÊN quyết; Xây dựng NNPQ XHCN vững mạnh = điều kiện thực THI dân chủ XHCN."
+      }
+    ],
+    "distinctionTables": [
+      {
+        "title": "Đối chiếu 3 phương diện bản chất: Dân chủ XHCN vs Nhà nước XHCN",
+        "headers": ["Phương diện", "Dân chủ XHCN (Slide 140, 142, 143)", "Nhà nước XHCN (Slide 147–150)"],
+        "rows": [
+          [
+            "Chính trị",
+            "1 đảng duy nhất của GCCN lãnh đạo; NDLĐ làm chủ quan hệ chính trị; vừa có bản chất GCCN vừa có tính nhân dân rộng rãi, tính dân tộc sâu sắc.",
+            "Mang bản chất GCCN; thống trị của ĐA SỐ đối với THIỂU SỐ bóc lột để giải phóng mình và toàn xã hội; đại biểu ý chí chung của NDLĐ."
+          ],
+          [
+            "Kinh tế",
+            "Chế độ công hữu về TLSX chủ yếu và phân phối lợi ích theo kết quả lao động là chủ yếu.",
+            "Chịu quy định bởi chế độ sở hữu xã hội về TLSX chủ yếu; chăm lo lợi ích đại đa số NDLĐ là mục tiêu hàng đầu."
+          ],
+          [
+            "TT – VHXH",
+            "Hệ tư tưởng Mác – Lênin chủ đạo; kế thừa tinh hoa văn hóa dân tộc; tiếp thu giá trị tiến bộ nhân loại.",
+            "Nền tảng tinh thần là lý luận Mác – Lênin + giá trị văn hóa tiên tiến nhân loại + bản sắc riêng của dân tộc."
+          ]
+        ],
+        "sourcePage": 38
+      },
+      {
+        "title": "Đối chiếu 2 nhóm giải pháp tại Việt Nam hiện nay (Slide 162 – 163)",
+        "headers": ["Tiêu chí", "Phát huy dân chủ (Slide 162)", "Giải pháp xây dựng nền DC / NNPQ (Slide 163)"],
+        "rows": [
+          ["Trụ cột 1", "Xây dựng ĐCSVN trong sạch, vững mạnh (điều kiện tiên quyết)", "Xây dựng NNPQ XHCN dưới sự lãnh đạo của Đảng"],
+          ["Trụ cột 2", "Xây dựng NNPQ XHCN vững mạnh (điều kiện để thực thi)", "Cải cách thể chế và phương thức hoạt động của Nhà nước"],
+          ["Trụ cột 3", "Nâng cao vai trò các tổ chức chính trị – xã hội", "Xây dựng đội ngũ cán bộ, công chức trong sạch, có năng lực"],
+          ["Trụ cột 4", "Hoàn thiện hệ thống giám sát, phản biện xã hội", "Đấu tranh phòng, chống tham nhũng"]
+        ],
+        "sourcePage": 41
+      }
+    ],
+    "selfChecks": [
+      {
+        "question": "Thuật ngữ 'demoskratos' ra đời vào thời gian nào, ở đâu và có nghĩa gốc là gì?",
+        "answer": "Ra đời khoảng thế kỷ VII – VI TCN ở Hy Lạp cổ đại; 'demos' là nhân dân (danh từ), 'kratos' là cai trị (động từ) → nghĩa gốc: nhân dân cai trị / quyền lực thuộc về nhân dân.",
+        "sourcePage": 27
+      },
+      {
+        "question": "Theo chủ nghĩa Mác – Lênin, dân chủ bao gồm 3 phương diện cơ bản nào?",
+        "answer": "(1) Phương diện quyền lực (quyền lực thuộc về nhân dân); (2) Phương diện chế độ xã hội và chính trị (hình thức/hình thái nhà nước); (3) Phương diện tổ chức và quản lý xã hội (nguyên tắc dân chủ).",
+        "sourcePage": 30
+      },
+      {
+        "question": "Hai lĩnh vực nào của dân chủ giữ vai trò quan trọng hàng đầu và quyết định các lĩnh vực khác?",
+        "answer": "Dân chủ trong kinh tế và dân chủ trong chính trị.",
+        "sourcePage": 29
+      },
+      {
+        "question": "Cho đến nay trong lịch sử nhân loại có mấy nền (chế độ) dân chủ? Vì sao CSNT và CSCN không có nền dân chủ?",
+        "answer": "Có 3 nền dân chủ: chủ nô, tư sản, XHCN. CSNT chưa có giai cấp và nhà nước (chỉ có 'dân chủ nguyên thủy'); CSCN không còn giai cấp và nhà nước nên nền dân chủ tự mất đi.",
+        "sourcePage": 34
+      },
+      {
+        "question": "Nền dân chủ XHCN trải qua mấy giai đoạn ra đời và chính thức ra đời sau sự kiện nào?",
+        "answer": "2 giai đoạn (GĐ1: GCCN làm CM giành dân chủ; GĐ2: GCCN dùng dân chủ tổ chức NN XHCN); chính thức ra đời sau thắng lợi Cách mạng tháng Mười Nga (1917).",
+        "sourcePage": 35
+      },
+      {
+        "question": "Sự thống trị chính trị của giai cấp vô sản khác về chất so với các giai cấp bóc lột trước đây ở điểm nào?",
+        "answer": "Giai cấp bóc lột: thiểu số thống trị đa số nhân dân lao động để duy trì địa vị; Giai cấp vô sản: ĐA SỐ thống trị THIỂU SỐ bóc lột nhằm giải phóng mình và toàn thể nhân dân lao động.",
+        "sourcePage": 37
+      },
+      {
+        "question": "Nội dung chủ yếu và mục đích cuối cùng của Nhà nước XHCN là gì?",
+        "answer": "Cải tạo xã hội cũ, xây dựng thành công xã hội mới.",
+        "sourcePage": 38
+      },
+      {
+        "question": "Trình bày ngắn gọn hai chiều quan hệ giữa Dân chủ XHCN và Nhà nước XHCN.",
+        "answer": "(1) Dân chủ XHCN là cơ sở, nền tảng cho việc xây dựng và hoạt động của NN XHCN; (2) NN XHCN là công cụ quan trọng cho việc thực thi quyền làm chủ của người dân.",
+        "sourcePage": 39
+      },
+      {
+        "question": "Nêu phương châm giám sát của nhân dân và điều khoản Hiến pháp gắn với sự lãnh đạo của Đảng đối với NNPQ XHCN Việt Nam.",
+        "answer": "Điều 4 Hiến pháp năm 2013 và phương châm 'Dân biết, dân bàn, dân làm, dân kiểm tra'.",
+        "sourcePage": 40
+      },
+      {
+        "question": "Điểm khác biệt cơ bản của NNPQ XHCN Việt Nam so với các nhà nước pháp quyền khác là gì?",
+        "answer": "Mang bản chất giai cấp công nhân, phục vụ lợi ích cho nhân dân; là công cụ chủ yếu để Đảng Cộng sản Việt Nam định hướng đi lên chủ nghĩa xã hội.",
+        "sourcePage": 41
+      }
+    ],
+    "examDisclaimer": "Tài liệu ôn tập Chương 4 được biên soạn bám sát 100% nội dung slide bài giảng gốc môn Chủ nghĩa xã hội khoa học (trang 27 – 41, slide 105 – 163). Các khối có nhãn '[Ví dụ minh họa do AI bổ sung]' chỉ phục vụ liên hệ hiểu bản chất; khi làm bài thi trắc nghiệm cần ưu tiên thuật ngữ chính xác theo slide và giáo trình chính thức của môn học."
+  }
+}

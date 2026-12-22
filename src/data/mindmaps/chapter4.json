@@ -1,0 +1,278 @@
+{
+  "chapterId": 4,
+  "chapterTitle": "Chương 4: Dân chủ xã hội chủ nghĩa và nhà nước xã hội chủ nghĩa",
+  "root": {
+    "id": "ch4-root",
+    "label": "Chương 4: Dân chủ XHCN & Nhà nước XHCN",
+    "level": 0,
+    "summary": "Hệ thống kiến thức Chương 4 (Slide 105–163, PDF trang 27–41): Quan niệm và lịch sử dân chủ, nền dân chủ XHCN, nhà nước XHCN, và thực tiễn dân chủ XHCN – NNPQ XHCN ở Việt Nam.",
+    "sourcePage": 27,
+    "children": [
+      {
+        "id": "ch4-b1",
+        "label": "4.1. Dân chủ và dân chủ XHCN",
+        "level": 1,
+        "summary": "Nghiên cứu nguồn gốc, quan niệm về dân chủ, lịch sử 3 nền dân chủ và quá trình ra đời, bản chất của nền dân chủ XHCN.",
+        "sourcePage": 27,
+        "children": [
+          {
+            "id": "ch4-b1-s1",
+            "label": "4.1.1. Dân chủ và sự ra đời, phát triển của các nền dân chủ",
+            "level": 2,
+            "summary": "Nghĩa gốc demoskratos, 3 phương diện theo Mác–Lênin, quan niệm Hồ Chí Minh và 6 hình thái XH với 3 nền dân chủ trong lịch sử.",
+            "sourcePage": 27,
+            "sectionId": "ch4-4.1.1",
+            "children": [
+              {
+                "id": "ch4-b1-s1-n1",
+                "label": "Nghĩa gốc: Demoskratos (TK VII–VI TCN)",
+                "level": 3,
+                "summary": "Hy Lạp cổ đại: 'demos' (nhân dân) + 'kratos' (cai trị) → nhân dân cai trị, quyền lực thuộc về nhân dân.",
+                "sourcePage": 27,
+                "sectionId": "ch4-4.1.1"
+              },
+              {
+                "id": "ch4-b1-s1-n2",
+                "label": "Quan niệm Mác–Lênin (3 phương diện) & 2 lĩnh vực hàng đầu",
+                "level": 3,
+                "summary": "Quyền lực thuộc về dân; Hình thái nhà nước (DC trực tiếp & DC đại diện); Nguyên tắc dân chủ. 2 lĩnh vực hàng đầu: kinh tế và chính trị.",
+                "sourcePage": 30,
+                "sectionId": "ch4-4.1.1"
+              },
+              {
+                "id": "ch4-b1-s1-n3",
+                "label": "Quan niệm Hồ Chí Minh & Định nghĩa tổng quát",
+                "level": 3,
+                "summary": "HCM: giá trị nhân loại; dân là chủ, dân làm chủ. Tổng quát: giá trị xã hội + hình thức tổ chức NN giai cấp cầm quyền + tiến trình lịch sử.",
+                "sourcePage": 29,
+                "sectionId": "ch4-4.1.1"
+              },
+              {
+                "id": "ch4-b1-s1-n4",
+                "label": "3 nền DC trong 6 hình thái & câu nói Lênin",
+                "level": 3,
+                "summary": "CSNT (chưa có, 'DC nguyên thủy'–Ăngghen) → CHNL (DC chủ nô, Aten) → PK (quân chủ chuyên chế) → TBCN (DC tư sản) → XHCN (DC XHCN) → CSCN (không còn vì hết GC, NN).",
+                "sourcePage": 34,
+                "sectionId": "ch4-4.1.1"
+              }
+            ]
+          },
+          {
+            "id": "ch4-b1-s2",
+            "label": "4.1.2. Dân chủ xã hội chủ nghĩa",
+            "level": 2,
+            "summary": "Quá trình ra đời (2 giai đoạn, Công xã Pari 1871, CM tháng Mười Nga 1917), khái niệm, 3 phương diện bản chất và 2 hình thức ở VN.",
+            "sourcePage": 35,
+            "sectionId": "ch4-4.1.2",
+            "children": [
+              {
+                "id": "ch4-b1-s2-n1",
+                "label": "Quá trình ra đời (2 giai đoạn, 1871 → 1917)",
+                "level": 3,
+                "summary": "Phôi thai Công xã Pari (4/1871). GĐ1: GCCN làm CM giành DC; GĐ2: dùng DC tổ chức NN XHCN. Chính thức ra đời sau CM tháng Mười Nga (1917).",
+                "sourcePage": 35,
+                "sectionId": "ch4-4.1.2"
+              },
+              {
+                "id": "ch4-b1-s2-n2",
+                "label": "Khái niệm & Bản chất chính trị",
+                "level": 3,
+                "summary": "Cao hơn về chất so với DC tư sản; thống nhất biện chứng với pháp luật; 1 đảng duy nhất của GCCN lãnh đạo; vừa có bản chất GCCN vừa có tính nhân dân rộng rãi, tính dân tộc sâu sắc.",
+                "sourcePage": 35,
+                "sectionId": "ch4-4.1.2"
+              },
+              {
+                "id": "ch4-b1-s2-n3",
+                "label": "Bản chất kinh tế & Bản chất TT–VHXH",
+                "level": 3,
+                "summary": "Kinh tế: công hữu TLSX chủ yếu + phân phối theo kết quả lao động là chủ yếu. TT–VHXH: hệ tư tưởng Mác–Lênin chủ đạo + tinh hoa dân tộc + tiến bộ nhân loại.",
+                "sourcePage": 36,
+                "sectionId": "ch4-4.1.2"
+              },
+              {
+                "id": "ch4-b1-s2-n4",
+                "label": "Hình thức thực hiện ở Việt Nam",
+                "level": 3,
+                "summary": "Dân chủ gián tiếp (đại diện – nhân dân 'ủy quyền' cho tổ chức mình bầu ra) và dân chủ trực tiếp (hành động trực tiếp thực hiện quyền làm chủ).",
+                "sourcePage": 36,
+                "sectionId": "ch4-4.1.2"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ch4-b2",
+        "label": "4.2. Nhà nước xã hội chủ nghĩa",
+        "level": 1,
+        "summary": "Sự ra đời, bản chất trên 3 phương diện, phân loại chức năng theo 3 tiêu chí và mối quan hệ biện chứng với dân chủ XHCN.",
+        "sourcePage": 36,
+        "children": [
+          {
+            "id": "ch4-b2-s1",
+            "label": "4.2.1. Sự ra đời, bản chất và chức năng của NN XHCN",
+            "level": 2,
+            "summary": "Nguồn gốc cách mạng, bản chất mới khác nhà nước bóc lột, 3 tiêu chí phân loại chức năng và mục đích cuối cùng.",
+            "sourcePage": 37,
+            "sectionId": "ch4-4.2.1",
+            "children": [
+              {
+                "id": "ch4-b2-s1-n1",
+                "label": "Sự ra đời của NN XHCN",
+                "level": 3,
+                "summary": "Từ khát vọng lịch sử, mâu thuẫn gay gắt giữa QHSX tư bản tư nhân với tính chất xã hội hóa cao của LLSX; kết quả CM của GCVS & NDLĐ dưới sự lãnh đạo của ĐCS.",
+                "sourcePage": 37,
+                "sectionId": "ch4-4.2.1"
+              },
+              {
+                "id": "ch4-b2-s1-n2",
+                "label": "Bản chất 3 phương diện (Chính trị – Kinh tế – TT-VHXH)",
+                "level": 3,
+                "summary": "Chính trị: đa số thống trị thiểu số bóc lột, đại biểu ý chí chung NDLĐ. Kinh tế: sở hữu xã hội về TLSX chủ yếu, chăm lo đa số NDLĐ là mục tiêu hàng đầu. TT–VHXH: Mác–Lênin, văn hóa tiên tiến nhân loại, bản sắc dân tộc.",
+                "sourcePage": 38,
+                "sectionId": "ch4-4.2.1"
+              },
+              {
+                "id": "ch4-b2-s1-n3",
+                "label": "Chức năng phân loại theo 3 tiêu chí",
+                "level": 3,
+                "summary": "Phạm vi: đối nội, đối ngoại. Lĩnh vực: kinh tế, chính trị, văn hóa – xã hội. Tính chất quyền lực: giai cấp (trấn áp) và xã hội (tổ chức và xây dựng).",
+                "sourcePage": 38,
+                "sectionId": "ch4-4.2.1"
+              },
+              {
+                "id": "ch4-b2-s1-n4",
+                "label": "Nội dung chủ yếu & Mục đích cuối cùng",
+                "level": 3,
+                "summary": "Cải tạo xã hội cũ, xây dựng thành công xã hội mới.",
+                "sourcePage": 38,
+                "sectionId": "ch4-4.2.1"
+              }
+            ]
+          },
+          {
+            "id": "ch4-b2-s2",
+            "label": "4.2.2. Mối quan hệ giữa DC XHCN và NN XHCN",
+            "level": 2,
+            "summary": "Quan hệ biện chứng hai chiều giữa nền tảng dân chủ và công cụ nhà nước.",
+            "sourcePage": 39,
+            "sectionId": "ch4-4.2.2",
+            "children": [
+              {
+                "id": "ch4-b2-s2-n1",
+                "label": "DC XHCN là cơ sở, nền tảng",
+                "level": 3,
+                "summary": "Dân chủ xã hội chủ nghĩa là cơ sở, nền tảng cho việc xây dựng và hoạt động của nhà nước xã hội chủ nghĩa.",
+                "sourcePage": 39,
+                "sectionId": "ch4-4.2.2"
+              },
+              {
+                "id": "ch4-b2-s2-n2",
+                "label": "NN XHCN là công cụ quan trọng",
+                "level": 3,
+                "summary": "Nhà nước xã hội chủ nghĩa trở thành công cụ quan trọng cho việc thực thi quyền làm chủ của người dân.",
+                "sourcePage": 39,
+                "sectionId": "ch4-4.2.2"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ch4-b3",
+        "label": "4.3. Dân chủ XHCN và NNPQ XHCN ở Việt Nam",
+        "level": 1,
+        "summary": "Bản chất nền dân chủ XHCN ở Việt Nam, 6 đặc điểm và điểm khác biệt của NNPQ XHCN VN, cùng các định hướng và giải pháp hiện nay.",
+        "sourcePage": 39,
+        "children": [
+          {
+            "id": "ch4-b3-s1",
+            "label": "4.3.1. Dân chủ xã hội chủ nghĩa ở Việt Nam",
+            "level": 2,
+            "summary": "Quá trình phát triển và 5 điểm bản chất của nền dân chủ XHCN ở Việt Nam.",
+            "sourcePage": 39,
+            "sectionId": "ch4-4.3.1",
+            "children": [
+              {
+                "id": "ch4-b3-s1-n1",
+                "label": "Nền tảng & Vị thế nhân dân",
+                "level": 3,
+                "summary": "Dựa vào NN XHCN và sự ủng hộ, giúp đỡ của nhân dân; dân là gốc, là chủ, dân làm chủ; con người có tư cách công dân, người làm chủ.",
+                "sourcePage": 39,
+                "sectionId": "ch4-4.3.1"
+              },
+              {
+                "id": "ch4-b3-s1-n2",
+                "label": "5 biểu hiện bản chất DC XHCN ở VN",
+                "level": 3,
+                "summary": "(1) Mục tiêu (dân giàu, nước mạnh, dân chủ, công bằng, văn minh); (2) Bản chất; (3) Động lực; (4) Gắn pháp luật (kỷ luật, kỷ cương); (5) Thực hiện thực tiễn mọi cấp, mọi lĩnh vực.",
+                "sourcePage": 40,
+                "sectionId": "ch4-4.3.1"
+              }
+            ]
+          },
+          {
+            "id": "ch4-b3-s2",
+            "label": "4.3.2. Nhà nước pháp quyền XHCN Việt Nam",
+            "level": 2,
+            "summary": "Quan niệm chung về NNPQ, 6 đặc điểm NNPQ XHCN VN và điểm khác biệt với các NNPQ khác.",
+            "sourcePage": 40,
+            "sectionId": "ch4-4.3.2",
+            "children": [
+              {
+                "id": "ch4-b3-s2-n1",
+                "label": "Quan niệm chung & Chủ trương của Đảng",
+                "level": 3,
+                "summary": "Công dân hiểu và tuân thủ pháp luật, pháp luật nghiêm minh; cơ quan NN phân công, phối hợp, kiểm soát vì phục vụ nhân dân. Chủ trương: NNPQ của dân, do dân, vì dân.",
+                "sourcePage": 40,
+                "sectionId": "ch4-4.3.2"
+              },
+              {
+                "id": "ch4-b3-s2-n2",
+                "label": "6 đặc điểm NNPQ XHCN Việt Nam",
+                "level": 3,
+                "summary": "(1) Của dân, do dân, vì dân; (2) Hiến pháp & pháp luật tối thượng; (3) Quyền lực thống nhất (phân công, phối hợp, kiểm soát 3 nhánh); (4) ĐCSVN lãnh đạo (Điều 4 HP 2013) & phương châm 'Dân biết, dân bàn, dân làm, dân kiểm tra'; (5) Tôn trọng quyền con người; (6) Tập trung dân chủ.",
+                "sourcePage": 40,
+                "sectionId": "ch4-4.3.2"
+              },
+              {
+                "id": "ch4-b3-s2-n3",
+                "label": "Điểm khác biệt so với các NNPQ khác",
+                "level": 3,
+                "summary": "Mang bản chất giai cấp công nhân, phục vụ lợi ích nhân dân; là công cụ chủ yếu để ĐCSVN định hướng đi lên CNXH.",
+                "sourcePage": 41,
+                "sectionId": "ch4-4.3.2"
+              }
+            ]
+          },
+          {
+            "id": "ch4-b3-s3",
+            "label": "4.3.3. Phát huy dân chủ & Giải pháp xây dựng hiện nay",
+            "level": 2,
+            "summary": "4 định hướng phát huy dân chủ và 4 giải pháp xây dựng nền dân chủ / NNPQ XHCN hiện nay.",
+            "sourcePage": 41,
+            "sectionId": "ch4-4.3.3",
+            "children": [
+              {
+                "id": "ch4-b3-s3-n1",
+                "label": "4 định hướng phát huy dân chủ (Slide 162)",
+                "level": 3,
+                "summary": "Xây dựng ĐCSVN trong sạch vững mạnh (điều kiện tiên quyết); Xây dựng NNPQ XHCN vững mạnh (điều kiện thực thi); Nâng cao vai trò tổ chức CT–XH; Hoàn thiện hệ thống giám sát, phản biện xã hội.",
+                "sourcePage": 41,
+                "sectionId": "ch4-4.3.3"
+              },
+              {
+                "id": "ch4-b3-s3-n2",
+                "label": "4 giải pháp xây dựng hiện nay (Slide 163)",
+                "level": 3,
+                "summary": "Xây dựng NNPQ XHCN dưới sự lãnh đạo của Đảng; Cải cách thể chế và phương thức hoạt động của NN; Xây dựng đội ngũ cán bộ, công chức trong sạch, có năng lực; Đấu tranh phòng, chống tham nhũng.",
+                "sourcePage": 41,
+                "sectionId": "ch4-4.3.3"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

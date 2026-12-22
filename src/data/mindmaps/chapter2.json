@@ -1,0 +1,315 @@
+{
+  "chapterId": 2,
+  "chapterTitle": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+  "root": {
+    "id": "ch2-root",
+    "label": "Chương 2: Sứ mệnh lịch sử của giai cấp công nhân",
+    "level": 0,
+    "summary": "Phạm trù cơ bản nhất, xuất phát điểm của CNXHKH và trọng điểm đấu tranh tư tưởng lý luận hiện nay (Trang 7–17, Slide 26–68).",
+    "sourcePage": 7,
+    "children": [
+      {
+        "id": "ch2-m1",
+        "label": "2.1. Quan niệm cơ bản của CN Mác – Lênin về GCCN và SMLS thế giới",
+        "level": 1,
+        "summary": "Làm rõ khái niệm, 3 đặc điểm, nội dung tổng quát và 3 lĩnh vực SMLS, cùng điều kiện khách quan và chủ quan.",
+        "sourcePage": 7,
+        "sectionId": "ch2-2.1.1",
+        "children": [
+          {
+            "id": "ch2-m1-1",
+            "label": "2.1.1. Khái niệm và đặc điểm của GCCN",
+            "level": 2,
+            "summary": "Xác định GCCN trên 2 phương diện (kinh tế - kỹ thuật & chính trị - xã hội) và 3 đặc điểm cơ bản.",
+            "sourcePage": 7,
+            "sectionId": "ch2-2.1.1",
+            "children": [
+              {
+                "id": "ch2-m1-1-1",
+                "label": "Khái niệm GCCN",
+                "level": 3,
+                "summary": "Lao động bằng phương thức công nghiệp hiện đại, đại biểu PTSX xã hội hóa cao; làm thuê không có TLSX, bị bóc lột GTTD, lợi ích đối lập GCTS; có SMLS phủ định CNTB, xây dựng CNXH & CNCS.",
+                "sourcePage": 7,
+                "sectionId": "ch2-2.1.1"
+              },
+              {
+                "id": "ch2-m1-1-2",
+                "label": "Ba đặc điểm của GCCN",
+                "level": 3,
+                "summary": "(1) Công cụ máy móc, năng suất cao, xã hội hóa; (2) Sản phẩm & chủ thể đại công nghiệp, đại biểu LLSX & PTSX tiên tiến; (3) Tính tổ chức, kỷ luật, hợp tác, tinh thần cách mạng triệt để.",
+                "sourcePage": 8,
+                "sectionId": "ch2-2.1.1"
+              },
+              {
+                "id": "ch2-m1-1-3",
+                "label": "Trích dẫn C.Mác & Ph.Ăngghen",
+                "level": 3,
+                "summary": "GCTS sản sinh ra 'người đào huyệt chôn chính nó'; sự sụp đổ của GCTS và thắng lợi của GCVS đều là tất yếu như nhau.",
+                "sourcePage": 8,
+                "sectionId": "ch2-2.1.1"
+              }
+            ]
+          },
+          {
+            "id": "ch2-m1-2",
+            "label": "2.1.2. Nội dung SMLS của GCCN",
+            "level": 2,
+            "summary": "SMLS tổng quát, mục tiêu cao nhất và 3 lĩnh vực nội dung cụ thể.",
+            "sourcePage": 8,
+            "sectionId": "ch2-2.1.2",
+            "children": [
+              {
+                "id": "ch2-m1-2-1",
+                "label": "Tổng quát & Mục tiêu cao nhất",
+                "level": 3,
+                "summary": "Thông qua chính đảng tiền phong xóa bỏ bóc lột và CNTB, xây CNCS văn minh; mục tiêu cao nhất là giải phóng GCCN và nhân dân lao động khỏi áp bức bóc lột.",
+                "sourcePage": 8,
+                "sectionId": "ch2-2.1.2"
+              },
+              {
+                "id": "ch2-m1-2-2",
+                "label": "Nội dung kinh tế",
+                "level": 3,
+                "summary": "Sản xuất của cải vật chất ngày càng nhiều, tạo tiền đề vật chất - kỹ thuật; cơ sở chấm dứt vĩnh viễn bóc lột là LLSX xã hội hóa cao hiện đại + chế độ công hữu TLSX.",
+                "sourcePage": 9,
+                "sectionId": "ch2-2.1.2"
+              },
+              {
+                "id": "ch2-m1-2-3",
+                "label": "Nội dung chính trị - xã hội",
+                "level": 3,
+                "summary": "Dưới sự lãnh đạo của ĐCS, đấu tranh giành chính quyền, xóa bỏ CNTB và chế độ bóc lột, xây dựng nhà nước mới của nhân dân.",
+                "sourcePage": 9,
+                "sectionId": "ch2-2.1.2"
+              },
+              {
+                "id": "ch2-m1-2-4",
+                "label": "Nội dung văn hóa, tư tưởng",
+                "level": 3,
+                "summary": "Xây dựng hệ giá trị mới (lao động, công bằng, dân chủ, bình đẳng, tự do); tiền đề là GCCN phải được giác ngộ Chủ nghĩa Mác – Lênin.",
+                "sourcePage": 9,
+                "sectionId": "ch2-2.1.2"
+              }
+            ]
+          },
+          {
+            "id": "ch2-m1-3",
+            "label": "2.1.3. Điều kiện quy định và thực hiện SMLS",
+            "level": 2,
+            "summary": "Gồm 2 điều kiện khách quan quy định SMLS và 3 điều kiện chủ quan để thực hiện thắng lợi.",
+            "sourcePage": 9,
+            "sectionId": "ch2-2.1.3",
+            "children": [
+              {
+                "id": "ch2-m1-3-1",
+                "label": "Điều kiện khách quan (2 địa vị)",
+                "level": 3,
+                "summary": "(1) Địa vị kinh tế: sản xuất của cải vật chất chủ yếu, quyết định phát triển XH; (2) Địa vị chính trị - xã hội: đối lập GCTS, thống nhất lợi ích đa số nhân dân, ý thức tổ chức kỷ luật cao.",
+                "sourcePage": 10,
+                "sectionId": "ch2-2.1.3"
+              },
+              {
+                "id": "ch2-m1-3-2",
+                "label": "Điều kiện chủ quan (3 nhân tố)",
+                "level": 3,
+                "summary": "(1) Phát triển số lượng & chất lượng GCCN; (2) ĐCS là nhân tố chủ quan quan trọng nhất; (3) Xây dựng khối liên minh GCCN với GCND & tầng lớp lao động khác.",
+                "sourcePage": 11,
+                "sectionId": "ch2-2.1.3"
+              },
+              {
+                "id": "ch2-m1-3-3",
+                "label": "Quy luật ra đời ĐCS & phát kiến Hồ Chí Minh",
+                "level": 3,
+                "summary": "Phổ biến: CNXHKH + phong trào công nhân. Đặc thù Việt Nam (Hồ Chí Minh): CN Mác – Lênin + phong trào công nhân + phong trào yêu nước.",
+                "sourcePage": 11,
+                "sectionId": "ch2-2.1.3"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ch2-m2",
+        "label": "2.2. GCCN và thực hiện SMLS trong thời đại ngày nay",
+        "level": 1,
+        "summary": "Nhận diện các điểm tương đối ổn định, 4 biến đổi khác biệt và nội dung thực hiện SMLS trên thế giới hiện nay.",
+        "sourcePage": 12,
+        "sectionId": "ch2-2.2",
+        "children": [
+          {
+            "id": "ch2-m2-1",
+            "label": "2.2.1. Giai cấp công nhân hiện nay",
+            "level": 2,
+            "summary": "Đối chiếu GCCN hiện đại với GCCN truyền thống thế kỷ XIX.",
+            "sourcePage": 12,
+            "sectionId": "ch2-2.2",
+            "children": [
+              {
+                "id": "ch2-m2-1-1",
+                "label": "3 điểm tương đối ổn định",
+                "level": 3,
+                "summary": "Vẫn là LLSX hàng đầu; vẫn bị GCTS & CNTB bóc lột GTTD (kể cả trong nhà máy robot tự động); xung đột lợi ích tư bản – lao động vẫn tồn tại.",
+                "sourcePage": 12,
+                "sectionId": "ch2-2.2"
+              },
+              {
+                "id": "ch2-m2-1-2",
+                "label": "4 biến đổi & khác biệt",
+                "level": 3,
+                "summary": "Trí tuệ hóa (CN tri thức – câu Lê Quý Đôn); tham gia sở hữu ('trung lưu hóa' – cổ phiếu); biểu hiện mới về xã hội hóa lao động; trở thành GC lãnh đạo qua ĐCS ở một số nước XHCN.",
+                "sourcePage": 13,
+                "sectionId": "ch2-2.2"
+              }
+            ]
+          },
+          {
+            "id": "ch2-m2-2",
+            "label": "2.2.2. Thực hiện SMLS trên thế giới hiện nay",
+            "level": 2,
+            "summary": "Triển khai trên 3 lĩnh vực kinh tế, chính trị - xã hội và văn hóa - tư tưởng.",
+            "sourcePage": 14,
+            "sectionId": "ch2-2.2",
+            "children": [
+              {
+                "id": "ch2-m2-2-1",
+                "label": "Nội dung kinh tế hiện nay",
+                "level": 3,
+                "summary": "Vẫn giữ vai trò sản xuất vật chất chủ yếu cho xã hội, quyết định sự tồn tại của xã hội.",
+                "sourcePage": 14,
+                "sectionId": "ch2-2.2"
+              },
+              {
+                "id": "ch2-m2-2-2",
+                "label": "Nội dung chính trị - xã hội hiện nay",
+                "level": 3,
+                "summary": "Nước TBCN: đấu tranh trực tiếp chống bất công và bất bình đẳng xã hội. Nước định hướng XHCN: GCCN lãnh đạo nhân dân xây dựng CNXH.",
+                "sourcePage": 15,
+                "sectionId": "ch2-2.2"
+              },
+              {
+                "id": "ch2-m2-2-3",
+                "label": "Nội dung văn hóa - tư tưởng hiện nay",
+                "level": 3,
+                "summary": "Đấu tranh bảo vệ nền tảng tư tưởng của ĐCS, giáo dục nhận thức và củng cố niềm tin khoa học đối với lý tưởng, mục tiêu của CNXH.",
+                "sourcePage": 15,
+                "sectionId": "ch2-2.2"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ch2-m3",
+        "label": "2.3. Sứ mệnh lịch sử của GCCN Việt Nam",
+        "level": 1,
+        "summary": "Đặc điểm lịch sử, 3 nội dung SMLS hiện nay, phương hướng Đại hội XII và 5 giải pháp xây dựng GCCN Việt Nam.",
+        "sourcePage": 15,
+        "sectionId": "ch2-2.3.1-2",
+        "children": [
+          {
+            "id": "ch2-m3-1",
+            "label": "2.3.1. Đặc điểm của GCCN Việt Nam",
+            "level": 2,
+            "summary": "Ba đặc điểm lịch sử - xã hội đặc thù hình thành bản chất cách mạng kiên định.",
+            "sourcePage": 15,
+            "sectionId": "ch2-2.3.1-2",
+            "children": [
+              {
+                "id": "ch2-m3-1-1",
+                "label": "Ra đời trước GCTS đầu thế kỷ XX",
+                "level": 3,
+                "summary": "Sớm trưởng thành về chính trị, độc lập nắm quyền lãnh đạo cách mạng Việt Nam.",
+                "sourcePage": 15,
+                "sectionId": "ch2-2.3.1-2"
+              },
+              {
+                "id": "ch2-m3-1-2",
+                "label": "Đối kháng trực tiếp tư bản thực dân Pháp",
+                "level": 3,
+                "summary": "Kết hợp chặt chẽ giữa giải phóng giai cấp và giải phóng dân tộc ngay từ đầu.",
+                "sourcePage": 15,
+                "sectionId": "ch2-2.3.1-2"
+              },
+              {
+                "id": "ch2-m3-1-3",
+                "label": "Gắn bó mật thiết với nhân dân",
+                "level": 3,
+                "summary": "Xuất thân chủ yếu từ nông dân và lao động nghèo, tạo cơ sở tự nhiên cho khối đại đoàn kết toàn dân tộc.",
+                "sourcePage": 15,
+                "sectionId": "ch2-2.3.1-2"
+              }
+            ]
+          },
+          {
+            "id": "ch2-m3-2",
+            "label": "2.3.2. Nội dung SMLS GCCN Việt Nam hiện nay",
+            "level": 2,
+            "summary": "Triển khai cụ thể trên 3 lĩnh vực kinh tế, chính trị - xã hội và văn hóa - tư tưởng (Slide ghi 3.2).",
+            "sourcePage": 16,
+            "sectionId": "ch2-2.3.1-2",
+            "children": [
+              {
+                "id": "ch2-m3-2-1",
+                "label": "Nội dung kinh tế VN",
+                "level": 3,
+                "summary": "Nhân lực chủ yếu phát triển KTTT hiện đại; khắc phục tâm lý tiểu nông; đi đầu CNH-HĐH; thực hiện liên minh công - nông - trí thức phát triển nông nghiệp bền vững.",
+                "sourcePage": 16,
+                "sectionId": "ch2-2.3.1-2"
+              },
+              {
+                "id": "ch2-m3-2-2",
+                "label": "Nội dung chính trị - xã hội VN",
+                "level": 3,
+                "summary": "Giữ vững sự lãnh đạo và bản chất GCCN của Đảng, vai trò tiên phong gương mẫu của đảng viên; chỉnh đốn Đảng, chống suy thoái, 'tự diễn biến', 'tự chuyển hóa'.",
+                "sourcePage": 16,
+                "sectionId": "ch2-2.3.1-2"
+              },
+              {
+                "id": "ch2-m3-2-3",
+                "label": "Nội dung văn hóa - tư tưởng VN",
+                "level": 3,
+                "summary": "Xây dựng nền văn hóa VN tiên tiến, đậm đà bản sắc dân tộc với cốt lõi là xây dựng con người mới XHCN, tác phong công nghiệp văn minh, hiện đại.",
+                "sourcePage": 17,
+                "sectionId": "ch2-2.3.1-2"
+              }
+            ]
+          },
+          {
+            "id": "ch2-m3-3",
+            "label": "2.3.3. Phương hướng & 5 giải pháp xây dựng GCCN VN",
+            "level": 2,
+            "summary": "Phương hướng Đại hội XII và 5 giải pháp đồng bộ xây dựng GCCN Việt Nam lớn mạnh.",
+            "sourcePage": 17,
+            "sectionId": "ch2-2.3.3",
+            "children": [
+              {
+                "id": "ch2-m3-3-1",
+                "label": "Phương hướng Đại hội XII",
+                "level": 3,
+                "summary": "Phát triển số lượng & chất lượng; nâng cao bản lĩnh chính trị, trình độ, kỷ luật; bảo đảm việc làm, nhà ở, phúc lợi; hoàn thiện chính sách tiền lương, BHXH, BHYT, BHTN.",
+                "sourcePage": 17,
+                "sectionId": "ch2-2.3.3"
+              },
+              {
+                "id": "ch2-m3-3-2",
+                "label": "Giải pháp 1 – 3 (Nhận thức, Liên minh, Chiến lược)",
+                "level": 3,
+                "summary": "(1) Kiên định GCCN lãnh đạo qua ĐCSVN; (2) Gắn với liên minh công - nông - trí thức - doanh nhân; (3) Gắn chiến lược xây dựng GCCN với KT-XH, CNH-HĐH, hội nhập quốc tế.",
+                "sourcePage": 17,
+                "sectionId": "ch2-2.3.3"
+              },
+              {
+                "id": "ch2-m3-3-3",
+                "label": "Giải pháp 4 – 5 (Trí thức hóa & Trách nhiệm)",
+                "level": 3,
+                "summary": "(4) Đào tạo, bồi dưỡng, không ngừng trí thức hóa GCCN; (5) Trách nhiệm của cả hệ thống chính trị, toàn xã hội, bản thân công nhân và sự đóng góp của người sử dụng lao động.",
+                "sourcePage": 17,
+                "sectionId": "ch2-2.3.3"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

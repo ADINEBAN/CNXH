@@ -1,0 +1,286 @@
+{
+  "chapterId": 3,
+  "chapterTitle": "Chương 3: Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+  "root": {
+    "id": "ch3-root",
+    "label": "Chương 3: CNXH & Thời kỳ quá độ lên CNXH",
+    "level": 0,
+    "summary": "Lý luận Mác - Lênin về chủ nghĩa xã hội, thời kỳ quá độ lên chủ nghĩa xã hội và con đường quá độ bỏ qua chế độ TBCN ở Việt Nam (Slides 69 – 104, tr. 18 – 26).",
+    "sourcePage": 18,
+    "children": [
+      {
+        "id": "ch3-m1",
+        "label": "3.1. Chủ nghĩa xã hội",
+        "level": 1,
+        "summary": "Khái niệm CNXH theo 4 cách tiếp cận, phân kỳ hình thái KT-XH CSCN, điều kiện ra đời và 6 đặc trưng bản chất của CNXH.",
+        "sourcePage": 18,
+        "children": [
+          {
+            "id": "ch3-m1-1",
+            "label": "Khái niệm & Phân kỳ hình thái KT-XH CSCN (3.1.1)",
+            "level": 2,
+            "summary": "CNXH là giai đoạn đầu của hình thái KT-XH CSCN, hình thành theo quy luật lịch sử - tự nhiên.",
+            "sourcePage": 19,
+            "sectionId": "ch3-3.1.1-2",
+            "children": [
+              {
+                "id": "ch3-m1-1-1",
+                "label": "4 cách tiếp cận CNXH",
+                "level": 3,
+                "summary": "Phong trào thực tiễn; trào lưu tư tưởng - lý luận; khoa học CNXHKH; chế độ xã hội tốt đẹp (giai đoạn đầu hình thái KT-XH CSCN).",
+                "sourcePage": 18,
+                "sectionId": "ch3-3.1.1-2"
+              },
+              {
+                "id": "ch3-m1-1-2",
+                "label": "2 tiền đề vật chất",
+                "level": 3,
+                "summary": "Sự thay thế TBCN bằng CSCN là quá trình lịch sử - tự nhiên qua CM XHCN từ 2 tiền đề: phát triển LLSX và trưởng thành GCCN.",
+                "sourcePage": 19,
+                "sectionId": "ch3-3.1.1-2"
+              },
+              {
+                "id": "ch3-m1-1-3",
+                "label": "2 giai đoạn phát triển",
+                "level": 3,
+                "summary": "Giai đoạn thấp (TKQĐ lên CNCS) và Giai đoạn cao (XH CSCN).",
+                "sourcePage": 19,
+                "sectionId": "ch3-3.1.1-2"
+              }
+            ]
+          },
+          {
+            "id": "ch3-m1-2",
+            "label": "Điều kiện ra đời CNXH (3.1.2)",
+            "level": 2,
+            "summary": "Ra đời từ mâu thuẫn kinh tế cơ bản và mâu thuẫn chính trị - xã hội gay gắt trong lòng CNTB.",
+            "sourcePage": 19,
+            "sectionId": "ch3-3.1.1-2",
+            "children": [
+              {
+                "id": "ch3-m1-2-1",
+                "label": "Điều kiện kinh tế",
+                "level": 3,
+                "summary": "LLSX cơ khí hóa, hiện đại hóa, xã hội hóa cao >< QHSX chiếm hữu tư nhân TBCN (QHSX trở thành xiềng xích của LLSX).",
+                "sourcePage": 20,
+                "sectionId": "ch3-3.1.1-2"
+              },
+              {
+                "id": "ch3-m1-2-2",
+                "label": "Điều kiện chính trị - xã hội",
+                "level": 3,
+                "summary": "GCCN hiện đại >< GCTS lỗi thời; CM vô sản do ĐCS lãnh đạo, thực tế bằng bạo lực CM (con đường hòa bình về lý thuyết có thể nhưng vô cùng hiếm, quý và chưa xảy ra).",
+                "sourcePage": 20,
+                "sectionId": "ch3-3.1.1-2"
+              }
+            ]
+          },
+          {
+            "id": "ch3-m1-3",
+            "label": "6 đặc trưng bản chất của CNXH (3.1.3)",
+            "level": 2,
+            "summary": "Sáu đặc trưng thể hiện bản chất ưu việt của chế độ xã hội chủ nghĩa trên các phương diện cơ bản.",
+            "sourcePage": 21,
+            "sectionId": "ch3-3.1.3",
+            "children": [
+              {
+                "id": "ch3-m1-3-1",
+                "label": "Giải phóng toàn diện & NDLĐ làm chủ",
+                "level": 3,
+                "summary": "Giải phóng giai cấp, dân tộc, xã hội, con người phát triển toàn diện (ĐT 1); xã hội do nhân dân lao động làm chủ (ĐT 3).",
+                "sourcePage": 20,
+                "sectionId": "ch3-3.1.3"
+              },
+              {
+                "id": "ch3-m1-3-2",
+                "label": "Kinh tế phát triển cao (công hữu TLSX chủ yếu)",
+                "level": 3,
+                "summary": "Đặc trưng về phương diện kinh tế: dựa trên LLSX hiện đại và chế độ công hữu về TLSX chủ yếu (ĐT 2).",
+                "sourcePage": 21,
+                "sectionId": "ch3-3.1.3"
+              },
+              {
+                "id": "ch3-m1-3-3",
+                "label": "Nhà nước kiểu mới mang bản chất GCCN",
+                "level": 3,
+                "summary": "Đại biểu cho lợi ích, quyền lực và ý chí của nhân dân lao động (ĐT 4).",
+                "sourcePage": 21,
+                "sectionId": "ch3-3.1.3"
+              },
+              {
+                "id": "ch3-m1-3-4",
+                "label": "Văn hóa phát triển cao & Đoàn kết, hữu nghị",
+                "level": 3,
+                "summary": "Kế thừa giá trị văn hóa dân tộc và tinh hoa nhân loại (ĐT 5); bình đẳng, đoàn kết dân tộc và hữu nghị, hợp tác quốc tế (ĐT 6).",
+                "sourcePage": 22,
+                "sectionId": "ch3-3.1.3"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ch3-m2",
+        "label": "3.2. Thời kỳ quá độ lên CNXH",
+        "level": 1,
+        "summary": "Ví như \"những cơn đau đẻ kéo dài\", bao gồm tính tất yếu khách quan, 2 kiểu quá độ, thực chất và đặc điểm đan xen trên 4 lĩnh vực.",
+        "sourcePage": 22,
+        "children": [
+          {
+            "id": "ch3-m2-1",
+            "label": "Tính tất yếu & Thực chất TKQĐ (3.2.1)",
+            "level": 2,
+            "summary": "Thời kỳ cải biến cách mạng từ xã hội tiền TBCN và TBCN sang xã hội XHCN với 2 kiểu quá độ.",
+            "sourcePage": 22,
+            "sectionId": "ch3-3.2.1",
+            "children": [
+              {
+                "id": "ch3-m2-1-1",
+                "label": "Quá độ trực tiếp (Mác – Ăngghen)",
+                "level": 3,
+                "summary": "Từ CNTB lên CNCS ở nước tư bản phát triển; Giai đoạn thấp = TKQĐ lên CNCS, sau đó là Giai đoạn cao (CNCS).",
+                "sourcePage": 22,
+                "sectionId": "ch3-3.2.1"
+              },
+              {
+                "id": "ch3-m2-1-2",
+                "label": "Quá độ gián tiếp (V.I. Lênin)",
+                "level": 3,
+                "summary": "Từ nước tiền tư bản hoặc chưa qua CNTB phát triển; Giai đoạn thấp (CNXH) gồm TKQĐ lên CNXH → CNXH, rồi tới Giai đoạn cao (CNCS).",
+                "sourcePage": 22,
+                "sectionId": "ch3-3.2.1"
+              },
+              {
+                "id": "ch3-m2-1-3",
+                "label": "Thực chất cải biến cách mạng",
+                "level": 3,
+                "summary": "Cải biến cách mạng toàn diện từ xã hội tiền TBCN và TBCN sang xã hội XHCN.",
+                "sourcePage": 22,
+                "sectionId": "ch3-3.2.1"
+              }
+            ]
+          },
+          {
+            "id": "ch3-m2-2",
+            "label": "Đặc điểm \"đan xen\" trên 4 lĩnh vực (3.2.2)",
+            "level": 2,
+            "summary": "Thời kỳ lâu dài, gian khổ từ khi giành chính quyền đến khi xây dựng thành công CNXH; đan xen cái cũ và cái mới.",
+            "sourcePage": 22,
+            "sectionId": "ch3-3.2.2",
+            "children": [
+              {
+                "id": "ch3-m2-2-1",
+                "label": "Lĩnh vực Kinh tế",
+                "level": 3,
+                "summary": "Tồn tại nền kinh tế nhiều thành phần, trong đó có thành phần đối lập.",
+                "sourcePage": 23,
+                "sectionId": "ch3-3.2.2"
+              },
+              {
+                "id": "ch3-m2-2-2",
+                "label": "Lĩnh vực Chính trị",
+                "level": 3,
+                "summary": "Thiết lập, tăng cường chuyên chính vô sản: GCCN nắm quyền lực nhà nước trấn áp GCTS, xây dựng xã hội không giai cấp.",
+                "sourcePage": 23,
+                "sectionId": "ch3-3.2.2"
+              },
+              {
+                "id": "ch3-m2-2-3",
+                "label": "Lĩnh vực Tư tưởng – Văn hóa",
+                "level": 3,
+                "summary": "Tồn tại nhiều tư tưởng (chủ yếu tư tưởng vô sản và tư sản); ĐCS lãnh đạo xây văn hóa mới XHCN tiếp thu văn hóa dân tộc và tinh hoa nhân loại.",
+                "sourcePage": 23,
+                "sectionId": "ch3-3.2.2"
+              },
+              {
+                "id": "ch3-m2-2-4",
+                "label": "Lĩnh vực Xã hội",
+                "level": 3,
+                "summary": "Tồn tại nhiều giai cấp, tầng lớp và sự khác biệt giữa các giai cấp, tầng lớp xã hội.",
+                "sourcePage": 23,
+                "sectionId": "ch3-3.2.2"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ch3-m3",
+        "label": "3.3. Quá độ lên CNXH ở Việt Nam",
+        "level": 1,
+        "summary": "Quá độ lên CNXH bỏ qua chế độ TBCN, mô hình đặc trưng và phương hướng xây dựng CNXH theo Cương lĩnh 1991 và 2011.",
+        "sourcePage": 24,
+        "children": [
+          {
+            "id": "ch3-m3-1",
+            "label": "Quá độ bỏ qua chế độ TBCN (3.3.1)",
+            "level": 2,
+            "summary": "Bối cảnh đan xen thuận lợi – khó khăn, nội hàm kinh tế của \"bỏ qua\" và 4 nhận thức cơ bản.",
+            "sourcePage": 24,
+            "sectionId": "ch3-3.3.1",
+            "children": [
+              {
+                "id": "ch3-m3-1-1",
+                "label": "3 đặc trưng bối cảnh",
+                "level": 3,
+                "summary": "Xuất phát thuộc địa, nửa phong kiến, LLSX rất thấp; CM KH-CN hiện đại mạnh mẽ; các nước vừa hợp tác vừa đấu tranh gay gắt.",
+                "sourcePage": 24,
+                "sectionId": "ch3-3.3.1"
+              },
+              {
+                "id": "ch3-m3-1-2",
+                "label": "Nội hàm kinh tế (Slide 93)",
+                "level": 3,
+                "summary": "Còn nhiều sở hữu/thành phần KT nhưng tư nhân TBCN không chủ đạo; phân phối theo lao động chủ đạo + đóng góp + phúc lợi; còn bóc lột nhưng bóc lột TBCN không thống trị.",
+                "sourcePage": 24,
+                "sectionId": "ch3-3.3.1"
+              },
+              {
+                "id": "ch3-m3-1-3",
+                "label": "4 nhận thức: Thứ nhất → Thứ tư",
+                "level": 3,
+                "summary": "(1) Tất yếu khách quan; (2) Bỏ vị trí thống trị QHSX & KTTT TBCN; (3) Tiếp thu, kế thừa thành tựu nhân loại dưới CNTB; (4) Biến đổi về chất, lâu dài, nhiều chặng đường.",
+                "sourcePage": 25,
+                "sectionId": "ch3-3.3.1"
+              }
+            ]
+          },
+          {
+            "id": "ch3-m3-2",
+            "label": "Đặc trưng & Phương hướng xây dựng CNXH (3.3.2)",
+            "level": 2,
+            "summary": "Phát triển từ Cương lĩnh 1991 đến Cương lĩnh bổ sung, phát triển 2011 tại Đại hội XI.",
+            "sourcePage": 25,
+            "sectionId": "ch3-3.3.2",
+            "children": [
+              {
+                "id": "ch3-m3-2-1",
+                "label": "Cương lĩnh 1991 → 2011 (Đại hội XI)",
+                "level": 3,
+                "summary": "Từ 6 đặc trưng, 7 phương hướng (1991) phát triển lên 8 đặc trưng, 8 phương hướng (2011) sau tổng kết 25 năm đổi mới.",
+                "sourcePage": 25,
+                "sectionId": "ch3-3.3.2"
+              },
+              {
+                "id": "ch3-m3-2-2",
+                "label": "8 đặc trưng CNXH Việt Nam (2011)",
+                "level": 3,
+                "summary": "Dân giàu nước mạnh DC-CB-VM; ND làm chủ; KT cao (LLSX hiện đại, QHSX tiến bộ phù hợp); VH tiên tiến; con người ấm no HP; DT bình đẳng đoàn kết; NNPQ XHCN do ĐCS lãnh đạo; hữu nghị quốc tế.",
+                "sourcePage": 26,
+                "sectionId": "ch3-3.3.2"
+              },
+              {
+                "id": "ch3-m3-2-3",
+                "label": "Phương hướng xây dựng (Slides 103 – 104)",
+                "level": 3,
+                "summary": "CNH-HĐH gắn KT tri thức & môi trường; KTTT định hướng XHCN; VH-con người; QP-AN; đối ngoại độc lập hội nhập; dân chủ & đại đoàn kết; xây dựng Đảng (Lưu ý: slide 104 thiếu mục \"Bảy là\").",
+                "sourcePage": 26,
+                "sectionId": "ch3-3.3.2"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

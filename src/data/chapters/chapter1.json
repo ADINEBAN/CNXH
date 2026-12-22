@@ -1,0 +1,838 @@
+{
+  "id": 1,
+  "number": "Chương 1",
+  "shortTitle": "Nhập môn CNXHKH",
+  "title": "Nhập môn chủ nghĩa xã hội khoa học",
+  "icon": "Compass",
+  "accentColor": "#6366F1",
+  "pdfStartPage": 1,
+  "pdfEndPage": 7,
+  "slideRange": "Slide 3 – 25",
+  "description": "Tổng quan về hoàn cảnh lịch sử ra đời, vai trò sáng lập của C. Mác và Ph. Ăngghen, các giai đoạn phát triển cơ bản từ năm 1848 đến nay cùng đối tượng, phương pháp và ý nghĩa của việc nghiên cứu Chủ nghĩa xã hội khoa học.",
+  "abbreviations": [
+    {
+      "short": "CNXHKH",
+      "full": "Chủ nghĩa xã hội khoa học",
+      "note": "Một trong ba bộ phận hợp thành chủ nghĩa Mác – Lênin, tên môn học (Slide 1–4)"
+    },
+    {
+      "short": "CNXH",
+      "full": "Chủ nghĩa xã hội",
+      "note": "Giai đoạn thấp của hình thái kinh tế – xã hội cộng sản chủ nghĩa (Slide 2, 19, 23)"
+    },
+    {
+      "short": "LLSX",
+      "full": "Lực lượng sản xuất",
+      "note": "Slide 6: CM công nghiệp tạo ra LLSX mới – nền đại công nghiệp"
+    },
+    {
+      "short": "CM",
+      "full": "Cách mạng",
+      "note": "Dùng trong CM công nghiệp (Slide 6), CM tháng Mười Nga, CM dân chủ tư sản kiểu mới (Slide 20–21)"
+    },
+    {
+      "short": "CNDVBC",
+      "full": "Chủ nghĩa duy vật biện chứng",
+      "note": "Được khẳng định tính đúng đắn qua 3 phát minh khoa học tự nhiên (Slide 9–10)"
+    },
+    {
+      "short": "CNDVLS",
+      "full": "Chủ nghĩa duy vật lịch sử",
+      "note": "Phát kiến vĩ đại thứ nhất của C. Mác và Ph. Ăngghen (Slide 9–10, 14)"
+    },
+    {
+      "short": "KT-XH",
+      "full": "Kinh tế – xã hội",
+      "note": "Dùng trong học thuyết hình thái KT-XH (Slide 14, 19)"
+    },
+    {
+      "short": "GCCN",
+      "full": "Giai cấp công nhân",
+      "note": "Lực lượng mang sứ mệnh lịch sử thế giới (Slide 2, 14, 18, 20)"
+    },
+    {
+      "short": "GCVS",
+      "full": "Giai cấp vô sản",
+      "note": "Đấu tranh chống sự thống trị áp bức của giai cấp tư sản (Slide 7, 17)"
+    },
+    {
+      "short": "CSCN",
+      "full": "Cộng sản chủ nghĩa",
+      "note": "Lập trường CSCN (Slide 13), hình thái KT-XH CSCN (Slide 19)"
+    },
+    {
+      "short": "CNCS",
+      "full": "Chủ nghĩa cộng sản",
+      "note": "Giai đoạn cao của hình thái KT-XH CSCN (Slide 18–19)"
+    },
+    {
+      "short": "TBCN",
+      "full": "Tư bản chủ nghĩa",
+      "note": "Hình thái KT-XH TBCN (Slide 19)"
+    },
+    {
+      "short": "C-N",
+      "full": "Công nhân – Nông dân",
+      "note": "Tư tưởng liên minh giai cấp (C-N) trong giai đoạn 1848–1871 (Slide 17)"
+    },
+    {
+      "short": "CMXHCN",
+      "full": "Cách mạng xã hội chủ nghĩa",
+      "note": "Nội dung nghiên cứu diễn biến của CMXHCN thời kỳ trước CM tháng Mười Nga (Slide 20)"
+    },
+    {
+      "short": "KT",
+      "full": "Kinh tế",
+      "note": "Thành phần KT trong giai đoạn sau CM tháng Mười Nga (Slide 21)"
+    },
+    {
+      "short": "TT",
+      "full": "Tư tưởng",
+      "note": "TT Mao Trạch Đông, TT Hồ Chí Minh, TT Cayxon Phômvihan, TT Hoxemacti, TT Bôlivia (Slide 22)"
+    },
+    {
+      "short": "LL",
+      "full": "Lý luận",
+      "note": "LL Đặng Tiểu Bình trong phát triển CNXH ở Trung Quốc (Slide 22)"
+    },
+    {
+      "short": "CHDCND",
+      "full": "Cộng hòa Dân chủ Nhân dân",
+      "note": "CHDCND Lào, CHDCND Triều Tiên (Slide 22)"
+    },
+    {
+      "short": "TQ",
+      "full": "Trung Quốc",
+      "note": "CNXH đặc sắc TQ thời đại mới của Tập Cận Bình (Slide 22)"
+    },
+    {
+      "short": "TKQĐ",
+      "full": "Thời kỳ quá độ",
+      "note": "Xuất hiện trong kết cấu 7 chương giáo trình CNXHKH (Slide 2)"
+    },
+    {
+      "short": "XHCN",
+      "full": "Xã hội chủ nghĩa",
+      "note": "Dân chủ XHCN và nhà nước XHCN (Slide 2)"
+    },
+    {
+      "short": "GC, TL",
+      "full": "Giai cấp, tầng lớp",
+      "note": "Cơ cấu xã hội – GC và liên minh GC, TL trong TKQĐ lên CNXH (Slide 2)"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ch1-1.1.1",
+      "code": "1.1.1",
+      "title": "Hoàn cảnh lịch sử ra đời Chủ nghĩa xã hội khoa học",
+      "sourcePages": [1, 2, 3],
+      "keywords": [
+        "Cách mạng công nghiệp",
+        "Nền đại công nghiệp",
+        "Phong trào Hiến chương Anh",
+        "Công nhân dệt Xi-lê-di",
+        "Công nhân Li-ông",
+        "Thuyết tế bào",
+        "Thuyết tiến hóa",
+        "Định luật bảo toàn và chuyển hóa năng lượng",
+        "Triết học cổ điển Đức",
+        "Kinh tế chính trị học cổ điển Anh",
+        "CNXH không tưởng phê phán"
+      ],
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "Khung chương trình & nội dung chính Chương 1",
+          "text": "Giáo trình Chủ nghĩa xã hội khoa học gồm 7 chương (Slide 2). Chương 1: Nhập môn Chủ nghĩa xã hội khoa học gồm 3 nội dung lớn: (1) Sự ra đời của CNXHKH; (2) Các giai đoạn phát triển cơ bản của CNXHKH; (3) Đối tượng, phương pháp và ý nghĩa của việc nghiên cứu CNXHKH.",
+          "sourcePage": 1
+        },
+        {
+          "type": "paragraph",
+          "title": "Điều kiện kinh tế – xã hội",
+          "text": "Vào những năm 40 của thế kỷ XIX, cuộc cách mạng công nghiệp đã hoàn thành ở Anh, chuyển sang Pháp, Đức và làm xuất hiện một lực lượng sản xuất mới – nền đại công nghiệp. Cùng với sự phát triển của nền đại công nghiệp, cuộc đấu tranh của giai cấp vô sản chống lại sự thống trị, áp bức của giai cấp tư sản ngày càng phát triển mạnh mẽ.",
+          "sourcePage": 2
+        },
+        {
+          "type": "list",
+          "title": "Các phong trào đấu tranh tiêu biểu của giai cấp công nhân châu Âu",
+          "items": [
+            "Phong trào Hiến chương của những người lao động ở nước Anh diễn ra trên 10 năm (1836 – 1848).",
+            "Phong trào công nhân dệt ở thành phố Xi-lê-di, nước Đức diễn ra năm 1844.",
+            "Năm 1831, công nhân dệt thành phố Li-ông, nước Pháp đấu tranh với khẩu hiệu: \"Sống trong lao động hoặc chết trong chiến đấu\".",
+            "Năm 1834, công nhân nhà máy tơ Li-ông (Pháp) khởi nghĩa đòi lập nền cộng hòa."
+          ],
+          "sourcePage": 2
+        },
+        {
+          "type": "paragraph",
+          "title": "Tiền đề khoa học tự nhiên",
+          "text": "Cuối thế kỷ XVIII, đầu thế kỷ XIX, nhân loại đạt nhiều thành tựu to lớn trên lĩnh vực khoa học tự nhiên và xã hội, tạo nền tảng cho phát triển tư duy lý luận. Trong khoa học tự nhiên, 3 phát minh vạch thời đại trong vật lý học và sinh học đã tạo bước phát triển đột phá có tính cách mạng: Học thuyết Tiến hóa; Định luật Bảo toàn và chuyển hóa năng lượng; Học thuyết tế bào. Những phát minh này khẳng định tính đúng đắn của CNDVBC và CNDVLS, trở thành cơ sở lý luận và phương pháp luận cho các nhà sáng lập CNXHKH nghiên cứu các vấn đề chính trị – xã hội đương thời.",
+          "sourcePage": 3
+        },
+        {
+          "type": "table",
+          "title": "Bảng tổng hợp 3 nguồn gốc lý luận của chủ nghĩa Mác – Lênin (Tiền đề tư tưởng lý luận của CNXHKH)",
+          "sourcePage": 3,
+          "table": {
+            "title": "Tiền đề tư tưởng lý luận và các đại biểu tiêu biểu",
+            "headers": ["Nguồn gốc lý luận", "Đại biểu tiêu biểu", "Năm sinh – mất", "Vai trò đối với CNXHKH"],
+            "rows": [
+              [
+                "Triết học cổ điển Đức",
+                "Ph. Hêghen; L. Phoiơbắc",
+                "Ph. Hêghen (1770 – 1831); L. Phoiơbắc (1804 – 1872)",
+                "Cung cấp tiền đề lý luận về phép biện chứng và chủ nghĩa duy vật; là 1 trong 3 nguồn gốc lý luận của chủ nghĩa Mác – Lênin"
+              ],
+              [
+                "Kinh tế chính trị học cổ điển Anh",
+                "A. Smith; D. Ricardo",
+                "A. Smith (1723 – 1790); D. Ricardo (1772 – 1823)",
+                "Cung cấp tiền đề lý luận về kinh tế – giá trị lao động; là 1 trong 3 nguồn gốc lý luận của chủ nghĩa Mác – Lênin"
+              ],
+              [
+                "Chủ nghĩa xã hội không tưởng – phê phán Pháp, Anh",
+                "Xanh Ximông; S. Phuriê; R. Oen",
+                "Xanh Ximông (1760 – 1825); S. Phuriê (1772 – 1837); R. Oen (1771 – 1858)",
+                "Cung cấp tiền đề tư tưởng lý luận trực tiếp đưa đến sự ra đời của CNXHKH; là 1 trong 3 nguồn gốc lý luận của chủ nghĩa Mác – Lênin"
+              ]
+            ],
+            "sourcePage": 3
+          }
+        },
+        {
+          "type": "example_ai",
+          "title": "Ví dụ minh họa (AI biên soạn – tách biệt nội dung slide gốc)",
+          "text": "Có thể hình dung sự ra đời của CNXHKH giống như hội tụ đủ 3 yếu tố: \"Đất\" là nền đại công nghiệp và các phong trào công nhân Anh – Pháp – Đức (thực tiễn đòi hỏi lý luận dẫn đường); \"Nước\" là 3 phát minh khoa học tự nhiên chứng minh thế giới vận động biện chứng, thống nhất vật chất; và \"Hạt giống\" là tinh hoa tư tưởng từ Triết học cổ điển Đức, Kinh tế chính trị học cổ điển Anh cùng CNXH không tưởng – phê phán."
+        }
+      ],
+      "quickCheckQuestionIds": ["ch1-q001", "ch1-q002", "ch1-q006", "ch1-q007", "ch1-q008"]
+    },
+    {
+      "id": "ch1-1.1.2",
+      "code": "1.1.2",
+      "title": "Vai trò của C. Mác và Ph. Ăngghen",
+      "sourcePages": [3, 4],
+      "keywords": [
+        "1843 – 1844",
+        "Chuyển biến lập trường",
+        "Ba phát kiến vĩ đại",
+        "Học thuyết duy vật lịch sử",
+        "Hình thái KT-XH",
+        "Học thuyết giá trị thặng dư",
+        "Sứ mệnh lịch sử thế giới của GCCN",
+        "Tuyên ngôn của Đảng Cộng sản"
+      ],
+      "blocks": [
+        {
+          "type": "quote",
+          "text": "NHỮNG NGƯỜI LAO ĐỘNG TOÀN TRÁI ĐẤT LIÊN HIỆP LẠI",
+          "author": "Khẩu hiệu trích dẫn tại mục 1.1.2 Vai trò của Mác và Ăngghen (Slide 12)",
+          "sourcePage": 3
+        },
+        {
+          "type": "list",
+          "title": "Sự chuyển biến lập trường triết học và lập trường chính trị (1843 – 1844)",
+          "items": [
+            "Từ năm 1843 – 1844, C. Mác và Ph. Ăngghen bắt đầu hoạt động chung.",
+            "Chuyển biến về lập trường triết học: Từ lập trường triết học duy tâm chuyển sang lập trường duy vật.",
+            "Chuyển biến về lập trường chính trị: Từ lập trường cách mạng dân chủ chuyển sang lập trường cộng sản chủ nghĩa (CSCN)."
+          ],
+          "sourcePage": 4
+        },
+        {
+          "type": "list",
+          "title": "Ba phát hiện (phát kiến) vĩ đại của C. Mác và Ph. Ăngghen",
+          "items": [
+            "1. Học thuyết duy vật lịch sử: cốt lõi nhất là học thuyết hình thái kinh tế – xã hội.",
+            "2. Học thuyết giá trị thặng dư.",
+            "3. Học thuyết sứ mệnh lịch sử thế giới của giai cấp công nhân (GCCN)."
+          ],
+          "sourcePage": 4
+        },
+        {
+          "type": "callout",
+          "title": "Ý nghĩa đột phá của phát kiến vĩ đại thứ ba",
+          "text": "Trên cơ sở hai phát kiến vĩ đại là chủ nghĩa duy vật lịch sử và học thuyết về giá trị thặng dư, C. Mác và Ph. Ăngghen đã có phát kiến vĩ đại thứ ba: sứ mệnh lịch sử toàn thế giới của giai cấp công nhân – giai cấp có sứ mệnh thủ tiêu chủ nghĩa tư bản, xây dựng thành công chủ nghĩa xã hội và chủ nghĩa cộng sản. Phát kiến này khắc phục triệt để những hạn chế có tính lịch sử của CNXH không tưởng – phê phán; đồng thời luận chứng và khẳng định về phương diện chính trị – xã hội sự diệt vong không tránh khỏi của chủ nghĩa tư bản và sự thắng lợi tất yếu của chủ nghĩa xã hội.",
+          "sourcePage": 4
+        },
+        {
+          "type": "list",
+          "title": "Tác phẩm Tuyên ngôn của Đảng Cộng sản",
+          "items": [
+            "Là tác phẩm kinh điển chủ yếu của Chủ nghĩa xã hội khoa học.",
+            "Là Cương lĩnh chính trị, là kim chỉ nam hành động của toàn bộ phong trào cộng sản và công nhân quốc tế.",
+            "Là ngọn cờ dẫn dắt giai cấp công nhân và nhân dân lao động toàn thế giới trong cuộc đấu tranh chống chủ nghĩa tư bản, giải phóng loài người vĩnh viễn thoát khỏi mọi áp bức, bóc lột giai cấp, bảo đảm cho loài người được thực sự sống trong hòa bình, tự do và hạnh phúc.",
+            "Đánh dấu sự ra đời của Chủ nghĩa xã hội khoa học."
+          ],
+          "sourcePage": 4
+        },
+        {
+          "type": "quote",
+          "text": "Sự phát triển tự do của mỗi người là điều kiện cho sự phát triển tự do của tất cả mọi người.",
+          "author": "Tuyên ngôn của Đảng Cộng sản (trích dẫn trên Slide 15)",
+          "sourcePage": 4
+        }
+      ],
+      "quickCheckQuestionIds": ["ch1-q011", "ch1-q012", "ch1-q013", "ch1-q014", "ch1-q015"]
+    },
+    {
+      "id": "ch1-1.2.1",
+      "code": "1.2.1",
+      "title": "C. Mác và Ph. Ăngghen phát triển CNXHKH (1848 – 1895)",
+      "sourcePages": [4, 5],
+      "keywords": [
+        "1848 – 1871",
+        "Công xã Pari",
+        "Cách mạng không ngừng",
+        "Nhà nước chuyên chính vô sản",
+        "Liên minh giai cấp C-N",
+        "Sau Công xã Pari đến 1895",
+        "Nhà nước kiểu mới",
+        "Thời kỳ quá độ lên CNCS",
+        "Vấn đề gia đình"
+      ],
+      "blocks": [
+        {
+          "type": "table",
+          "title": "So sánh hai thời kỳ C. Mác và Ph. Ăngghen phát triển CNXHKH",
+          "sourcePage": 5,
+          "table": {
+            "title": "Nội dung phát triển CNXHKH của C. Mác và Ph. Ăngghen (1848 – 1895)",
+            "headers": ["Thời kỳ", "Mốc lịch sử", "Các nội dung phát triển trọng tâm trên slide"],
+            "rows": [
+              [
+                "Thời kỳ từ 1848 đến 1871 (Công xã Pari)",
+                "Từ Tuyên ngôn của Đảng Cộng sản (1848) đến Công xã Pari (1871)",
+                "• Về tư tưởng cách mạng không ngừng\n• Về nhà nước chuyên chính vô sản\n• Về tư tưởng liên minh giai cấp (Công nhân – Nông dân)\n• Về chính đảng cách mạng của giai cấp vô sản"
+              ],
+              [
+                "Thời kỳ từ sau Công xã Pari đến 1895",
+                "Từ sau 1871 đến năm Ph. Ăngghen qua đời (1895)",
+                "• Về tư tưởng nhà nước kiểu mới\n• Về xây dựng chính Đảng của GCCN\n• Về thời kỳ quá độ lên CNCS\n• Về vấn đề gia đình"
+              ]
+            ],
+            "sourcePage": 5
+          }
+        },
+        {
+          "type": "callout",
+          "title": "Quan niệm của Mác – Ăngghen về thời kỳ quá độ (Sơ đồ Slide 19)",
+          "text": "Trên trục thời gian t, tiến trình chuyển biến đi từ Hình thái KT-XH TBCN sang Hình thái KT-XH CSCN. Hình thái KT-XH CSCN gồm 2 giai đoạn: Giai đoạn thấp và Giai đoạn cao (CNCS). Theo sơ đồ Mác – Ăngghen: Giai đoạn thấp = Thời kỳ quá độ lên CNCS.",
+          "sourcePage": 5
+        },
+        {
+          "type": "example_ai",
+          "title": "Ví dụ minh họa cách nhớ 2 thời kỳ (AI biên soạn – tách biệt nội dung slide gốc)",
+          "text": "Mốc Công xã Pari (1871) chia giai đoạn 1848–1895 làm đôi: Trước 1871 nhấn mạnh lực lượng và động lực giành chính quyền (cách mạng không ngừng, liên minh C-N, chính đảng GCVS, chuyên chính vô sản); Sau 1871 rút kinh nghiệm từ thực tiễn Công xã Pari nên đi sâu vào mô hình tổ chức xã hội mới (nhà nước kiểu mới, xây dựng chính Đảng của GCCN, thời kỳ quá độ lên CNCS và vấn đề gia đình)."
+        }
+      ],
+      "quickCheckQuestionIds": ["ch1-q018", "ch1-q019", "ch1-q020", "ch1-q021", "ch1-q022"]
+    },
+    {
+      "id": "ch1-1.2.2",
+      "code": "1.2.2",
+      "title": "V.I. Lênin vận dụng và phát triển CNXHKH trong điều kiện mới",
+      "sourcePages": [5, 6],
+      "keywords": [
+        "V.I. Lênin",
+        "Lý luận trở thành hiện thực",
+        "Trước CM tháng Mười Nga",
+        "Trào lưu phi mác-xít",
+        "CM dân chủ tư sản kiểu mới",
+        "Đảng kiểu mới của GCCN",
+        "Sau CM tháng Mười Nga",
+        "Dân chủ và chuyên chính vô sản",
+        "Thành phần kinh tế"
+      ],
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "Công lao lớn nhất của V.I. Lênin",
+          "text": "Làm cho lý luận Chủ nghĩa xã hội khoa học trở thành hiện thực.",
+          "sourcePage": 5
+        },
+        {
+          "type": "table",
+          "title": "Hai thời kỳ V.I. Lênin vận dụng và phát triển CNXHKH",
+          "sourcePage": 6,
+          "table": {
+            "title": "So sánh giai đoạn trước và sau Cách mạng tháng Mười Nga",
+            "headers": ["Giai đoạn", "Nguồn trang PDF", "Nội dung trọng tâm theo slide"],
+            "rows": [
+              [
+                "Thời kỳ trước CM tháng Mười Nga",
+                "Trang 5 (Slide 20)",
+                "• Đấu tranh chống lại các trào lưu phi mác – xít\n• Lý luận về CM dân chủ tư sản kiểu mới\n• Về Đảng kiểu mới của GCCN\n• Diễn biến của CMXHCN"
+              ],
+              [
+                "Thời kỳ sau CM tháng Mười Nga",
+                "Trang 6 (Slide 21)",
+                "• Về chính trị: vấn đề dân chủ và chuyên chính vô sản\n• Về kinh tế: Thành phần KT…\n• Về văn hóa, giáo dục…\n• Biện pháp xây dựng CNXH"
+              ]
+            ],
+            "sourcePage": 6
+          }
+        },
+        {
+          "type": "timeline",
+          "title": "Tiến trình hình thành và phát triển CNXHKH từ thập niên 1830 đến nay",
+          "sourcePage": 5,
+          "timeline": [
+            {
+              "period": "1831",
+              "title": "Khởi nghĩa công nhân dệt Li-ông (Pháp) lần thứ nhất",
+              "description": "Đấu tranh với khẩu hiệu \"Sống trong lao động hoặc chết trong chiến đấu\".",
+              "sourcePage": 2
+            },
+            {
+              "period": "1834",
+              "title": "Khởi nghĩa công nhân nhà máy tơ Li-ông (Pháp)",
+              "description": "Chuyển lên mục tiêu chính trị: khởi nghĩa đòi lập nền cộng hòa.",
+              "sourcePage": 2
+            },
+            {
+              "period": "1836 – 1848",
+              "title": "Phong trào Hiến chương ở nước Anh",
+              "description": "Diễn ra liên tục trên 10 năm của những người lao động nước Anh.",
+              "sourcePage": 2
+            },
+            {
+              "period": "1843 – 1844",
+              "title": "Mác và Ăngghen hoạt động chung & chuyển biến lập trường",
+              "description": "Chuyển từ duy tâm sang duy vật; từ cách mạng dân chủ sang lập trường CSCN.",
+              "sourcePage": 4
+            },
+            {
+              "period": "1844",
+              "title": "Phong trào công nhân dệt Xi-lê-di (Đức)",
+              "description": "Phong trào đấu tranh tiêu biểu của giai cấp công nhân Đức.",
+              "sourcePage": 2
+            },
+            {
+              "period": "1848",
+              "title": "Tuyên ngôn của Đảng Cộng sản ra đời",
+              "description": "Đánh dấu sự ra đời của Chủ nghĩa xã hội khoa học và mở đầu giai đoạn phát triển 1848–1871.",
+              "sourcePage": 4
+            },
+            {
+              "period": "1848 – 1871",
+              "title": "Mác – Ăngghen phát triển CNXHKH đến Công xã Pari",
+              "description": "Phát triển tư tưởng cách mạng không ngừng, chuyên chính vô sản, liên minh C-N và chính đảng GCVS.",
+              "sourcePage": 5
+            },
+            {
+              "period": "Sau 1871 – 1895",
+              "title": "Mác – Ăngghen phát triển CNXHKH sau Công xã Pari",
+              "description": "Bổ sung tư tưởng nhà nước kiểu mới, xây dựng chính Đảng của GCCN, thời kỳ quá độ lên CNCS và vấn đề gia đình.",
+              "sourcePage": 5
+            },
+            {
+              "period": "Trước & sau CM tháng Mười Nga",
+              "title": "V.I. Lênin đưa lý luận CNXHKH thành hiện thực",
+              "description": "Phát triển lý luận Đảng kiểu mới, CM dân chủ tư sản kiểu mới (trước CM) và xây dựng nhà nước, kinh tế, văn hóa XHCN (sau CM).",
+              "sourcePage": 5
+            },
+            {
+              "period": "Sau khi Lênin qua đời đến nay",
+              "title": "Vận dụng và phát triển CNXH tại nhiều quốc gia và thế kỷ XXI",
+              "description": "Thực tiễn tại Liên Xô, Trung Quốc, Việt Nam, CHDCND Lào, Cu Ba, CHDCND Triều Tiên và trào lưu CNXH thế kỷ XXI.",
+              "sourcePage": 6
+            }
+          ]
+        }
+      ],
+      "quickCheckQuestionIds": ["ch1-q024", "ch1-q025", "ch1-q026", "ch1-q027", "ch1-q028"]
+    },
+    {
+      "id": "ch1-1.2.3",
+      "code": "1.2.3",
+      "title": "CNXH sau khi Lênin qua đời đến nay",
+      "sourcePages": [6],
+      "keywords": [
+        "Liên Xô",
+        "Stalin",
+        "Trung Quốc",
+        "Mao Trạch Đông",
+        "Đặng Tiểu Bình",
+        "Giang Trạch Dân",
+        "Hồ Cẩm Đào",
+        "Tập Cận Bình",
+        "Việt Nam",
+        "Tư tưởng Hồ Chí Minh",
+        "Cayxon Phômvihan",
+        "Hoxemacti",
+        "Phiđen",
+        "Kim Nhật Thành",
+        "CNXH thế kỷ XXI"
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "title": "Bức tranh vận dụng và phát triển CNXH sau Lênin",
+          "text": "Sau khi V.I. Lênin qua đời, các Đảng Cộng sản và phong trào cánh tả ở nhiều nước tiếp tục vận dụng chủ nghĩa Mác – Lênin kết hợp với tư tưởng, lý luận và điều kiện đặc thù của từng dân tộc, khu vực.",
+          "sourcePage": 6
+        },
+        {
+          "type": "table",
+          "title": "Tổng hợp hệ thống tư tưởng CNXH sau khi Lênin qua đời đến nay (Slide 22)",
+          "sourcePage": 6,
+          "table": {
+            "title": "Các quốc gia / mô hình và nền tảng tư tưởng – lý luận",
+            "headers": ["Quốc gia / Mô hình", "Nền tảng tư tưởng – lý luận theo slide"],
+            "rows": [
+              ["Liên Xô", "CN Mác – Lênin, tư tưởng Stalin"],
+              [
+                "Trung Quốc",
+                "CN Mác – Lênin, TT Mao Trạch Đông, LL Đặng Tiểu Bình; Thuyết 3 đại diện của Giang Trạch Dân; CNXH hài hòa của Hồ Cẩm Đào; 4 toàn diện (CNXH đặc sắc TQ thời đại mới) của Tập Cận Bình…"
+              ],
+              ["Việt Nam", "CN Mác – Lênin, TT Hồ Chí Minh"],
+              ["CHDCND Lào", "CN Mác – Lênin, TT Cayxon Phômvihan"],
+              [
+                "Cu Ba",
+                "CN Mác – Lênin, TT Hoxemacti được kết tinh trong tư tưởng và hành động của Phiđen"
+              ],
+              ["CHDCND Triều Tiên", "Chủ thuyết Kim Nhật Thành"],
+              ["CNXH thế kỷ XXI", "CN Mác – Lênin, TT Bôlivia và Kinh thánh…"]
+            ],
+            "sourcePage": 6
+          }
+        },
+        {
+          "type": "needs_check",
+          "title": "Lưu ý chính tả tên riêng trên slide gốc (Slide 22)",
+          "text": "Trên slide gốc viết nguyên văn là \"TT Hoxemacti\" (José Martí), \"Phiđen\" (Fidel Castro), \"TT Cayxon Phômvihan\" (Kaysone Phomvihane) và \"TT Bôlivia và Kinh thánh…\" (thường liên hệ với tư tưởng Simón Bolívar tại khu vực Mỹ Latinh). Khi ôn thi trắc nghiệm theo ngân hàng trường, cần ghi nhớ chính xác cách viết trong slide gốc.",
+          "sourcePage": 6
+        }
+      ],
+      "quickCheckQuestionIds": ["ch1-q030", "ch1-q031", "ch1-q032", "ch1-q033", "ch1-q034"]
+    },
+    {
+      "id": "ch1-1.3",
+      "code": "1.3",
+      "title": "Đối tượng, phương pháp và ý nghĩa của việc nghiên cứu CNXHKH",
+      "sourcePages": [6, 7],
+      "keywords": [
+        "Đối tượng nghiên cứu",
+        "Quy luật chính trị - xã hội",
+        "Kết hợp lịch sử - lôgíc",
+        "Khảo sát và phân tích chính trị - xã hội",
+        "Phương pháp so sánh",
+        "Phương pháp liên ngành",
+        "Ý nghĩa lý luận",
+        "Ý nghĩa thực tiễn"
+      ],
+      "blocks": [
+        {
+          "type": "quote",
+          "title": "1.3.1. Đối tượng nghiên cứu của Chủ nghĩa xã hội khoa học",
+          "text": "Những qui luật, tính qui luật chính trị - xã hội của quá trình phát sinh hình thành và phát triển của hình thái kinh tế - xã hội cộng sản chủ nghĩa mà giai đoạn thấp là chủ nghĩa xã hội; những nguyên tắc cơ bản, những điều kiện, những con đường và hình thức, phương pháp đấu tranh cách mạng của giai cấp công nhân và nhân dân lao động nhằm hiện thực hóa sự chuyển biến từ chủ nghĩa tư bản lên chủ nghĩa xã hội và chủ nghĩa cộng sản.",
+          "author": "Slide 23 – Mục 1.3.1",
+          "sourcePage": 6
+        },
+        {
+          "type": "list",
+          "title": "1.3.2. Bốn phương pháp nghiên cứu của Chủ nghĩa xã hội khoa học",
+          "items": [
+            "Phương pháp kết hợp lịch sử – lôgíc.",
+            "Phương pháp khảo sát và phân tích về mặt chính trị – xã hội.",
+            "Phương pháp so sánh.",
+            "Các phương pháp có tính liên ngành."
+          ],
+          "sourcePage": 6
+        },
+        {
+          "type": "list",
+          "title": "1.3.3. Ý nghĩa của việc nghiên cứu Chủ nghĩa xã hội khoa học",
+          "items": [
+            "Về mặt lý luận.",
+            "Về mặt thực tiễn."
+          ],
+          "sourcePage": 7
+        },
+        {
+          "type": "needs_check",
+          "title": "Ghi chú phạm vi slide gốc (Slide 25)",
+          "text": "Slide 25 trên trang 7 chỉ hiển thị sơ đồ 2 khung cốt lõi là \"Về mặt lý luận\" và \"Về mặt thực tiễn\" mà chưa triển khai các gạch đầu dòng chi tiết. Sinh viên nên kết hợp nghe giảng và đọc thêm giáo trình quốc gia CNXHKH để nắm đầy đủ luận giải cho từng phương diện (như trang bị nhận thức chính trị – xã hội đúng đắn về lý luận và củng cố bản lĩnh, niềm tin vào con đường đi lên CNXH về thực tiễn).",
+          "sourcePage": 7
+        },
+        {
+          "type": "example_ai",
+          "title": "Ví dụ vận dụng phương pháp nghiên cứu (AI biên soạn – tách biệt nội dung slide gốc)",
+          "text": "Khi phân tích quá trình đổi mới ở Việt Nam: đặt các chính sách vào từng mốc lịch sử để tìm ra quy luật vận động là phương pháp kết hợp lịch sử – lôgíc; đối chiếu chính sách của Việt Nam với Trung Quốc hay Cu Ba là phương pháp so sánh; kết hợp góc nhìn kinh tế học, xã hội học và chính trị học là các phương pháp có tính liên ngành."
+        }
+      ],
+      "quickCheckQuestionIds": ["ch1-q035", "ch1-q036", "ch1-q037", "ch1-q038", "ch1-q039"]
+    }
+  ],
+  "summary": {
+    "coreBullets": [
+      "CNXHKH ra đời vào những năm 40 thế kỷ XIX trên cơ sở hoàn thành CM công nghiệp ở Anh (lan sang Pháp, Đức) tạo ra nền đại công nghiệp và sự lớn mạnh của các phong trào công nhân Anh, Đức, Pháp.",
+      "Ba phát minh khoa học tự nhiên (Học thuyết Tiến hóa, Định luật Bảo toàn và chuyển hóa năng lượng, Học thuyết tế bào) cùng 3 nguồn gốc lý luận (Triết học cổ điển Đức, Kinh tế chính trị học cổ điển Anh, CNXH không tưởng – phê phán) tạo tiền đề khoa học và tư tưởng trực tiếp cho CNXHKH.",
+      "Giai đoạn 1843–1844, C. Mác và Ph. Ăngghen chuyển từ duy tâm sang duy vật, từ cách mạng dân chủ sang lập trường CSCN; lập nên 3 phát kiến vĩ đại và viết Tuyên ngôn của Đảng Cộng sản đánh dấu sự ra đời của CNXHKH.",
+      "Mác và Ăngghen phát triển CNXHKH qua 2 thời kỳ lấy Công xã Pari (1871) làm mốc (1848–1871 và sau Công xã Pari–1895); xác định giai đoạn thấp của hình thái KT-XH CSCN là thời kỳ quá độ lên CNCS.",
+      "Công lao lớn nhất của V.I. Lênin là làm cho lý luận CNXHKH trở thành hiện thực (qua 2 thời kỳ trước và sau CM tháng Mười Nga); sau khi Lênin qua đời, CNXH tiếp tục được vận dụng đa dạng tại Liên Xô, Trung Quốc, Việt Nam, Lào, Cu Ba, Triều Tiên và CNXH thế kỷ XXI.",
+      "CNXHKH nghiên cứu các quy luật, tính quy luật chính trị – xã hội của quá trình hình thành, phát triển hình thái KT-XH CSCN bằng 4 phương pháp đặc trưng và mang ý nghĩa cả về lý luận lẫn thực tiễn."
+    ],
+    "keyDefinitions": [
+      {
+        "term": "Đối tượng nghiên cứu của CNXHKH",
+        "definition": "Những qui luật, tính qui luật chính trị – xã hội của quá trình phát sinh, hình thành và phát triển của hình thái KT-XH CSCN mà giai đoạn thấp là CNXH; những nguyên tắc cơ bản, điều kiện, con đường, hình thức, phương pháp đấu tranh cách mạng của GCCN và nhân dân lao động nhằm hiện thực hóa sự chuyển biến từ CNTB lên CNXH và CNCS.",
+        "sourcePage": 6
+      },
+      {
+        "term": "Tuyên ngôn của Đảng Cộng sản",
+        "definition": "Tác phẩm kinh điển chủ yếu, đánh dấu sự ra đời của CNXHKH; là Cương lĩnh chính trị, kim chỉ nam hành động và ngọn cờ dẫn dắt GCCN và nhân dân lao động toàn thế giới đấu tranh chống CNTB.",
+        "sourcePage": 4
+      },
+      {
+        "term": "Phát kiến vĩ đại thứ ba (Sứ mệnh lịch sử toàn thế giới của GCCN)",
+        "definition": "Xây dựng trên nền tảng CNDVLS và học thuyết giá trị thặng dư; khẳng định GCCN có sứ mệnh thủ tiêu CNTB, xây dựng CNXH và CNCS, khắc phục triệt để hạn chế lịch sử của CNXH không tưởng – phê phán.",
+        "sourcePage": 4
+      },
+      {
+        "term": "Thời kỳ quá độ lên CNCS (theo Mác – Ăngghen)",
+        "definition": "Tương ứng với giai đoạn thấp của hình thái KT-XH CSCN, chuyển tiếp từ hình thái KT-XH TBCN lên giai đoạn cao là CNCS.",
+        "sourcePage": 5
+      },
+      {
+        "term": "Công lao lớn nhất của V.I. Lênin",
+        "definition": "Làm cho lý luận Chủ nghĩa xã hội khoa học trở thành hiện thực.",
+        "sourcePage": 5
+      }
+    ],
+    "keyDates": [
+      {
+        "date": "Cuối TK XVIII – đầu TK XIX",
+        "event": "Xuất hiện 3 phát minh khoa học tự nhiên vạch thời đại trong vật lý học và sinh học",
+        "sourcePage": 3
+      },
+      {
+        "date": "1831",
+        "event": "Công nhân dệt thành phố Li-ông (Pháp) đấu tranh với khẩu hiệu \"Sống trong lao động hoặc chết trong chiến đấu\"",
+        "sourcePage": 2
+      },
+      {
+        "date": "1834",
+        "event": "Công nhân nhà máy tơ Li-ông (Pháp) khởi nghĩa đòi lập nền cộng hòa",
+        "sourcePage": 2
+      },
+      {
+        "date": "1836 – 1848",
+        "event": "Phong trào Hiến chương của những người lao động ở nước Anh (diễn ra trên 10 năm)",
+        "sourcePage": 2
+      },
+      {
+        "date": "Những năm 40 TK XIX",
+        "event": "CM công nghiệp hoàn thành ở Anh, lan sang Pháp, Đức, tạo ra LLSX mới – nền đại công nghiệp",
+        "sourcePage": 2
+      },
+      {
+        "date": "1843 – 1844",
+        "event": "C. Mác và Ph. Ăngghen hoạt động chung, chuyển từ duy tâm sang duy vật và từ CM dân chủ sang lập trường CSCN",
+        "sourcePage": 4
+      },
+      {
+        "date": "1844",
+        "event": "Phong trào công nhân dệt ở thành phố Xi-lê-di, nước Đức",
+        "sourcePage": 2
+      },
+      {
+        "date": "1848 – 1871",
+        "event": "Thời kỳ C. Mác và Ph. Ăngghen phát triển CNXHKH từ năm 1848 đến Công xã Pari (1871)",
+        "sourcePage": 5
+      },
+      {
+        "date": "Sau 1871 – 1895",
+        "event": "Thời kỳ C. Mác và Ph. Ăngghen phát triển CNXHKH từ sau Công xã Pari đến năm 1895",
+        "sourcePage": 5
+      }
+    ],
+    "keyPeopleWorks": [
+      {
+        "name": "Ph. Hêghen (1770 – 1831) & L. Phoiơbắc (1804 – 1872)",
+        "contribution": "Hai nhà triết học vĩ đại đại diện cho Triết học cổ điển Đức",
+        "sourcePage": 3
+      },
+      {
+        "name": "A. Smith (1723 – 1790) & D. Ricardo (1772 – 1823)",
+        "contribution": "Hai đại biểu tiêu biểu của Kinh tế chính trị học cổ điển Anh",
+        "sourcePage": 3
+      },
+      {
+        "name": "Xanh Ximông (1760 – 1825), S. Phuriê (1772 – 1837), R. Oen (1771 – 1858)",
+        "contribution": "Ba đại biểu tiêu biểu của Chủ nghĩa xã hội không tưởng – phê phán Pháp, Anh",
+        "sourcePage": 3
+      },
+      {
+        "name": "C. Mác & Ph. Ăngghen – Tuyên ngôn của Đảng Cộng sản",
+        "contribution": "Sáng lập CNXHKH qua 3 phát kiến vĩ đại và công bố tác phẩm kinh điển chủ yếu đánh dấu sự ra đời của CNXHKH",
+        "sourcePage": 4
+      },
+      {
+        "name": "V.I. Lênin",
+        "contribution": "Vận dụng và phát triển CNXHKH trong điều kiện mới; công lao lớn nhất là làm cho lý luận CNXHKH trở thành hiện thực",
+        "sourcePage": 5
+      },
+      {
+        "name": "Mao Trạch Đông, Đặng Tiểu Bình, Giang Trạch Dân, Hồ Cẩm Đào, Tập Cận Bình",
+        "contribution": "Các nhà lãnh đạo phát triển lý luận CNXH tại Trung Quốc (TT Mao Trạch Đông, LL Đặng Tiểu Bình, Thuyết 3 đại diện, CNXH hài hòa, 4 toàn diện / CNXH đặc sắc TQ thời đại mới)",
+        "sourcePage": 6
+      },
+      {
+        "name": "Hồ Chí Minh, Cayxon Phômvihan, Hoxemacti – Phiđen, Kim Nhật Thành, Stalin",
+        "contribution": "Các tư tưởng, chủ thuyết gắn với sự phát triển CNXH ở Việt Nam, Lào, Cu Ba, Triều Tiên và Liên Xô sau khi Lênin qua đời",
+        "sourcePage": 6
+      }
+    ],
+    "keyNumbers": [
+      {
+        "number": "7 chương",
+        "meaning": "Tổng số chương trong kết cấu giáo trình CNXHKH (Slide 2)",
+        "sourcePage": 1
+      },
+      {
+        "number": "Trên 10 năm (1836 – 1848)",
+        "meaning": "Thời gian diễn ra phong trào Hiến chương ở nước Anh",
+        "sourcePage": 2
+      },
+      {
+        "number": "3 phát minh KHTN",
+        "meaning": "Học thuyết Tiến hóa, Định luật Bảo toàn và chuyển hóa năng lượng, Học thuyết tế bào",
+        "sourcePage": 3
+      },
+      {
+        "number": "3 nguồn gốc lý luận",
+        "meaning": "Triết học cổ điển Đức, Kinh tế chính trị học cổ điển Anh, CNXH không tưởng – phê phán Pháp, Anh",
+        "sourcePage": 3
+      },
+      {
+        "number": "3 phát kiến vĩ đại",
+        "meaning": "Học thuyết duy vật lịch sử, Học thuyết giá trị thặng dư, Học thuyết sứ mệnh lịch sử thế giới của GCCN",
+        "sourcePage": 4
+      },
+      {
+        "number": "4 phương pháp nghiên cứu",
+        "meaning": "Kết hợp lịch sử – lôgíc; khảo sát và phân tích chính trị – xã hội; so sánh; các phương pháp liên ngành",
+        "sourcePage": 6
+      },
+      {
+        "number": "2 phương diện ý nghĩa",
+        "meaning": "Về mặt lý luận và Về mặt thực tiễn",
+        "sourcePage": 7
+      }
+    ],
+    "commonConfusions": [
+      {
+        "topic": "Li-ông năm 1831 vs. Li-ông năm 1834",
+        "clarify": "Năm 1831 là công nhân dệt Li-ông với khẩu hiệu kinh tế – sinh tồn \"Sống trong lao động hoặc chết trong chiến đấu\"; năm 1834 là công nhân nhà máy tơ Li-ông khởi nghĩa mang mục tiêu chính trị \"đòi lập nền cộng hòa\".",
+        "sourcePage": 2
+      },
+      {
+        "topic": "Ba phát minh KHTN vs. Ba nguồn gốc lý luận vs. Ba phát kiến vĩ đại",
+        "clarify": "3 phát minh KHTN (Tế bào, Tiến hóa, Bảo toàn năng lượng) và 3 nguồn gốc lý luận (Đức, Anh, Không tưởng) là TIỀN ĐỀ có sẵn; còn 3 phát kiến vĩ đại (CNDVLS, Giá trị thặng dư, Sứ mệnh lịch sử GCCN) là ĐÓNG GÓP SÁNG LẬP của riêng Mác và Ăngghen.",
+        "sourcePage": 4
+      },
+      {
+        "topic": "Giai đoạn 1848–1871 vs. Sau Công xã Pari đến 1895",
+        "clarify": "1848–1871: cách mạng không ngừng, nhà nước chuyên chính vô sản, liên minh C-N, chính đảng cách mạng GCVS. Sau 1871–1895: nhà nước kiểu mới, xây dựng chính Đảng GCCN, thời kỳ quá độ lên CNCS, vấn đề gia đình.",
+        "sourcePage": 5
+      },
+      {
+        "topic": "Lênin trước CM tháng Mười vs. sau CM tháng Mười",
+        "clarify": "Trước CM tháng Mười tập trung đấu tranh tư tưởng và lý luận giành chính quyền (chống phi mác-xít, CM DCTS kiểu mới, Đảng kiểu mới, diễn biến CMXHCN); sau CM tháng Mười tập trung xây dựng chế độ mới (dân chủ – CCVS, thành phần KT, văn hóa – giáo dục, biện pháp xây dựng CNXH).",
+        "sourcePage": 6
+      },
+      {
+        "topic": "Vị trí của \"giai đoạn thấp\" trong sơ đồ Slide 19 và Slide 23",
+        "clarify": "Hình thái KT-XH CSCN có giai đoạn thấp (CNXH – trên sơ đồ Slide 19 ghi Mác – Ăngghen đồng nhất giai đoạn thấp = thời kỳ quá độ lên CNCS) và giai đoạn cao (CNCS).",
+        "sourcePage": 5
+      }
+    ]
+  },
+  "cram": {
+    "estimatedMinutes": "12 – 15 phút",
+    "coreOverview": [
+      "Nhớ công thức 3×3 của mục 1.1: 3 nước công nhân tiêu biểu (Anh 1836-1848, Pháp 1831 & 1834, Đức 1844) → 3 phát minh KHTN → 3 nguồn gốc lý luận (7 nhà tư tưởng + năm sinh mất) → 3 phát kiến vĩ đại của Mác & Ăngghen.",
+      "Nhớ các mốc bản lề: 1843–1844 (chuyển biến lập trường), 1848 (Tuyên ngôn ĐCS ra đời), 1871 (Công xã Pari), 1895 (Ăngghen mất), trước & sau CM tháng Mười Nga (Lênin biến lý luận thành hiện thực).",
+      "Nhớ bản đồ 7 chủ thể CNXH sau Lênin (Slide 22): Liên Xô (Stalin), Trung Quốc (Mao – Đặng – Giang – Hồ – Tập), Việt Nam (Hồ Chí Minh), Lào (Cayxon Phômvihan), Cu Ba (Hoxemacti – Phiđen), Triều Tiên (Kim Nhật Thành), CNXH TK XXI (TT Bôlivia & Kinh thánh…).",
+      "Nhớ mục 1.3 theo bộ số 1 – 4 – 2: 1 đối tượng nghiên cứu (quy luật chính trị – xã hội của HT KT-XH CSCN), 4 phương pháp nghiên cứu, 2 phương diện ý nghĩa (lý luận & thực tiễn)."
+    ],
+    "memoryTips": [
+      {
+        "title": "Mẹo nhớ 3 phong trào công nhân theo trục năm",
+        "tip": "31 – 34 – 36 – 44: Pháp mở màn hai lần ở Li-ông (1831 khẩu hiệu sống/chết → 1834 lập cộng hòa), Anh kéo dài nhất trên 10 năm (Hiến chương 1836–1848), Đức chốt sổ năm 1844 (dệt Xi-lê-di)."
+      },
+      {
+        "title": "Mẹo nhớ 7 nhà tư tưởng tiền đề lý luận",
+        "tip": "Đức (Triết): Hê – Phoi (1770-1831, 1804-1872); Anh (KTCT): Smith – Ri (1723-1790, 1772-1823); Không tưởng: Xanh – Phu – Oen (1760-1825, 1772-1837, 1771-1858). Chú ý D. Ricardo và S. Phuriê cùng sinh năm 1772!"
+      },
+      {
+        "title": "Mẹo nhớ 5 nhà lãnh đạo Trung Quốc (Slide 22)",
+        "tip": "Mao (TT) → Đặng (LL) → Giang (3 đại diện) → Hồ (CNXH hài hòa) → Tập (4 toàn diện / đặc sắc TQ thời đại mới)."
+      },
+      {
+        "title": "Mẹo nhớ 4 phương pháp nghiên cứu (Slide 24)",
+        "tip": "\"Sử-Lô – Khảo-Phân – So – Liên\": Kết hợp lịch sử – lôgíc; Khảo sát & phân tích chính trị – xã hội; So sánh; Liên ngành."
+      }
+    ],
+    "distinctionTables": [
+      {
+        "title": "Phân biệt 3 cụm \"Bộ ba\" dễ nhầm trong mục 1.1",
+        "headers": ["Cụm kiến thức", "Thành phần cụ thể", "Tính chất"],
+        "rows": [
+          [
+            "3 phát minh khoa học tự nhiên",
+            "Học thuyết Tiến hóa; Định luật Bảo toàn & chuyển hóa năng lượng; Học thuyết tế bào",
+            "Tiền đề khoa học cho CNDVBC, CNDVLS và phương pháp luận CNXHKH"
+          ],
+          [
+            "3 nguồn gốc tư tưởng lý luận",
+            "Triết học cổ điển Đức; Kinh tế chính trị học cổ điển Anh; CNXH không tưởng – phê phán Pháp, Anh",
+            "Tiền đề lý luận trực tiếp tạo nên 3 bộ phận chủ nghĩa Mác – Lênin"
+          ],
+          [
+            "3 phát kiến vĩ đại của Mác – Ăngghen",
+            "Học thuyết duy vật lịch sử (cốt lõi: hình thái KT-XH); Học thuyết giá trị thặng dư; Học thuyết sứ mệnh lịch sử thế giới của GCCN",
+            "Đóng góp sáng lập mang tính bước ngoặt của riêng Mác và Ăngghen"
+          ]
+        ],
+        "sourcePage": 4
+      },
+      {
+        "title": "Phân biệt các giai đoạn phát triển CNXHKH",
+        "headers": ["Giai đoạn", "Chủ thể", "Dấu ấn quyết định"],
+        "rows": [
+          ["1848 – 1871", "C. Mác & Ph. Ăngghen", "CM không ngừng, chuyên chính vô sản, liên minh C-N, chính đảng GCVS"],
+          ["Sau 1871 – 1895", "C. Mác & Ph. Ăngghen", "Nhà nước kiểu mới, xây dựng chính Đảng GCCN, thời kỳ quá độ lên CNCS, gia đình"],
+          ["Trước CM tháng Mười", "V.I. Lênin", "Chống phi mác-xít, CM DCTS kiểu mới, Đảng kiểu mới, diễn biến CMXHCN"],
+          ["Sau CM tháng Mười", "V.I. Lênin", "Biến lý luận thành hiện thực: dân chủ – CCVS, thành phần KT, văn hóa – giáo dục, biện pháp xây dựng CNXH"]
+        ],
+        "sourcePage": 6
+      }
+    ],
+    "selfChecks": [
+      {
+        "question": "Hãy kể tên đầy đủ 3 phát minh khoa học tự nhiên và 7 nhà tư tưởng thuộc 3 nguồn gốc lý luận của CNXHKH.",
+        "answer": "3 phát minh KHTN: Học thuyết Tiến hóa, Định luật Bảo toàn và chuyển hóa năng lượng, Học thuyết tế bào. 7 nhà tư tưởng: Ph. Hêghen (1770–1831) & L. Phoiơbắc (1804–1872) [Triết học cổ điển Đức]; A. Smith (1723–1790) & D. Ricardo (1772–1823) [KTCT cổ điển Anh]; Xanh Ximông (1760–1825), S. Phuriê (1772–1837), R. Oen (1771–1858) [CNXH không tưởng – phê phán].",
+        "sourcePage": 3
+      },
+      {
+        "question": "Phát kiến vĩ đại nào của C. Mác và Ph. Ăngghen đã khắc phục triệt để hạn chế lịch sử của CNXH không tưởng – phê phán?",
+        "answer": "Phát kiến vĩ đại thứ ba: Học thuyết sứ mệnh lịch sử toàn thế giới của giai cấp công nhân (được xây dựng trên cơ sở 2 phát kiến trước là CNDVLS và học thuyết giá trị thặng dư).",
+        "sourcePage": 4
+      },
+      {
+        "question": "Công lao lớn nhất của V.I. Lênin đối với CNXHKH là gì?",
+        "answer": "Làm cho lý luận Chủ nghĩa xã hội khoa học trở thành hiện thực.",
+        "sourcePage": 5
+      },
+      {
+        "question": "Kể tên 4 phương pháp nghiên cứu của CNXHKH được nêu trong mục 1.3.2.",
+        "answer": "1) Phương pháp kết hợp lịch sử – lôgíc; 2) Phương pháp khảo sát và phân tích về mặt chính trị – xã hội; 3) Phương pháp so sánh; 4) Các phương pháp có tính liên ngành.",
+        "sourcePage": 6
+      }
+    ],
+    "examDisclaimer": "Tài liệu ôn nhanh này được tổng hợp bám sát slide bài giảng CNXHKH (trang 1–7, Slide 3–25) nhằm giúp bạn hệ thống hóa kiến thức trọng tâm hiệu quả. Nội dung chỉ mang tính hỗ trợ ôn tập, không khẳng định chắc chắn câu hỏi hay cấu trúc đề thi chính thức của giảng viên và nhà trường."
+  }
+}

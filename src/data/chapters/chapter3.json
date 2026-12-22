@@ -1,0 +1,894 @@
+{
+  "id": 3,
+  "number": "Chương 3",
+  "shortTitle": "CNXH & Thời kỳ quá độ",
+  "title": "Chủ nghĩa xã hội và thời kỳ quá độ lên chủ nghĩa xã hội",
+  "icon": "Layers",
+  "accentColor": "#0EA5E9",
+  "pdfStartPage": 18,
+  "pdfEndPage": 26,
+  "slideRange": "Slide 69 – 104",
+  "description": "Hệ thống hóa lý luận Mác - Lênin về chủ nghĩa xã hội (4 cách tiếp cận, phân kỳ hình thái kinh tế - xã hội cộng sản chủ nghĩa, điều kiện kinh tế và chính trị - xã hội ra đời, 6 đặc trưng bản chất), thời kỳ quá độ lên chủ nghĩa xã hội (2 kiểu quá độ trực tiếp và gián tiếp, thực chất và đặc điểm đan xen trên 4 lĩnh vực) và con đường quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa ở Việt Nam cùng mô hình 8 đặc trưng, 8 phương hướng theo Cương lĩnh 2011.",
+  "abbreviations": [
+    {
+      "short": "CNXH",
+      "full": "Chủ nghĩa xã hội"
+    },
+    {
+      "short": "XHCN",
+      "full": "Xã hội chủ nghĩa"
+    },
+    {
+      "short": "TKQĐ",
+      "full": "Thời kỳ quá độ"
+    },
+    {
+      "short": "KT-XH",
+      "full": "Kinh tế - xã hội"
+    },
+    {
+      "short": "CSCN",
+      "full": "Cộng sản chủ nghĩa"
+    },
+    {
+      "short": "CNCS",
+      "full": "Chủ nghĩa cộng sản"
+    },
+    {
+      "short": "TBCN",
+      "full": "Tư bản chủ nghĩa"
+    },
+    {
+      "short": "CNTB",
+      "full": "Chủ nghĩa tư bản"
+    },
+    {
+      "short": "LLSX",
+      "full": "Lực lượng sản xuất"
+    },
+    {
+      "short": "QHSX",
+      "full": "Quan hệ sản xuất"
+    },
+    {
+      "short": "TLSX",
+      "full": "Tư liệu sản xuất"
+    },
+    {
+      "short": "GCCN",
+      "full": "Giai cấp công nhân"
+    },
+    {
+      "short": "GCTS",
+      "full": "Giai cấp tư sản"
+    },
+    {
+      "short": "CNH",
+      "full": "Công nghiệp hóa"
+    },
+    {
+      "short": "HĐH",
+      "full": "Hiện đại hóa"
+    },
+    {
+      "short": "NNPQ",
+      "full": "Nhà nước pháp quyền"
+    },
+    {
+      "short": "ND",
+      "full": "Nhân dân"
+    },
+    {
+      "short": "ĐCS",
+      "full": "Đảng Cộng sản"
+    },
+    {
+      "short": "DT",
+      "full": "Dân tộc"
+    },
+    {
+      "short": "HP",
+      "full": "Hạnh phúc",
+      "note": "Dùng trong đặc trưng số 5 trên slide 101: \"ấm no, tự do, HP\""
+    },
+    {
+      "short": "PT",
+      "full": "Phát triển",
+      "note": "Dùng trong đặc trưng số 5 trên slide 101: \"có điều kiện PT toàn diện\""
+    },
+    {
+      "short": "TG",
+      "full": "Thế giới",
+      "note": "Dùng trong đặc trưng số 8 trên slide 101: \"với các nước trên TG\""
+    },
+    {
+      "short": "KT",
+      "full": "Kinh tế",
+      "note": "Dùng trong đặc trưng số 3 trên slide 101: \"Có nền KT phát triển cao\""
+    },
+    {
+      "short": "KTTT",
+      "full": "Kiến trúc thượng tầng / Kinh tế thị trường",
+      "note": "Trong phần 3.3.1 (slide 93, 97) chỉ Kiến trúc thượng tầng tư bản chủ nghĩa; trong phương hướng \"Hai là\" (slide 103) gắn với cụm Kinh tế thị trường định hướng XHCN"
+    },
+    {
+      "short": "XH",
+      "full": "Xã hội"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ch3-3.1.1-2",
+      "code": "3.1.1 – 3.1.2",
+      "title": "Chủ nghĩa xã hội – Giai đoạn đầu của hình thái KT-XH CSCN và Điều kiện ra đời",
+      "sourcePages": [18, 19, 20],
+      "keywords": [
+        "4 cách tiếp cận CNXH",
+        "Quá trình lịch sử - tự nhiên",
+        "2 tiền đề vật chất",
+        "Phân kỳ hình thái KT-XH CSCN",
+        "Giai đoạn thấp",
+        "Giai đoạn cao",
+        "Điều kiện kinh tế",
+        "LLSX xã hội hóa cao",
+        "QHSX tư nhân TBCN",
+        "Điều kiện chính trị - xã hội",
+        "Cách mạng vô sản",
+        "Bạo lực cách mạng",
+        "Con đường hòa bình"
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "title": "Bốn cách tiếp cận khái niệm Chủ nghĩa xã hội (Slide 72)",
+          "items": [
+            "1) Là phong trào thực tiễn, phong trào đấu tranh của nhân dân lao động chống lại áp bức, bất công, chống các giai cấp thống trị.",
+            "2) Là trào lưu tư tưởng, lý luận phản ánh lý tưởng giải phóng nhân dân lao động khỏi áp bức, bóc lột, bất công.",
+            "3) Là một khoa học – Chủ nghĩa xã hội khoa học, khoa học về sứ mệnh lịch sử của giai cấp công nhân.",
+            "4) Là một chế độ xã hội tốt đẹp, giai đoạn đầu của hình thái kinh tế - xã hội cộng sản chủ nghĩa."
+          ],
+          "sourcePage": 18
+        },
+        {
+          "type": "paragraph",
+          "title": "Tính tất yếu lịch sử - tự nhiên và hai tiền đề vật chất (Slide 73)",
+          "text": "Học thuyết hình thái kinh tế - xã hội của chủ nghĩa Mác - Lênin chỉ ra tính tất yếu của sự thay thế hình thái kinh tế - xã hội tư bản chủ nghĩa bằng hình thái kinh tế - xã hội cộng sản chủ nghĩa — đó là một quá trình lịch sử - tự nhiên. Sự thay thế này được thực hiện thông qua cách mạng xã hội chủ nghĩa, xuất phát từ hai tiền đề vật chất quan trọng nhất: (1) sự phát triển của lực lượng sản xuất và (2) sự trưởng thành của giai cấp công nhân.",
+          "sourcePage": 19
+        },
+        {
+          "type": "list",
+          "title": "3.1.1. Phân kỳ hình thái kinh tế - xã hội cộng sản chủ nghĩa (Slides 74 – 75)",
+          "items": [
+            "Hình thái KT-XH CSCN thay thế hình thái KT-XH TBCN và phát triển qua 2 giai đoạn trên trục lịch sử:",
+            "Giai đoạn thấp: Thời kỳ quá độ lên chủ nghĩa cộng sản (Giai đoạn thấp = TKQĐ lên CNCS theo cách phân kỳ của C. Mác và Ph. Ăngghen).",
+            "Giai đoạn cao: Xã hội cộng sản chủ nghĩa (CNCS)."
+          ],
+          "sourcePage": 19
+        },
+        {
+          "type": "paragraph",
+          "title": "3.1.2. Điều kiện kinh tế ra đời chủ nghĩa xã hội (Slides 76 – 78)",
+          "text": "Trong vòng chưa đầy một thế kỷ, chủ nghĩa tư bản đã tạo ra được một lực lượng sản xuất nhiều hơn và đồ sộ hơn lực lượng sản xuất mà nhân loại tạo ra đến lúc đó. Lực lượng sản xuất càng được cơ khí hóa, hiện đại hóa, càng mang tính xã hội hóa cao thì càng mâu thuẫn gay gắt với quan hệ sản xuất tư bản chủ nghĩa dựa trên chế độ chiếm hữu tư nhân tư bản chủ nghĩa đối với tư liệu sản xuất. Đây là mâu thuẫn kinh tế cơ bản của chủ nghĩa tư bản: quan hệ sản xuất từ chỗ đóng vai trò mở đường cho lực lượng sản xuất phát triển ngày càng trở nên lỗi thời, trở thành xiềng xích của lực lượng sản xuất.",
+          "sourcePage": 19
+        },
+        {
+          "type": "quote",
+          "title": "Nhận định của C. Mác và Ph. Ăngghen về mâu thuẫn LLSX – QHSX (Slide 76)",
+          "text": "Từ chỗ là những hình thức phát triển của các lực lượng sản xuất, những quan hệ sản xuất ấy trở thành những xiềng xích của các lực lượng sản xuất. Khi đó bắt đầu thời đại một cuộc cách mạng.",
+          "author": "C. Mác và Ph. Ăngghen",
+          "sourcePage": 19
+        },
+        {
+          "type": "callout",
+          "title": "Hai cặp mâu thuẫn cốt lõi dẫn tới sự ra đời của CNXH (Slides 78 – 79)",
+          "text": "Về kinh tế: Lực lượng sản xuất càng được cơ khí hóa, hiện đại hóa, mang tính xã hội hóa cao >< Quan hệ sản xuất tư bản chủ nghĩa dựa trên chế độ chiếm hữu tư nhân tư bản chủ nghĩa.\nVề chính trị - xã hội: Mâu thuẫn kinh tế cơ bản của CNTB biểu hiện về mặt xã hội thành mâu thuẫn đối kháng giữa Giai cấp công nhân hiện đại >< Giai cấp tư sản lỗi thời. Cuộc đấu tranh giữa hai giai cấp xuất hiện ngay từ đầu và ngày càng gay gắt, có tính chính trị rõ rệt.",
+          "sourcePage": 20
+        },
+        {
+          "type": "paragraph",
+          "title": "Điều kiện chính trị - xã hội và con đường cách mạng vô sản (Slide 79)",
+          "text": "Cách mạng vô sản là cuộc cách mạng của giai cấp công nhân và nhân dân lao động dưới sự lãnh đạo của Đảng Cộng sản. Trên thực tế, cách mạng vô sản được thực hiện bằng con đường bạo lực cách mạng nhằm lật đổ chế độ tư bản chủ nghĩa, thiết lập nhà nước chuyên chính vô sản, thực hiện sự nghiệp cải tạo xã hội cũ và xây dựng xã hội mới (XHCN và CSCN). Về mặt lý thuyết, cách mạng vô sản cũng có thể được tiến hành bằng con đường hòa bình, nhưng vô cùng hiếm, quý và trên thực tế chưa xảy ra.",
+          "sourcePage": 20
+        },
+        {
+          "type": "example_ai",
+          "title": "[Ví dụ minh họa AI – tham khảo] Hiểu mâu thuẫn LLSX xã hội hóa cao >< QHSX chiếm hữu tư nhân",
+          "text": "Trong một chuỗi sản xuất công nghiệp toàn cầu, hàng chục nghìn kỹ sư và công nhân ở nhiều nhà máy cùng hợp tác tạo ra một sản phẩm công nghệ cao (tính chất xã hội hóa rất cao của sản xuất), nhưng tư liệu sản xuất cốt lõi và phần lớn giá trị thặng dư lại tập trung trong tay một nhóm nhỏ cổ đông chi phối (chiếm hữu tư nhân TBCN). Khi lợi nhuận chững lại, các đợt cắt giảm nhân sự hàng loạt vẫn xảy ra dù nhu cầu xã hội còn lớn — minh họa cho mâu thuẫn giữa tính xã hội hóa của LLSX với chế độ chiếm hữu tư nhân TBCN."
+        }
+      ],
+      "quickCheckQuestionIds": [
+        "ch3-q001",
+        "ch3-q003",
+        "ch3-q006",
+        "ch3-q009",
+        "ch3-q011"
+      ]
+    },
+    {
+      "id": "ch3-3.1.3",
+      "code": "3.1.3",
+      "title": "Những đặc trưng bản chất của chủ nghĩa xã hội",
+      "sourcePages": [20, 21, 22],
+      "keywords": [
+        "6 đặc trưng bản chất",
+        "Giải phóng toàn diện",
+        "Kinh tế phát triển cao",
+        "Công hữu TLSX chủ yếu",
+        "Nhân dân lao động làm chủ",
+        "Nhà nước kiểu mới",
+        "Bản chất giai cấp công nhân",
+        "Văn hóa phát triển cao",
+        "Bình đẳng đoàn kết dân tộc",
+        "Hữu nghị hợp tác quốc tế"
+      ],
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "Lưu ý ký hiệu đề mục trên slide gốc (Slide 80)",
+          "text": "Trên slide 80 (trang 20), tiêu đề được đánh số là \"1.3. Những đặc trưng bản chất của chủ nghĩa xã hội\" — đây là cách viết rút gọn của mục 3.1.3 thuộc Chương 3. Toàn bộ nội dung trình bày đúng 6 đặc trưng bản chất chung của chủ nghĩa xã hội qua các slide 80 – 85.",
+          "sourcePage": 20
+        },
+        {
+          "type": "list",
+          "title": "Sáu đặc trưng bản chất của chủ nghĩa xã hội (Slides 80 – 85)",
+          "items": [
+            "Đặc trưng 1 (Slide 80 – tr. 20): Chủ nghĩa xã hội giải phóng giai cấp, giải phóng dân tộc, giải phóng xã hội, giải phóng con người, tạo điều kiện để con người phát triển toàn diện.",
+            "Đặc trưng 2 (Slide 81 – tr. 21): Chủ nghĩa xã hội có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và chế độ công hữu về tư liệu sản xuất chủ yếu. Đây là đặc trưng về phương diện kinh tế của chủ nghĩa xã hội.",
+            "Đặc trưng 3 (Slide 82 – tr. 21): Chủ nghĩa xã hội là xã hội do nhân dân lao động làm chủ.",
+            "Đặc trưng 4 (Slide 83 – tr. 21): Chủ nghĩa xã hội có nhà nước kiểu mới mang bản chất giai cấp công nhân, đại biểu cho lợi ích, quyền lực và ý chí của nhân dân lao động.",
+            "Đặc trưng 5 (Slide 84 – tr. 21): Chủ nghĩa xã hội có nền văn hóa phát triển cao, kế thừa và phát huy những giá trị của văn hóa dân tộc và tinh hoa văn hóa nhân loại.",
+            "Đặc trưng 6 (Slide 85 – tr. 22): Chủ nghĩa xã hội bảo đảm bình đẳng, đoàn kết giữa các dân tộc và có quan hệ hữu nghị, hợp tác với nhân dân các nước trên thế giới."
+          ],
+          "sourcePage": 21
+        },
+        {
+          "type": "callout",
+          "title": "Điểm hay hỏi trong trắc nghiệm về 6 đặc trưng bản chất",
+          "text": "1) Đặc trưng về phương diện kinh tế (Slide 81) nhấn mạnh đồng thời hai trụ cột: \"lực lượng sản xuất hiện đại\" VÀ \"chế độ công hữu về tư liệu sản xuất chủ yếu\" (chú ý từ \"chủ yếu\", không phải toàn bộ mọi tư liệu sinh hoạt hay tiêu dùng cá nhân).\n2) Đặc trưng về chủ thể làm chủ (Slide 82) trong lý luận chung ghi \"nhân dân lao động làm chủ\", còn trong 8 đặc trưng của CNXH Việt Nam 2011 (Slide 101) ghi rộng hơn là \"Do nhân dân làm chủ\".\n3) Đặc trưng nhà nước kiểu mới (Slide 83) mang bản chất giai cấp công nhân nhưng đại biểu cho 3 yếu tố của nhân dân lao động: lợi ích, quyền lực và ý chí.",
+          "sourcePage": 21
+        }
+      ],
+      "quickCheckQuestionIds": [
+        "ch3-q013",
+        "ch3-q015",
+        "ch3-q017",
+        "ch3-q018",
+        "ch3-q020"
+      ]
+    },
+    {
+      "id": "ch3-3.2.1",
+      "code": "3.2.1",
+      "title": "Tính tất yếu khách quan và thực chất của thời kỳ quá độ lên CNXH",
+      "sourcePages": [22],
+      "keywords": [
+        "Những cơn đau đẻ kéo dài",
+        "Tính tất yếu khách quan",
+        "Quá độ trực tiếp",
+        "Quá độ gián tiếp",
+        "Mác - Ăngghen",
+        "V.I. Lênin",
+        "Thực chất TKQĐ",
+        "Cải biến cách mạng"
+      ],
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "Hình ảnh khái quát về Thời kỳ quá độ lên CNXH (Slide 86)",
+          "text": "Slide 86 mở đầu mục 3.2 bằng mệnh đề kinh điển ví thời kỳ quá độ lên chủ nghĩa xã hội như \"những cơn đau đẻ kéo dài\" — phản ánh tính tất yếu, phức tạp và lâu dài của bước chuyển từ xã hội cũ sang xã hội mới.",
+          "sourcePage": 22
+        },
+        {
+          "type": "paragraph",
+          "title": "Thực chất của thời kỳ quá độ lên chủ nghĩa xã hội (Slide 86)",
+          "text": "Thực chất của thời kỳ quá độ lên chủ nghĩa xã hội là thời kỳ cải biến cách mạng từ xã hội tiền tư bản chủ nghĩa và tư bản chủ nghĩa sang xã hội xã hội chủ nghĩa.",
+          "sourcePage": 22
+        },
+        {
+          "type": "list",
+          "title": "Hai kiểu quá độ từ chủ nghĩa tư bản lên chủ nghĩa cộng sản (Slide 86)",
+          "items": [
+            "Quá độ trực tiếp: từ chủ nghĩa tư bản lên chủ nghĩa cộng sản ở những nước tư bản phát triển (quan điểm của C. Mác và Ph. Ăngghen).",
+            "Quá độ gián tiếp: từ những nước tiền tư bản hoặc chưa qua chủ nghĩa tư bản phát triển đi lên chủ nghĩa xã hội rồi tiến lên chủ nghĩa cộng sản (quan điểm bổ sung, phát triển của V.I. Lênin)."
+          ],
+          "sourcePage": 22
+        },
+        {
+          "type": "table",
+          "title": "So sánh Quá độ trực tiếp (Mác - Ăngghen) và Quá độ gián tiếp (V.I. Lênin) (Slides 86 – 87)",
+          "table": {
+            "title": "Quá độ trực tiếp vs Quá độ gián tiếp",
+            "headers": [
+              "Tiêu chí so sánh",
+              "Quá độ trực tiếp (Theo Mác – Ăngghen)",
+              "Quá độ gián tiếp (Theo V.I. Lênin)"
+            ],
+            "rows": [
+              [
+                "Xuất phát điểm",
+                "Những nước tư bản chủ nghĩa phát triển",
+                "Những nước tiền tư bản hoặc chưa qua chủ nghĩa tư bản phát triển"
+              ],
+              [
+                "Con đường chuyển tiếp",
+                "Từ hình thái KT-XH TBCN đi thẳng lên hình thái KT-XH CSCN",
+                "Đi qua một thời kỳ quá độ đặc biệt lên CNXH (không trải qua giai đoạn phát triển đầy đủ của TBCN)"
+              ],
+              [
+                "Cấu trúc Giai đoạn thấp trong sơ đồ (Slide 87)",
+                "Giai đoạn thấp = TKQĐ lên CNCS",
+                "Giai đoạn thấp (CNXH) tách làm 2 bước liên tiếp: TKQĐ (lên CNXH) → CNXH"
+              ],
+              [
+                "Giai đoạn cao",
+                "Giai đoạn cao (CNCS)",
+                "Giai đoạn cao (CNCS)"
+              ],
+              [
+                "Ý nghĩa thực tiễn",
+                "Dự báo lý luận trên cơ sở phân tích các nước tư bản phát triển Tây Âu",
+                "Cơ sở lý luận trực tiếp cho các nước lạc hậu, thuộc địa, nửa phong kiến như Việt Nam tiến lên CNXH"
+              ]
+            ],
+            "sourcePage": 22
+          },
+          "sourcePage": 22
+        }
+      ],
+      "quickCheckQuestionIds": [
+        "ch3-q021",
+        "ch3-q023",
+        "ch3-q025",
+        "ch3-q026",
+        "ch3-q028"
+      ]
+    },
+    {
+      "id": "ch3-3.2.2",
+      "code": "3.2.2",
+      "title": "Đặc điểm của thời kỳ quá độ lên chủ nghĩa xã hội",
+      "sourcePages": [22, 23],
+      "keywords": [
+        "Đan xen cũ và mới",
+        "Lâu dài gian khổ",
+        "Kinh tế nhiều thành phần",
+        "Thành phần đối lập",
+        "Chuyên chính vô sản",
+        "Xã hội không giai cấp",
+        "Tư tưởng vô sản và tư sản",
+        "Nhiều giai cấp tầng lớp"
+      ],
+      "blocks": [
+        {
+          "type": "callout",
+          "title": "Đặc điểm bao trùm và giới hạn lịch sử của TKQĐ (Slide 88)",
+          "text": "Đặc điểm nổi bật của thời kỳ quá độ lên chủ nghĩa xã hội là sự \"đan xen\" những mảnh, những bộ phận của cả xã hội cũ và xã hội mới trên mọi lĩnh vực.\nTKQĐ lên CNXH là thời kỳ lâu dài, gian khổ bắt đầu từ khi giai cấp công nhân và nhân dân lao động giành được chính quyền đến khi xây dựng thành công chủ nghĩa xã hội.",
+          "sourcePage": 22
+        },
+        {
+          "type": "table",
+          "title": "Đặc điểm đan xen của TKQĐ lên CNXH trên 4 lĩnh vực (Slides 89 – 92)",
+          "table": {
+            "title": "Bốn lĩnh vực cơ bản trong thời kỳ quá độ lên CNXH",
+            "headers": [
+              "Lĩnh vực",
+              "Đặc điểm cốt lõi theo slide",
+              "Nội dung cụ thể & nhiệm vụ cách mạng",
+              "Trang PDF"
+            ],
+            "rows": [
+              [
+                "Kinh tế (Slide 89)",
+                "Tồn tại nền kinh tế nhiều thành phần, trong đó có thành phần đối lập",
+                "Các thành phần kinh tế cũ và mới cùng tồn tại, vừa hợp tác vừa đấu tranh trong kết cấu kinh tế quá độ.",
+                "Trang 23"
+              ],
+              [
+                "Chính trị (Slide 90)",
+                "Thiết lập, tăng cường chuyên chính vô sản",
+                "Thực chất là giai cấp công nhân nắm và sử dụng quyền lực nhà nước trấn áp giai cấp tư sản, tiến hành xây dựng một xã hội không giai cấp.",
+                "Trang 23"
+              ],
+              [
+                "Tư tưởng – Văn hóa (Slide 91)",
+                "Còn tồn tại nhiều tư tưởng khác nhau, chủ yếu là tư tưởng vô sản và tư tưởng tư sản",
+                "GCCN thông qua đội tiền phong là Đảng Cộng sản từng bước xây dựng văn hóa vô sản, nền văn hóa mới XHCN; tiếp thu giá trị văn hóa dân tộc và tinh hoa văn hóa nhân loại, đáp ứng nhu cầu văn hóa - tinh thần ngày càng tăng của nhân dân.",
+                "Trang 23"
+              ],
+              [
+                "Xã hội (Slide 92)",
+                "Tồn tại nhiều giai cấp, tầng lớp và sự khác biệt giữa các giai cấp, tầng lớp xã hội",
+                "Cơ cấu xã hội chưa thuần nhất do kết cấu kinh tế nhiều thành phần quy định, tồn tại sự khác biệt giữa các giai cấp, tầng lớp.",
+                "Trang 23"
+              ]
+            ],
+            "sourcePage": 23
+          },
+          "sourcePage": 23
+        },
+        {
+          "type": "example_ai",
+          "title": "[Ví dụ minh họa AI – tham khảo] Tính \"đan xen\" trong đời sống kinh tế - xã hội thời kỳ quá độ",
+          "text": "Tại một địa phương đang công nghiệp hóa, bên cạnh doanh nghiệp nhà nước và hợp tác xã kiểu mới, vẫn song song hoạt động doanh nghiệp tư nhân, hộ kinh doanh cá thể và doanh nghiệp có vốn nước ngoài (kinh tế nhiều thành phần); trong đời sống văn hóa, tinh thần tương trợ cộng đồng mới song hành với một số tập quán cũ hoặc lối sống thực dụng cần từng bước khắc phục. Sự song hành giữa cái cũ và cái mới đó phản ánh đúng bản chất \"đan xen\" của thời kỳ quá độ."
+        }
+      ],
+      "quickCheckQuestionIds": [
+        "ch3-q029",
+        "ch3-q031",
+        "ch3-q033",
+        "ch3-q035",
+        "ch3-q037"
+      ]
+    },
+    {
+      "id": "ch3-3.3.1",
+      "code": "3.3.1",
+      "title": "Quá độ lên chủ nghĩa xã hội ở Việt Nam bỏ qua chế độ TBCN",
+      "sourcePages": [24, 25],
+      "keywords": [
+        "Thuộc địa nửa phong kiến",
+        "Lực lượng sản xuất rất thấp",
+        "Cách mạng KH-CN hiện đại",
+        "Vừa hợp tác vừa đấu tranh",
+        "Bỏ qua chế độ TBCN",
+        "Vị trí thống trị QHSX và KTTT TBCN",
+        "Phân phối theo lao động chủ đạo",
+        "Quỹ phúc lợi xã hội",
+        "Bốn nhận thức cơ bản",
+        "Biến đổi về chất"
+      ],
+      "blocks": [
+        {
+          "type": "list",
+          "title": "Bối cảnh thuận lợi và khó khăn đan xen khi Việt Nam tiến lên CNXH (Slides 93 – 95)",
+          "items": [
+            "Đặc trưng xuất phát điểm (Slide 93 – tr. 24): Xuất phát từ một xã hội vốn là thuộc địa, nửa phong kiến, lực lượng sản xuất rất thấp.",
+            "Bối cảnh khoa học - công nghệ (Slide 94 – tr. 24): Cuộc cách mạng khoa học và công nghệ hiện đại đang diễn ra mạnh mẽ.",
+            "Bối cảnh quốc tế (Slide 95 – tr. 24): Các nước với chế độ xã hội và trình độ phát triển khác nhau cùng tồn tại, vừa hợp tác vừa đấu tranh, cạnh tranh gay gắt vì lợi ích quốc gia, dân tộc."
+          ],
+          "sourcePage": 24
+        },
+        {
+          "type": "list",
+          "title": "Bốn nhận thức cơ bản về \"Quá độ lên CNXH bỏ qua chế độ TBCN\" (Slides 96 – 99)",
+          "items": [
+            "Thứ nhất (Slide 96 – tr. 24): Quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa là con đường cách mạng tất yếu khách quan, con đường xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội ở nước ta.",
+            "Thứ hai (Slide 97 – tr. 25): Quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa, tức là bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa.",
+            "Thứ ba (Slide 98 – tr. 25): Quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa đòi hỏi phải tiếp thu, kế thừa những thành tựu mà nhân loại đã đạt được dưới chủ nghĩa tư bản.",
+            "Thứ tư (Slide 99 – tr. 25): Quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa là tạo ra sự biến đổi về chất của xã hội trên tất cả các lĩnh vực, là sự nghiệp rất khó khăn, phức tạp, lâu dài với nhiều chặng đường."
+          ],
+          "sourcePage": 25
+        },
+        {
+          "type": "callout",
+          "title": "Phân tích chi tiết nội hàm kinh tế của \"bỏ qua vị trí thống trị của QHSX và KTTT TBCN\" (Slide 93)",
+          "text": "• Về sở hữu và thành phần kinh tế: Trong thời kỳ quá độ còn nhiều hình thức sở hữu, nhiều thành phần kinh tế, song sở hữu tư nhân tư bản chủ nghĩa và thành phần kinh tế tư nhân tư bản chủ nghĩa KHÔNG chiếm vai trò chủ đạo.\n• Về phân phối: Thời kỳ quá độ còn nhiều hình thức phân phối; ngoài phân phối theo lao động vẫn là chủ đạo, còn có phân phối theo mức độ đóng góp và quỹ phúc lợi xã hội.\n• Về quan hệ bóc lột: Thời kỳ quá độ vẫn còn quan hệ bóc lột và bị bóc lột, song quan hệ bóc lột tư bản chủ nghĩa KHÔNG giữ vai trò thống trị.",
+          "sourcePage": 24
+        },
+        {
+          "type": "example_ai",
+          "title": "[Ví dụ minh họa AI – tham khảo] Hiểu đúng \"bỏ qua\" nhưng vẫn \"kế thừa\" thành tựu dưới CNTB",
+          "text": "Việt Nam chủ động ứng dụng công nghệ tự động hóa, quản trị doanh nghiệp hiện đại, tiêu chuẩn kế toán quốc tế hay hạ tầng số — những thành tựu khoa học, công nghệ và tổ chức quản lý mà nhân loại đạt được dưới CNTB (nhận thức Thứ ba) — nhưng vẫn giữ vững vai trò định hướng XHCN của Nhà nước pháp quyền, bảo đảm kinh tế tư nhân TBCN không giữ vị trí thống trị toàn xã hội (nhận thức Thứ hai)."
+        }
+      ],
+      "quickCheckQuestionIds": [
+        "ch3-q039",
+        "ch3-q041",
+        "ch3-q043",
+        "ch3-q046",
+        "ch3-q048"
+      ]
+    },
+    {
+      "id": "ch3-3.3.2",
+      "code": "3.3.2",
+      "title": "Đặc trưng của CNXH và phương hướng xây dựng CNXH ở Việt Nam hiện nay",
+      "sourcePages": [25, 26],
+      "keywords": [
+        "Cương lĩnh 1991",
+        "Đại hội XI",
+        "25 năm đổi mới",
+        "Cương lĩnh 2011",
+        "6 đặc trưng",
+        "8 đặc trưng",
+        "7 phương hướng",
+        "8 phương hướng",
+        "Dân giàu nước mạnh",
+        "Nhà nước pháp quyền XHCN",
+        "Kinh tế thị trường định hướng XHCN",
+        "Xây dựng Đảng trong sạch vững mạnh"
+      ],
+      "blocks": [
+        {
+          "type": "paragraph",
+          "title": "Bước phát triển nhận thức từ Cương lĩnh 1991 đến Cương lĩnh 2011 (Slides 100, 102)",
+          "text": "Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (1991) đã xác định mô hình chủ nghĩa xã hội ở nước ta với 6 đặc trưng và 7 phương hướng cơ bản. Đến Đại hội XI, trên cơ sở tổng kết 25 năm đổi mới, nhận thức của Đảng ta về chủ nghĩa xã hội và con đường đi lên chủ nghĩa xã hội có bước phát triển mới: Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (bổ sung, phát triển năm 2011) đã phát triển mô hình chủ nghĩa xã hội Việt Nam thành 8 đặc trưng và xác định 8 phương hướng xây dựng chủ nghĩa xã hội.",
+          "sourcePage": 25
+        },
+        {
+          "type": "table",
+          "title": "So sánh Cương lĩnh 1991 và Cương lĩnh (bổ sung, phát triển) 2011 (Slides 100, 102)",
+          "table": {
+            "title": "Cương lĩnh 1991 vs Cương lĩnh 2011 (Đại hội XI)",
+            "headers": [
+              "Nội dung so sánh",
+              "Cương lĩnh 1991",
+              "Cương lĩnh (bổ sung, phát triển) 2011"
+            ],
+            "rows": [
+              [
+                "Bối cảnh / Mốc ban hành",
+                "Năm 1991 (giai đoạn đầu công cuộc đổi mới)",
+                "Năm 2011 tại Đại hội XI, trên cơ sở tổng kết 25 năm đổi mới"
+              ],
+              [
+                "Số lượng đặc trưng mô hình CNXH",
+                "6 đặc trưng",
+                "8 đặc trưng"
+              ],
+              [
+                "Số lượng phương hướng cơ bản",
+                "7 phương hướng cơ bản",
+                "8 phương hướng"
+              ],
+              [
+                "Ý nghĩa phát triển",
+                "Đặt nền móng xác định mô hình và con đường quá độ lên CNXH ở Việt Nam",
+                "Phát triển, bổ sung toàn diện hơn nhận thức về mục tiêu, đặc trưng và nhiệm vụ xây dựng CNXH trong TKQĐ"
+              ]
+            ],
+            "sourcePage": 26
+          },
+          "sourcePage": 26
+        },
+        {
+          "type": "list",
+          "title": "Tám đặc trưng của chủ nghĩa xã hội ở Việt Nam theo Cương lĩnh 2011 (Slide 101)",
+          "items": [
+            "1. Dân giàu, Nước mạnh, Dân chủ, Công bằng, Văn minh.",
+            "2. Do nhân dân làm chủ.",
+            "3. Có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và quan hệ sản xuất tiến bộ, phù hợp.",
+            "4. Có nền văn hóa tiên tiến, đậm đà bản sắc dân tộc.",
+            "5. Con người có cuộc sống ấm no, tự do, hạnh phúc, có điều kiện phát triển toàn diện.",
+            "6. Các dân tộc bình đẳng, đoàn kết, tôn trọng giúp nhau cùng phát triển.",
+            "7. Có Nhà nước pháp quyền xã hội chủ nghĩa của nhân dân, do nhân dân, vì nhân dân do Đảng Cộng sản lãnh đạo.",
+            "8. Có quan hệ hữu nghị, hợp tác với các nước trên thế giới."
+          ],
+          "sourcePage": 26
+        },
+        {
+          "type": "list",
+          "title": "Các phương hướng xây dựng CNXH trong TKQĐ theo Đại hội XI được trình bày trên Slides 103 – 104",
+          "items": [
+            "Một là, đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước gắn với phát triển kinh tế tri thức, bảo vệ tài nguyên, môi trường (Slide 103).",
+            "Hai là, phát triển nền kinh tế thị trường định hướng xã hội chủ nghĩa (Slide 103).",
+            "Ba là, xây dựng nền văn hóa tiên tiến, đậm đà bản sắc dân tộc; xây dựng con người, nâng cao đời sống nhân dân, thực hiện tiến bộ và công bằng xã hội (Slide 103).",
+            "Bốn là, bảo đảm vững chắc quốc phòng và an ninh quốc gia, trật tự, an toàn xã hội (Slide 103).",
+            "Năm là, thực hiện đường lối đối ngoại độc lập, tự chủ, hòa bình, hữu nghị, hợp tác và phát triển; chủ động và tích cực hội nhập quốc tế (Slide 104).",
+            "Sáu là, xây dựng nền dân chủ xã hội chủ nghĩa, thực hiện đại đoàn kết toàn dân tộc, tăng cường và mở rộng mặt trận dân tộc thống nhất (Slide 104).",
+            "Tám là, xây dựng Đảng trong sạch, vững mạnh (Slide 104)."
+          ],
+          "sourcePage": 26
+        },
+        {
+          "type": "needs_check",
+          "title": "Cần đối chiếu tài liệu gốc: Slide 104 (trang 26) thiếu mục \"Bảy là\"",
+          "text": "Trên slide 102 (trang 26), tài liệu nêu rõ tại Đại hội XI Đảng ta xác định \"8 phương hướng\" xây dựng chủ nghĩa xã hội. Tuy nhiên, ở slide 104 (trang 26), bản slide gốc chỉ trình bày \"Năm là\", \"Sáu là\" rồi nhảy thẳng sang \"Tám là\" — bị khuyết mục \"Bảy là\". Để bảo đảm tính trung thực tuyệt đối với tài liệu bài giảng, hệ thống giữ nguyên trạng nội dung slide và không tự ý chèn thêm; người học cần đối chiếu trực tiếp Giáo trình CNXHKH hoặc Văn kiện Đại hội XI để bổ sung đầy đủ phương hướng thứ bảy khi ôn tập.",
+          "sourcePage": 26
+        }
+      ],
+      "quickCheckQuestionIds": [
+        "ch3-q050",
+        "ch3-q052",
+        "ch3-q054",
+        "ch3-q057",
+        "ch3-q059"
+      ]
+    }
+  ],
+  "summary": {
+    "coreBullets": [
+      "Chủ nghĩa xã hội được tiếp cận theo 4 nghĩa: phong trào thực tiễn, trào lưu tư tưởng - lý luận, một khoa học (CNXHKH), và một chế độ xã hội tốt đẹp – giai đoạn đầu của hình thái KT-XH CSCN (tr. 18).",
+      "Sự thay thế hình thái KT-XH TBCN bằng hình thái KT-XH CSCN là quá trình lịch sử - tự nhiên thông qua cách mạng XHCN, dựa trên 2 tiền đề vật chất quan trọng nhất: sự phát triển của LLSX và sự trưởng thành của GCCN (tr. 19).",
+      "Điều kiện kinh tế ra đời CNXH là mâu thuẫn giữa LLSX mang tính xã hội hóa cao với QHSX chiếm hữu tư nhân TBCN; điều kiện chính trị - xã hội là mâu thuẫn GCCN >< GCTS dẫn tới cách mạng vô sản dưới sự lãnh đạo của Đảng Cộng sản (tr. 19–20).",
+      "Cách mạng vô sản trên thực tế thực hiện bằng bạo lực cách mạng; con đường hòa bình có thể xét về mặt lý thuyết nhưng vô cùng hiếm, quý và trên thực tế chưa xảy ra (tr. 20).",
+      "CNXH có 6 đặc trưng bản chất chung: giải phóng toàn diện; kinh tế phát triển cao dựa trên LLSX hiện đại và công hữu TLSX chủ yếu; NDLĐ làm chủ; nhà nước kiểu mới mang bản chất GCCN; văn hóa phát triển cao; bình đẳng, đoàn kết dân tộc và hữu nghị quốc tế (tr. 20–22).",
+      "Thời kỳ quá độ lên CNXH (\"những cơn đau đẻ kéo dài\") có 2 kiểu: quá độ trực tiếp (Mác - Ăngghen) và quá độ gián tiếp (Lênin); thực chất là cải biến cách mạng từ xã hội tiền TBCN và TBCN sang XHCN (tr. 22).",
+      "Đặc điểm nổi bật của TKQĐ là sự đan xen những mảnh, bộ phận của xã hội cũ và mới trên 4 lĩnh vực: kinh tế (nhiều thành phần có đối lập), chính trị (chuyên chính vô sản), tư tưởng - văn hóa (vô sản >< tư sản), xã hội (nhiều giai cấp, tầng lớp và sự khác biệt) (tr. 22–23).",
+      "Việt Nam quá độ lên CNXH bỏ qua chế độ TBCN nghĩa là bỏ qua xác lập vị trí thống trị của QHSX và KTTT TBCN, song vẫn kế thừa thành tựu nhân loại dưới CNTB; còn nhiều hình thức sở hữu, phân phối (theo lao động chủ đạo) và còn bóc lột nhưng bóc lột TBCN không giữ vai trò thống trị (tr. 24–25).",
+      "Cương lĩnh 1991 xác định 6 đặc trưng, 7 phương hướng; đến Đại hội XI (2011), tổng kết 25 năm đổi mới, Cương lĩnh (bổ sung, phát triển) xác định 8 đặc trưng và 8 phương hướng (lưu ý slide 104 bị khuyết mục \"Bảy là\") (tr. 25–26)."
+    ],
+    "keyDefinitions": [
+      {
+        "term": "Chủ nghĩa xã hội (theo nghĩa chế độ xã hội)",
+        "definition": "Là một chế độ xã hội tốt đẹp, giai đoạn đầu của hình thái kinh tế - xã hội cộng sản chủ nghĩa.",
+        "sourcePage": 18
+      },
+      {
+        "term": "Mâu thuẫn kinh tế cơ bản của CNTB",
+        "definition": "Mâu thuẫn giữa tính chất xã hội hóa của lực lượng sản xuất với chế độ chiếm hữu tư nhân tư bản chủ nghĩa đối với tư liệu sản xuất.",
+        "sourcePage": 19
+      },
+      {
+        "term": "Cách mạng vô sản",
+        "definition": "Cuộc cách mạng của giai cấp công nhân và nhân dân lao động dưới sự lãnh đạo của Đảng Cộng sản, trên thực tế thực hiện bằng con đường bạo lực cách mạng nhằm lật đổ chế độ TBCN, thiết lập nhà nước chuyên chính vô sản, cải tạo xã hội cũ và xây dựng xã hội XHCN, CSCN.",
+        "sourcePage": 20
+      },
+      {
+        "term": "Thực chất của thời kỳ quá độ lên CNXH",
+        "definition": "Là thời kỳ cải biến cách mạng từ xã hội tiền tư bản chủ nghĩa và tư bản chủ nghĩa sang xã hội xã hội chủ nghĩa.",
+        "sourcePage": 22
+      },
+      {
+        "term": "Đặc điểm bao trùm của TKQĐ lên CNXH",
+        "definition": "Thời kỳ lâu dài, gian khổ từ khi GCCN và nhân dân lao động giành được chính quyền đến khi xây dựng thành công CNXH, với sự \"đan xen\" những mảnh, những bộ phận của cả xã hội cũ và xã hội mới trên mọi lĩnh vực.",
+        "sourcePage": 22
+      },
+      {
+        "term": "Chuyên chính vô sản (về phương diện chính trị trong TKQĐ)",
+        "definition": "Thực chất là việc giai cấp công nhân nắm và sử dụng quyền lực nhà nước trấn áp giai cấp tư sản, tiến hành xây dựng một xã hội không giai cấp.",
+        "sourcePage": 23
+      },
+      {
+        "term": "Quá độ lên CNXH bỏ qua chế độ TBCN ở Việt Nam",
+        "definition": "Tức là bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa, đồng thời tiếp thu, kế thừa thành tựu nhân loại đạt được dưới CNTB để tạo biến đổi về chất trên mọi lĩnh vực.",
+        "sourcePage": 24
+      }
+    ],
+    "keyDates": [
+      {
+        "date": "Năm 1991",
+        "event": "Ban hành Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (1991), xác định mô hình CNXH với 6 đặc trưng và 7 phương hướng cơ bản.",
+        "sourcePage": 25
+      },
+      {
+        "date": "Năm 2011 (Đại hội XI)",
+        "event": "Trên cơ sở tổng kết 25 năm đổi mới, thông qua Cương lĩnh xây dựng đất nước trong thời kỳ quá độ lên chủ nghĩa xã hội (bổ sung, phát triển năm 2011) với 8 đặc trưng và 8 phương hướng.",
+        "sourcePage": 25
+      }
+    ],
+    "keyPeopleWorks": [
+      {
+        "name": "C. Mác và Ph. Ăngghen",
+        "contribution": "Xây dựng học thuyết hình thái KT-XH; chỉ rõ QHSX TBCN từ hình thức phát triển trở thành xiềng xích của LLSX mở đầu thời đại cách mạng; phân kỳ hình thái KT-XH CSCN theo kiểu quá độ trực tiếp (Giai đoạn thấp = TKQĐ lên CNCS; Giai đoạn cao = CNCS).",
+        "sourcePage": 19
+      },
+      {
+        "name": "V.I. Lênin",
+        "contribution": "Phát triển lý luận về quá độ gián tiếp đối với các nước tiền tư bản hoặc chưa qua CNTB phát triển, trong đó giai đoạn thấp (CNXH) gồm TKQĐ lên CNXH rồi mới tới CNXH, tiếp đến giai đoạn cao (CNCS).",
+        "sourcePage": 22
+      },
+      {
+        "name": "Đảng Cộng sản Việt Nam (Cương lĩnh 1991 & Đại hội XI năm 2011)",
+        "contribution": "Vận dụng sáng tạo con đường quá độ lên CNXH bỏ qua chế độ TBCN; phát triển mô hình CNXH Việt Nam từ 6 đặc trưng, 7 phương hướng (1991) lên 8 đặc trưng, 8 phương hướng (2011).",
+        "sourcePage": 25
+      }
+    ],
+    "keyNumbers": [
+      {
+        "number": "4",
+        "meaning": "4 cách tiếp cận CNXH (tr. 18); 4 lĩnh vực đan xen của TKQĐ (tr. 23); 4 nhận thức cơ bản về bỏ qua chế độ TBCN ở Việt Nam (tr. 24–25).",
+        "sourcePage": 18
+      },
+      {
+        "number": "2",
+        "meaning": "2 tiền đề vật chất ra đời CNXH (tr. 19); 2 giai đoạn của hình thái KT-XH CSCN (tr. 19); 2 nhóm điều kiện ra đời CNXH (tr. 19–20); 2 kiểu quá độ trực tiếp & gián tiếp (tr. 22).",
+        "sourcePage": 19
+      },
+      {
+        "number": "6",
+        "meaning": "6 đặc trưng bản chất chung của CNXH (tr. 20–22) và 6 đặc trưng của mô hình CNXH Việt Nam trong Cương lĩnh 1991 (tr. 25).",
+        "sourcePage": 20
+      },
+      {
+        "number": "7",
+        "meaning": "7 phương hướng cơ bản xây dựng CNXH được xác định trong Cương lĩnh 1991 (tr. 26).",
+        "sourcePage": 26
+      },
+      {
+        "number": "8",
+        "meaning": "8 đặc trưng và 8 phương hướng xây dựng CNXH ở Việt Nam trong Cương lĩnh bổ sung, phát triển năm 2011 tại Đại hội XI (tr. 25–26).",
+        "sourcePage": 26
+      },
+      {
+        "number": "25 năm",
+        "meaning": "Tổng kết 25 năm đổi mới là cơ sở thực tiễn để Đại hội XI (2011) bổ sung, phát triển Cương lĩnh xây dựng đất nước (tr. 25).",
+        "sourcePage": 25
+      }
+    ],
+    "commonConfusions": [
+      {
+        "topic": "Quá độ trực tiếp (Mác – Ăngghen) vs Quá độ gián tiếp (V.I. Lênin)",
+        "clarify": "Theo Mác - Ăngghen, ở nước tư bản phát triển, Giai đoạn thấp chính là TKQĐ lên CNCS. Theo Lênin, ở nước tiền tư bản hoặc chưa qua CNTB phát triển, Giai đoạn thấp (CNXH) phải qua TKQĐ lên CNXH trước rồi mới đạt tới CNXH, sau đó mới lên giai đoạn cao (CNCS).",
+        "sourcePage": 22
+      },
+      {
+        "topic": "Bạo lực cách mạng vs Con đường hòa bình trong cách mạng vô sản",
+        "clarify": "Không được nói cách mạng vô sản tuyệt đối không thể hòa bình về mặt lý thuyết; đúng ra là về mặt lý thuyết CÓ THỂ tiến hành bằng con đường hòa bình, nhưng vô cùng hiếm, quý và trên thực tế chưa xảy ra — thực tế đều thực hiện bằng bạo lực cách mạng.",
+        "sourcePage": 20
+      },
+      {
+        "topic": "Hiểu sai \"bỏ qua chế độ TBCN\" là phủ nhận sạch trơn mọi yếu tố của CNTB",
+        "clarify": "Bỏ qua chế độ TBCN chỉ là bỏ qua việc xác lập vị trí thống trị của QHSX và KTTT TBCN, KHÔNG bỏ qua thành tựu nhân loại đạt được dưới CNTB; trong TKQĐ vẫn còn sở hữu tư nhân TBCN, nhiều hình thức phân phối và quan hệ bóc lột, nhưng không giữ vai trò chủ đạo/thống trị.",
+        "sourcePage": 24
+      },
+      {
+        "topic": "Phân phối trong thời kỳ quá độ ở Việt Nam",
+        "clarify": "Phân phối theo lao động vẫn là CHỦ ĐẠO, nhưng không phải duy nhất — còn có phân phối theo mức độ đóng góp và quỹ phúc lợi xã hội.",
+        "sourcePage": 24
+      },
+      {
+        "topic": "6 đặc trưng bản chất chung (3.1.3) vs 8 đặc trưng CNXH Việt Nam (3.3.2)",
+        "clarify": "6 đặc trưng ở mục 3.1.3 là đặc trưng lý luận chung của CNXH (nhấn mạnh \"công hữu TLSX chủ yếu\", \"nhân dân lao động làm chủ\"); 8 đặc trưng ở mục 3.3.2 là mô hình cụ thể của Việt Nam theo Cương lĩnh 2011 (bổ sung đặc trưng tổng quát \"Dân giàu, Nước mạnh, Dân chủ, Công bằng, Văn minh\", \"QHSX tiến bộ, phù hợp\", \"Nhà nước pháp quyền XHCN của ND, do ND, vì ND do ĐCS lãnh đạo\").",
+        "sourcePage": 26
+      },
+      {
+        "topic": "Số lượng đặc trưng và phương hướng của Cương lĩnh 1991 vs Cương lĩnh 2011",
+        "clarify": "Cương lĩnh 1991: 6 đặc trưng – 7 phương hướng. Cương lĩnh 2011 (Đại hội XI): 8 đặc trưng – 8 phương hướng. Chú ý slide 104 chỉ in 7/8 mục phương hướng do thiếu mục \"Bảy là\".",
+        "sourcePage": 26
+      }
+    ]
+  },
+  "cram": {
+    "estimatedMinutes": "20 – 25 phút",
+    "coreOverview": [
+      "3.1 CNXH: 4 nghĩa (Phong trào – Tư tưởng – Khoa học – Chế độ XH) → 2 tiền đề vật chất (LLSX phát triển + GCCN trưởng thành) → 2 điều kiện (Kinh tế: LLSX xã hội hóa >< QHSX tư nhân TBCN; Chính trị-XH: GCCN >< GCTS, CM vô sản) → 6 đặc trưng bản chất.",
+      "3.2 TKQĐ: \"Những cơn đau đẻ kéo dài\" → Thực chất: cải biến cách mạng từ tiền TBCN & TBCN sang XHCN → 2 kiểu: Trực tiếp (Mác-Ăngghen) & Gián tiếp (Lênin) → Đặc điểm: \"Đan xen\" cũ-mới trên 4 lĩnh vực (Kinh tế – Chính trị – Tư tưởng văn hóa – Xã hội).",
+      "3.3 Việt Nam: Xuất phát từ thuộc địa nửa phong kiến, LLSX rất thấp → Bỏ qua chế độ TBCN = bỏ qua xác lập vị trí thống trị của QHSX & KTTT TBCN (4 nhận thức: Tất yếu – Bỏ thống trị – Kế thừa thành tựu – Biến đổi chất lâu dài) → Cương lĩnh 1991 (6 ĐT, 7 PH) phát triển thành Cương lĩnh 2011 Đại hội XI (8 ĐT, 8 PH)."
+    ],
+    "memoryTips": [
+      {
+        "title": "4 nghĩa CNXH: \"Phong – Trào – Khoa – Chế\"",
+        "tip": "Phong trào thực tiễn → Trào lưu tư tưởng, lý luận → Khoa học (CNXHKH) → Chế độ xã hội tốt đẹp (giai đoạn đầu hình thái KT-XH CSCN)."
+      },
+      {
+        "title": "6 đặc trưng chung: \"Giải – Kinh – Chủ – Nước – Văn – Đoàn\"",
+        "tip": "1. Giải phóng (giai cấp, dân tộc, xã hội, con người) • 2. Kinh tế (LLSX hiện đại + công hữu TLSX chủ yếu) • 3. NDLĐ làm Chủ • 4. Nhà Nước kiểu mới bản chất GCCN • 5. Văn hóa phát triển cao • 6. Bình đẳng, Đoàn kết dân tộc & hữu nghị quốc tế."
+      },
+      {
+        "title": "Phân biệt nhanh Mác-Ăngghen vs Lênin về sơ đồ TKQĐ",
+        "tip": "Mác-Ăngghen (Trực tiếp, nước TB phát triển): Giai đoạn thấp = TKQĐ lên CNCS. Lênin (Gián tiếp, nước tiền TB): Giai đoạn thấp tách thành 2 chặng là TKQĐ lên CNXH rồi mới tới CNXH."
+      },
+      {
+        "title": "4 lĩnh vực đan xen trong TKQĐ: \"Kinh – Chính – Tư – Xã\"",
+        "tip": "Kinh tế: nhiều thành phần, có đối lập • Chính trị: chuyên chính vô sản (trấn áp GCTS, xây XH không giai cấp) • Tư tưởng-VH: vô sản >< tư sản • Xã hội: nhiều giai cấp, tầng lớp và sự khác biệt."
+      },
+      {
+        "title": "4 nhận thức bỏ qua TBCN ở Việt Nam: \"Tất – Bỏ – Kế – Chất\"",
+        "tip": "Thứ nhất: Tất yếu khách quan • Thứ hai: Bỏ xác lập vị trí thống trị QHSX & KTTT TBCN • Thứ ba: Kế thừa, tiếp thu thành tựu nhân loại dưới CNTB • Thứ tư: Biến đổi về Chất trên mọi lĩnh vực, lâu dài, nhiều chặng đường."
+      },
+      {
+        "title": "Công thức số Cương lĩnh Việt Nam: \"91 là 6–7, 11 là 8–8\"",
+        "tip": "Cương lĩnh 1991: 6 đặc trưng, 7 phương hướng. Đại hội XI (2011, sau 25 năm đổi mới): 8 đặc trưng, 8 phương hướng."
+      }
+    ],
+    "distinctionTables": [
+      {
+        "title": "Quá độ trực tiếp vs Quá độ gián tiếp",
+        "headers": [
+          "Tiêu chí",
+          "Quá độ trực tiếp",
+          "Quá độ gián tiếp"
+        ],
+        "rows": [
+          [
+            "Nhà lý luận gắn liền",
+            "C. Mác – Ph. Ăngghen",
+            "V.I. Lênin"
+          ],
+          [
+            "Đối tượng quốc gia",
+            "Nước tư bản phát triển",
+            "Nước tiền tư bản hoặc chưa qua CNTB phát triển"
+          ],
+          [
+            "Giai đoạn thấp",
+            "Giai đoạn thấp = TKQĐ lên CNCS",
+            "Giai đoạn thấp (CNXH) gồm TKQĐ lên CNXH → CNXH"
+          ]
+        ],
+        "sourcePage": 22
+      },
+      {
+        "title": "6 đặc trưng chung của CNXH (3.1.3) vs 8 đặc trưng CNXH ở Việt Nam 2011 (3.3.2)",
+        "headers": [
+          "Khía cạnh",
+          "6 đặc trưng bản chất chung (Slides 80–85)",
+          "8 đặc trưng CNXH Việt Nam 2011 (Slide 101)"
+        ],
+        "rows": [
+          [
+            "Mục tiêu tổng quát",
+            "Giải phóng giai cấp, dân tộc, xã hội, con người phát triển toàn diện",
+            "1) Dân giàu, Nước mạnh, Dân chủ, Công bằng, Văn minh; 5) Con người ấm no, tự do, HP, phát triển toàn diện"
+          ],
+          [
+            "Chủ thể làm chủ",
+            "Do nhân dân lao động làm chủ",
+            "Do nhân dân làm chủ"
+          ],
+          [
+            "Kinh tế",
+            "Kinh tế phát triển cao dựa trên LLSX hiện đại và chế độ công hữu về TLSX chủ yếu",
+            "Nền KT phát triển cao dựa trên LLSX hiện đại và QHSX tiến bộ, phù hợp"
+          ],
+          [
+            "Nhà nước",
+            "Nhà nước kiểu mới mang bản chất GCCN, đại biểu lợi ích, quyền lực, ý chí NDLĐ",
+            "NNPQ XHCN của ND, do ND, vì ND do ĐCS lãnh đạo"
+          ],
+          [
+            "Văn hóa",
+            "Văn hóa phát triển cao, kế thừa giá trị văn hóa dân tộc và tinh hoa nhân loại",
+            "Nền văn hóa tiên tiến, đậm đà bản sắc dân tộc"
+          ],
+          [
+            "Dân tộc & Quốc tế",
+            "Gộp chung đặc trưng 6: bình đẳng, đoàn kết dân tộc và hữu nghị, hợp tác quốc tế",
+            "Tách thành đặc trưng 6 (các DT bình đẳng, đoàn kết, tôn trọng giúp nhau cùng phát triển) và đặc trưng 8 (hữu nghị, hợp tác với các nước trên TG)"
+          ]
+        ],
+        "sourcePage": 26
+      },
+      {
+        "title": "Cương lĩnh 1991 vs Cương lĩnh (bổ sung, phát triển) 2011",
+        "headers": [
+          "Hạng mục",
+          "Cương lĩnh 1991",
+          "Cương lĩnh 2011 (Đại hội XI)"
+        ],
+        "rows": [
+          [
+            "Đặc trưng mô hình CNXH",
+            "6 đặc trưng",
+            "8 đặc trưng"
+          ],
+          [
+            "Phương hướng cơ bản",
+            "7 phương hướng",
+            "8 phương hướng (Slide 104 bị khuyết mục \"Bảy là\")"
+          ],
+          [
+            "Cơ sở thực tiễn",
+            "Khởi đầu thời kỳ đổi mới",
+            "Tổng kết 25 năm đổi mới"
+          ]
+        ],
+        "sourcePage": 26
+      }
+    ],
+    "selfChecks": [
+      {
+        "question": "Nêu 2 tiền đề vật chất quan trọng nhất dẫn tới cách mạng XHCN thay thế CNTB bằng CSCN?",
+        "answer": "1) Sự phát triển của lực lượng sản xuất; 2) Sự trưởng thành của giai cấp công nhân.",
+        "sourcePage": 19
+      },
+      {
+        "question": "Trong cách mạng vô sản, con đường hòa bình có tồn tại không và thực tế ra sao?",
+        "answer": "Về mặt lý thuyết có thể tiến hành bằng con đường hòa bình, nhưng vô cùng hiếm, quý và trên thực tế chưa xảy ra; trên thực tế cách mạng vô sản được thực hiện bằng con đường bạo lực cách mạng.",
+        "sourcePage": 20
+      },
+      {
+        "question": "Đặc trưng về phương diện kinh tế của CNXH trong 6 đặc trưng bản chất là gì?",
+        "answer": "CNXH có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và chế độ công hữu về tư liệu sản xuất chủ yếu.",
+        "sourcePage": 21
+      },
+      {
+        "question": "Mốc bắt đầu và mốc kết thúc của thời kỳ quá độ lên CNXH là khi nào?",
+        "answer": "Bắt đầu từ khi giai cấp công nhân và nhân dân lao động giành được chính quyền đến khi xây dựng thành công chủ nghĩa xã hội.",
+        "sourcePage": 22
+      },
+      {
+        "question": "Trong TKQĐ lên CNXH ở Việt Nam, hình thức phân phối nào giữ vai trò chủ đạo và còn những hình thức nào khác?",
+        "answer": "Phân phối theo lao động vẫn là chủ đạo; ngoài ra còn phân phối theo mức độ đóng góp và quỹ phúc lợi xã hội.",
+        "sourcePage": 24
+      },
+      {
+        "question": "Cương lĩnh 1991 và Cương lĩnh bổ sung, phát triển 2011 xác định bao nhiêu đặc trưng và bao nhiêu phương hướng?",
+        "answer": "Cương lĩnh 1991: 6 đặc trưng, 7 phương hướng. Cương lĩnh 2011 (Đại hội XI, tổng kết 25 năm đổi mới): 8 đặc trưng, 8 phương hướng.",
+        "sourcePage": 26
+      }
+    ],
+    "examDisclaimer": "Tài liệu ôn nhanh Chương 3 được biên soạn bám sát 100% nội dung PDF gốc trang 18 – 26 (Slide 69 – 104, GV Lương Xuân Thành). Lưu ý đặc biệt: Slide 104 (trang 26) bị thiếu mục phương hướng \"Bảy là\" (nhảy thẳng từ \"Sáu là\" sang \"Tám là\"); người học nên đối chiếu thêm Giáo trình CNXHKH chuẩn của Bộ GD&ĐT hoặc Văn kiện Đại hội XI để tránh thiếu sót nếu đề thi hỏi vượt ngoài phạm vi bản slide in."
+  }
+}

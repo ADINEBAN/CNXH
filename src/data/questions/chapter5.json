@@ -1,0 +1,2037 @@
+[
+  {
+    "id": "ch5-q001",
+    "chapterId": 5,
+    "sectionId": "ch5-5.1.1",
+    "question": "Theo nội dung Chương 5, khái niệm \"cơ cấu xã hội\" được hiểu chính xác là gì?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tổng thể các ngành kinh tế quốc dân cùng tỷ trọng đóng góp vào tổng sản phẩm trong nước."
+      },
+      {
+        "id": "b",
+        "text": "Những cộng đồng người cùng toàn bộ những mối quan hệ xã hội do sự tác động lẫn nhau của các cộng đồng ấy tạo nên."
+      },
+      {
+        "id": "c",
+        "text": "Hệ thống các đảng phái chính trị, nhà nước và các tổ chức chính trị – xã hội trong một quốc gia."
+      },
+      {
+        "id": "d",
+        "text": "Sự phân chia dân cư theo độ tuổi, giới tính và trình độ học vấn trong từng giai đoạn lịch sử."
+      }
+    ],
+    "correctAnswerId": "b",
+    "explanation": "Slide 167 (trang 42) định nghĩa: \"Cơ cấu xã hội là những cộng đồng người cùng toàn bộ những mối quan hệ xã hội do sự tác động lẫn nhau của các cộng đồng ấy tạo nên.\"",
+    "optionExplanations": {
+      "a": "Sai. Đây chỉ mô tả cơ cấu ngành kinh tế, không phải khái niệm chung về cơ cấu xã hội.",
+      "b": "Đúng. Trùng khớp nguyên văn định nghĩa cơ cấu xã hội ở Slide 167 (trang 42).",
+      "c": "Sai. Đây là các thiết chế thuộc hệ thống chính trị, không đồng nhất với khái niệm cơ cấu xã hội.",
+      "d": "Sai. Đây chỉ là khía cạnh nhân khẩu học – dân số, mới phản ánh một phần rất hẹp của cơ cấu xã hội."
+    },
+    "relatedKnowledge": "Cơ cấu xã hội bao gồm hai yếu tố gắn bó chặt chẽ: các cộng đồng người và toàn bộ mối quan hệ xã hội hình thành từ sự tác động lẫn nhau giữa các cộng đồng đó.",
+    "difficulty": "recognition",
+    "questionType": "definition",
+    "sourcePage": 42,
+    "tags": ["khái niệm", "cơ cấu xã hội", "5.1.1"]
+  },
+  {
+    "id": "ch5-q002",
+    "chapterId": 5,
+    "sectionId": "ch5-5.1.1",
+    "question": "Quan niệm về \"cơ cấu xã hội – giai cấp\" trong Chương 5 được xác định như thế nào?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sự tập hợp tự phát các nhóm nghề nghiệp có mức thu nhập tương đồng trong một nền kinh tế thị trường."
+      },
+      {
+        "id": "b",
+        "text": "Tỷ lệ phân bố giữa các dân tộc đa số và dân tộc thiểu số trong phạm vi một quốc gia có chủ quyền."
+      },
+      {
+        "id": "c",
+        "text": "Hệ thống các giai cấp, tầng lớp xã hội tồn tại khách quan và mối quan hệ giữa chúng về sở hữu, về quản lý, về địa vị chính trị – xã hội... trong một hệ thống sản xuất nhất định."
+      },
+      {
+        "id": "d",
+        "text": "Sự liên kết chủ quan giữa các tổ chức đoàn thể nhằm thực hiện mục tiêu xóa đói giảm nghèo ở nông thôn."
+      }
+    ],
+    "correctAnswerId": "c",
+    "explanation": "Slide 168 (trang 42) nêu rõ quan niệm: Cơ cấu xã hội – giai cấp là hệ thống các giai cấp, tầng lớp xã hội tồn tại khách quan và mối quan hệ giữa chúng về sở hữu, về quản lý, về địa vị chính trị – xã hội... trong một hệ thống sản xuất nhất định.",
+    "optionExplanations": {
+      "a": "Sai. Cơ cấu xã hội – giai cấp tồn tại khách quan gắn với hệ thống sản xuất, không phải tập hợp tự phát theo thu nhập.",
+      "b": "Sai. Đây là cơ cấu xã hội – dân tộc, không phải cơ cấu xã hội – giai cấp.",
+      "c": "Đúng. Chính xác theo quan niệm về cơ cấu xã hội – giai cấp tại Slide 168 (trang 42).",
+      "d": "Sai. Cơ cấu xã hội – giai cấp là hệ thống tồn tại khách quan, không phải sự liên kết chủ quan cho một mục tiêu an sinh riêng lẻ."
+    },
+    "relatedKnowledge": "Ba mối quan hệ tiêu biểu được nêu trong khái niệm CCXH-GC là: quan hệ về sở hữu, về quản lý và về địa vị chính trị – xã hội trong một hệ thống sản xuất nhất định.",
+    "difficulty": "recognition",
+    "questionType": "definition",
+    "sourcePage": 42,
+    "tags": ["khái niệm", "cơ cấu xã hội - giai cấp", "5.1.1"]
+  },
+  {
+    "id": "ch5-q003",
+    "chapterId": 5,
+    "sectionId": "ch5-5.1.1",
+    "question": "Theo biểu đồ \"Cơ cấu kinh tế 2019\" trên Slide 165 (trang 42), khu vực nào chiếm tỷ trọng lớn nhất và đạt bao nhiêu phần trăm?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dịch vụ, chiếm 42%."
+      },
+      {
+        "id": "b",
+        "text": "Công nghiệp và xây dựng, chiếm 42%."
+      },
+      {
+        "id": "c",
+        "text": "Dịch vụ, chiếm 34%."
+      },
+      {
+        "id": "d",
+        "text": "Nông, lâm nghiệp và thủy sản, chiếm 34%."
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": "Trên biểu đồ tròn Cơ cấu kinh tế 2019 (Slide 165, trang 42), Dịch vụ chiếm tỷ trọng cao nhất với 42%, tiếp theo là Công nghiệp và xây dựng (34%), Nông, lâm nghiệp và thủy sản (14%) và Thuế sản phẩm trừ trợ cấp sản phẩm (10%).",
+    "optionExplanations": {
+      "a": "Đúng. Biểu đồ Slide 165 ghi rõ Dịch vụ chiếm 42%, lớn nhất trong 4 thành phần.",
+      "b": "Sai. Công nghiệp và xây dựng chiếm 34%, không phải 42%.",
+      "c": "Sai. 34% là tỷ trọng của Công nghiệp và xây dựng, còn Dịch vụ là 42%.",
+      "d": "Sai. Nông, lâm nghiệp và thủy sản chỉ chiếm 14% trong biểu đồ năm 2019."
+    },
+    "relatedKnowledge": "Cơ cấu kinh tế 2019 trên Slide 165: Dịch vụ 42%, Công nghiệp và xây dựng 34%, Nông, lâm nghiệp và thủy sản 14%, Thuế sản phẩm trừ trợ cấp sản phẩm 10%.",
+    "difficulty": "recognition",
+    "questionType": "true_statement",
+    "sourcePage": 42,
+    "tags": ["biểu đồ", "cơ cấu kinh tế 2019", "số liệu", "5.1.1"]
+  },
+  {
+    "id": "ch5-q004",
+    "chapterId": 5,
+    "sectionId": "ch5-5.1.1",
+    "question": "Đối chiếu số liệu biểu đồ \"Cơ cấu kinh tế 2019\" (Slide 165, trang 42), thứ tự sắp xếp GIẢM DẦN theo tỷ trọng đóng góp của các thành phần là phương án nào?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Công nghiệp và xây dựng (42%) > Dịch vụ (34%) > Nông, lâm nghiệp và thủy sản (14%) > Thuế sản phẩm trừ trợ cấp sản phẩm (10%)."
+      },
+      {
+        "id": "b",
+        "text": "Dịch vụ (42%) > Nông, lâm nghiệp và thủy sản (34%) > Công nghiệp và xây dựng (14%) > Thuế sản phẩm trừ trợ cấp sản phẩm (10%)."
+      },
+      {
+        "id": "c",
+        "text": "Dịch vụ (42%) > Công nghiệp và xây dựng (34%) > Thuế sản phẩm trừ trợ cấp sản phẩm (14%) > Nông, lâm nghiệp và thủy sản (10%)."
+      },
+      {
+        "id": "d",
+        "text": "Dịch vụ (42%) > Công nghiệp và xây dựng (34%) > Nông, lâm nghiệp và thủy sản (14%) > Thuế sản phẩm trừ trợ cấp sản phẩm (10%)."
+      }
+    ],
+    "correctAnswerId": "d",
+    "explanation": "Biểu đồ Cơ cấu kinh tế 2019 (Slide 165, trang 42) thể hiện tỷ trọng giảm dần: Dịch vụ (42%) > Công nghiệp và xây dựng (34%) > Nông, lâm nghiệp và thủy sản (14%) > Thuế sản phẩm trừ trợ cấp sản phẩm (10%).",
+    "optionExplanations": {
+      "a": "Sai. Đảo ngược tỷ trọng giữa Công nghiệp và xây dựng (34%) với Dịch vụ (42%).",
+      "b": "Sai. Đảo ngược tỷ trọng giữa Nông, lâm nghiệp và thủy sản (14%) với Công nghiệp và xây dựng (34%).",
+      "c": "Sai. Đảo ngược tỷ trọng giữa Thuế sản phẩm trừ trợ cấp sản phẩm (10%) với Nông, lâm nghiệp và thủy sản (14%).",
+      "d": "Đúng. Sắp xếp chính xác cả tên thành phần lẫn số liệu phần trăm theo biểu đồ Slide 165 (trang 42)."
+    },
+    "relatedKnowledge": "Tổng 4 thành phần cơ cấu kinh tế 2019 = 42% + 34% + 14% + 10% = 100%, cho thấy tỷ trọng dịch vụ và công nghiệp – xây dựng chiếm ưu thế (76%).",
+    "difficulty": "comprehension",
+    "questionType": "distinction",
+    "sourcePage": 42,
+    "tags": ["biểu đồ", "cơ cấu kinh tế 2019", "so sánh", "5.1.1"]
+  },
+  {
+    "id": "ch5-q005",
+    "chapterId": 5,
+    "sectionId": "ch5-5.1.1",
+    "question": "Slide 166 (trang 42) trình bày biểu đồ Dân tộc Việt (Kinh) chiếm 86,2% và các dân tộc ít người chiếm 13,8% ngay trong mục 5.1.1. Khi liên hệ biểu đồ này với vị trí của cơ cấu xã hội – giai cấp, kết luận vận dụng nào sau đây đúng nhất?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cơ cấu dân tộc là loại hình cơ cấu duy nhất tồn tại độc lập, không chịu bất kỳ ảnh hưởng nào từ cơ cấu xã hội – giai cấp."
+      },
+      {
+        "id": "b",
+        "text": "Cơ cấu dân tộc (86,2% dân tộc Kinh và 13,8% các dân tộc ít người) là một loại hình cơ cấu xã hội cụ thể, chịu sự chi phối của cơ cấu xã hội – giai cấp."
+      },
+      {
+        "id": "c",
+        "text": "Cơ cấu dân tộc giữ vị trí quan trọng hàng đầu và quy định toàn bộ sự biến đổi của cơ cấu xã hội – giai cấp."
+      },
+      {
+        "id": "d",
+        "text": "Tỷ lệ 86,2% và 13,8% phản ánh tỷ trọng giữa giai cấp công nhân và giai cấp nông dân trong xã hội."
+      }
+    ],
+    "correctAnswerId": "b",
+    "explanation": "Slide 166 minh họa cơ cấu xã hội – dân tộc với tỷ lệ Dân tộc Việt (Kinh) 86,2% và các dân tộc ít người 13,8%. Kết hợp với Slide 169–171, cơ cấu dân tộc là một loại hình cơ cấu xã hội chịu sự chi phối, ảnh hưởng của cơ cấu xã hội – giai cấp.",
+    "optionExplanations": {
+      "a": "Sai. Theo Slide 170–171, sự biến đổi của CCXH-GC tất yếu ảnh hưởng đến các cơ cấu xã hội khác, không có loại hình nào tách rời hoàn toàn.",
+      "b": "Đúng. Kết hợp chính xác số liệu Slide 166 (86,2% và 13,8%) với luận điểm về vị trí chi phối của CCXH-GC ở Slide 169–171.",
+      "c": "Sai. Loại hình giữ vị trí quan trọng hàng đầu là cơ cấu xã hội – giai cấp, không phải cơ cấu dân tộc.",
+      "d": "Sai. Đây là số liệu cơ cấu dân tộc, không phải tỷ trọng giữa công nhân và nông dân."
+    },
+    "relatedKnowledge": "Slide 165 (Cơ cấu kinh tế 2019) và Slide 166 (Cơ cấu dân tộc: Kinh 86,2%, các dân tộc ít người 13,8%) đóng vai trò ví dụ trực quan mở đầu cho mục 5.1.1.",
+    "difficulty": "application",
+    "questionType": "scenario",
+    "sourcePage": 42,
+    "tags": ["biểu đồ", "cơ cấu dân tộc", "vận dụng", "5.1.1"]
+  },
+  {
+    "id": "ch5-q006",
+    "chapterId": 5,
+    "sectionId": "ch5-5.1.1",
+    "question": "Điền cụm từ thích hợp vào chỗ trống theo Slide 169 (trang 43): \"Cơ cấu xã hội – giai cấp có vị trí ..., chi phối các loại hình cơ cấu xã hội khác\".",
+    "options": [
+      {
+        "id": "a",
+        "text": "quan trọng hàng đầu"
+      },
+      {
+        "id": "b",
+        "text": "tương đương song song"
+      },
+      {
+        "id": "c",
+        "text": "bổ trợ thứ yếu"
+      },
+      {
+        "id": "d",
+        "text": "tạm thời ngắn hạn"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": "Slide 169 (trang 43) khẳng định nguyên văn: \"Vị trí: cơ cấu xã hội – giai cấp có vị trí quan trọng hàng đầu, chi phối các loại hình cơ cấu xã hội khác\".",
+    "optionExplanations": {
+      "a": "Đúng. Đúng nguyên văn cụm từ khẳng định vị trí của CCXH-GC tại Slide 169.",
+      "b": "Sai. CCXH-GC không ngang hàng một cách cơ học mà giữ vai trò chi phối các loại hình khác.",
+      "c": "Sai. Trái ngược với vai trò hàng đầu của CCXH-GC trong hệ thống cơ cấu xã hội.",
+      "d": "Sai. Vị trí hàng đầu của CCXH-GC tồn tại xuyên suốt xã hội còn giai cấp, không mang tính tạm thời ngắn hạn."
+    },
+    "relatedKnowledge": "Trong xã hội có giai cấp, cơ cấu xã hội – giai cấp luôn giữ vị trí quan trọng hàng đầu trong hệ thống các loại hình cơ cấu xã hội.",
+    "difficulty": "recognition",
+    "questionType": "fill_blank",
+    "sourcePage": 43,
+    "tags": ["vị trí", "cơ cấu xã hội - giai cấp", "điền khuyết", "5.1.1"]
+  },
+  {
+    "id": "ch5-q007",
+    "chapterId": 5,
+    "sectionId": "ch5-5.1.1",
+    "question": "Theo Slide 170 (trang 43), có bao nhiêu lý do cơ bản giải thích vì sao cơ cấu xã hội – giai cấp có vị trí quan trọng hàng đầu, chi phối các loại hình cơ cấu xã hội khác?",
+    "options": [
+      {
+        "id": "a",
+        "text": "2 lý do cơ bản."
+      },
+      {
+        "id": "b",
+        "text": "4 lý do cơ bản."
+      },
+      {
+        "id": "c",
+        "text": "3 lý do cơ bản."
+      },
+      {
+        "id": "d",
+        "text": "5 lý do cơ bản."
+      }
+    ],
+    "correctAnswerId": "c",
+    "explanation": "Slide 170 (trang 43) trình bày đúng 3 lý do cơ bản: (1) liên quan đến đảng phái chính trị, nhà nước, quyền sở hữu TLSX, phân phối thu nhập; (2) sự biến đổi của nó ảnh hưởng đến các CCXH khác và toàn bộ CCXH; (3) là căn cứ cơ bản để xây dựng chính sách phát triển kinh tế, văn hóa, xã hội.",
+    "optionExplanations": {
+      "a": "Sai. 2 là số góc độ luận giải tính tất yếu của liên minh (chính trị và kinh tế), không phải số lý do vị trí CCXH-GC.",
+      "b": "Sai. 4 là số giai cấp, tầng lớp tiêu biểu ở Việt Nam được phân tích tại mục 5.3.1.",
+      "c": "Đúng. Slide 170 nêu rõ 3 khối lý do cơ bản khẳng định vị trí quan trọng hàng đầu của CCXH-GC.",
+      "d": "Sai. 5 là số phương hướng cơ bản xây dựng CCXH-GC và tăng cường liên minh ở Việt Nam."
+    },
+    "relatedKnowledge": "Ghi nhớ hệ số mục 5.1.1: 3 lý do giải thích vị trí quan trọng hàng đầu của cơ cấu xã hội – giai cấp.",
+    "difficulty": "comprehension",
+    "questionType": "count",
+    "sourcePage": 43,
+    "tags": ["vị trí", "3 lý do", "đếm số lượng", "5.1.1"]
+  },
+  {
+    "id": "ch5-q008",
+    "chapterId": 5,
+    "sectionId": "ch5-5.1.1",
+    "question": "Nội dung nào sau đây KHÔNG phải là một trong ba lý do cơ bản giải thích vị trí quan trọng hàng đầu của cơ cấu xã hội – giai cấp theo Slide 170 (trang 43)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Liên quan đến các đảng phái chính trị và nhà nước; đến quyền sở hữu tư liệu sản xuất, vấn đề phân phối thu nhập trong một hệ thống sản xuất nhất định."
+      },
+      {
+        "id": "b",
+        "text": "Sự biến đổi của cơ cấu xã hội – giai cấp tất yếu ảnh hưởng đến sự biến đổi của các cơ cấu xã hội khác và tác động đến toàn bộ cơ cấu xã hội."
+      },
+      {
+        "id": "c",
+        "text": "Là căn cứ cơ bản để từ đó xây dựng chính sách phát triển kinh tế, văn hóa, xã hội của mỗi xã hội trong từng giai đoạn lịch sử cụ thể."
+      },
+      {
+        "id": "d",
+        "text": "Là cơ cấu duy nhất tồn tại vĩnh viễn trong mọi giai đoạn phát triển của lịch sử loài người kể cả khi không còn giai cấp."
+      }
+    ],
+    "correctAnswerId": "d",
+    "explanation": "Ba phương án a, b, c là đúng nguyên văn 3 lý do tại Slide 170 (trang 43). Phương án d sai vì cơ cấu xã hội – giai cấp gắn với một hệ thống sản xuất nhất định và sự tồn tại của giai cấp, không phải lý do được nêu và cũng không tồn tại khi không còn giai cấp.",
+    "optionExplanations": {
+      "a": "Sai (là lý do đúng). Đây chính là lý do thứ nhất trong Slide 170.",
+      "b": "Sai (là lý do đúng). Đây chính là lý do thứ hai trong Slide 170 và được nhấn mạnh lại ở Slide 171.",
+      "c": "Sai (là lý do đúng). Đây chính là lý do thứ ba trong Slide 170.",
+      "d": "Đúng (là phương án KHÔNG thuộc 3 lý do). Slide 170 không nêu lý do này và CCXH-GC không tồn tại vĩnh viễn khi xã hội không còn giai cấp."
+    },
+    "relatedKnowledge": "Ba lý do tại Slide 170 bao quát đủ ba bình diện: kinh tế – chính trị cốt lõi, sức chi phối hệ thống CCXH và vai trò căn cứ hoạch định chính sách.",
+    "difficulty": "comprehension",
+    "questionType": "false_statement",
+    "sourcePage": 43,
+    "tags": ["vị trí", "3 lý do", "phủ định", "5.1.1"]
+  },
+  {
+    "id": "ch5-q009",
+    "chapterId": 5,
+    "sectionId": "ch5-5.1.1",
+    "question": "Điểm khác biệt cốt lõi khi phân biệt \"cơ cấu xã hội\" nói chung với \"cơ cấu xã hội – giai cấp\" theo Slides 167–170 là gì?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cơ cấu xã hội chỉ bao gồm các quan hệ kinh tế, còn cơ cấu xã hội – giai cấp chỉ bao gồm các quan hệ văn hóa."
+      },
+      {
+        "id": "b",
+        "text": "Cơ cấu xã hội là khái niệm rộng chỉ mọi cộng đồng người và quan hệ xã hội, còn cơ cấu xã hội – giai cấp là hệ thống giai cấp, tầng lớp gắn với sở hữu, quản lý, địa vị chính trị – xã hội và giữ vị trí chi phối các loại hình cơ cấu khác."
+      },
+      {
+        "id": "c",
+        "text": "Cơ cấu xã hội – giai cấp là khái niệm rộng bao trùm lên cơ cấu xã hội nói chung."
+      },
+      {
+        "id": "d",
+        "text": "Cơ cấu xã hội tồn tại khách quan còn cơ cấu xã hội – giai cấp hình thành hoàn toàn do ý muốn chủ quan của Nhà nước."
+      }
+    ],
+    "correctAnswerId": "b",
+    "explanation": "Slide 167 định nghĩa CCXH ở phạm vi chung nhất (các cộng đồng người và toàn bộ quan hệ xã hội), còn Slide 168–170 xác định CCXH-GC là một loại hình cơ cấu xã hội tồn tại khách quan gắn với sở hữu, quản lý, địa vị chính trị – xã hội nhưng giữ vị trí quan trọng hàng đầu, chi phối các loại hình khác.",
+    "optionExplanations": {
+      "a": "Sai. Cả hai khái niệm đều không bị thu hẹp cơ học thành chỉ kinh tế hay chỉ văn hóa.",
+      "b": "Đúng. Phân biệt chính xác phạm vi và mối quan hệ giữa CCXH (cái chung) với CCXH-GC (bộ phận giữ vị trí quan trọng hàng đầu).",
+      "c": "Sai. Ngược lại, cơ cấu xã hội mới là khái niệm rộng bao trùm nhiều loại hình cơ cấu, trong đó có CCXH-GC.",
+      "d": "Sai. Slide 168 nêu rõ CCXH-GC là hệ thống các giai cấp, tầng lớp \"tồn tại khách quan\"."
+    },
+    "relatedKnowledge": "Cơ cấu xã hội gồm nhiều loại hình (dân tộc, tôn giáo, nghề nghiệp, giai cấp...); trong đó CCXH-GC là hạt nhân có vị trí hàng đầu.",
+    "difficulty": "comprehension",
+    "questionType": "distinction",
+    "sourcePage": 42,
+    "tags": ["phân biệt", "cơ cấu xã hội", "cơ cấu xã hội - giai cấp", "5.1.1"]
+  },
+  {
+    "id": "ch5-q010",
+    "chapterId": 5,
+    "sectionId": "ch5-5.1.1",
+    "question": "Luận điểm nào dưới đây được nhấn mạnh riêng tại Slide 171 (trang 43) nhằm khẳng định vai trò chi phối của cơ cấu xã hội – giai cấp?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sự biến đổi của cơ cấu xã hội – giai cấp tất yếu sẽ ảnh hưởng đến sự biến đổi của các cơ cấu xã hội khác và tác động đến sự biến đổi của toàn bộ cơ cấu xã hội."
+      },
+      {
+        "id": "b",
+        "text": "Sự biến đổi của cơ cấu dân tộc quyết định hoàn toàn xu hướng vận động của quyền sở hữu tư liệu sản xuất."
+      },
+      {
+        "id": "c",
+        "text": "Các loại hình cơ cấu xã hội khác biến đổi hoàn toàn độc lập với cơ cấu xã hội – giai cấp."
+      },
+      {
+        "id": "d",
+        "text": "Cơ cấu xã hội – giai cấp chỉ tác động đến lĩnh vực chính trị mà không ảnh hưởng đến đời sống kinh tế – văn hóa."
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": "Slide 171 (trang 43) dành trọn nội dung để nhấn mạnh: \"Sự biến đổi của cơ cấu xã hội – giai cấp tất yếu sẽ ảnh hưởng đến sự biến đổi của các cơ cấu xã hội khác và tác động đến sự biến đổi của toàn bộ cơ cấu xã hội.\"",
+    "optionExplanations": {
+      "a": "Đúng. Trùng khớp nguyên văn luận điểm trọng tâm được nhấn mạnh ở Slide 171 (trang 43).",
+      "b": "Sai. Slide không khẳng định cơ cấu dân tộc quyết định quyền sở hữu TLSX.",
+      "c": "Sai. Trái ngược với tính tất yếu ảnh hưởng và tác động lẫn nhau mà Slide 171 nêu ra.",
+      "d": "Sai. CCXH-GC tác động đến toàn bộ cơ cấu xã hội và là căn cứ xây dựng chính sách cả kinh tế, văn hóa lẫn xã hội."
+    },
+    "relatedKnowledge": "Slide 171 lặp lại nguyên văn lý do thứ hai ở Slide 170 để làm nổi bật tính chi phối hệ thống của CCXH-GC.",
+    "difficulty": "comprehension",
+    "questionType": "true_statement",
+    "sourcePage": 43,
+    "tags": ["vai trò chi phối", "slide 171", "5.1.1"]
+  },
+  {
+    "id": "ch5-q011",
+    "chapterId": 5,
+    "sectionId": "ch5-5.1.1",
+    "question": "Khi xây dựng chiến lược phát triển kinh tế, văn hóa và an sinh xã hội cho một giai đoạn lịch sử cụ thể, cơ quan hoạch định chính sách cần dựa vào căn cứ cơ bản nào theo lý luận mục 5.1.1?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Chỉ dựa vào quy mô dân số cơ học tại các đô thị lớn."
+      },
+      {
+        "id": "b",
+        "text": "Chỉ dựa vào kinh nghiệm quản lý của các quốc gia tư bản phát triển."
+      },
+      {
+        "id": "c",
+        "text": "Cơ cấu xã hội – giai cấp của xã hội trong từng giai đoạn lịch sử cụ thể."
+      },
+      {
+        "id": "d",
+        "text": "Tỷ trọng thuế sản phẩm trừ trợ cấp sản phẩm trong ngân sách hằng năm."
+      }
+    ],
+    "correctAnswerId": "c",
+    "explanation": "Slide 170 (trang 43) chỉ rõ: \"Cơ cấu xã hội – giai cấp là căn cứ cơ bản để từ đó xây dựng chính sách phát triển kinh tế, văn hóa, xã hội của mỗi xã hội trong từng giai đoạn lịch sử cụ thể.\"",
+    "optionExplanations": {
+      "a": "Sai. Quy mô dân số đô thị chỉ là một chỉ báo phụ, không phải căn cứ cơ bản nhất.",
+      "b": "Sai. Hoạch định chính sách phải xuất phát từ đặc điểm CCXH-GC cụ thể của xã hội mình, không sao chép máy móc.",
+      "c": "Đúng. Vận dụng trực tiếp lý do thứ ba tại Slide 170 (trang 43).",
+      "d": "Sai. Thuế sản phẩm trừ trợ cấp sản phẩm chỉ là một khoản mục thống kê trong cơ cấu kinh tế (Slide 165), không phải căn cứ cơ bản xây dựng mọi chính sách kinh tế – văn hóa – xã hội."
+    },
+    "relatedKnowledge": "Hiểu đúng biến đổi CCXH-GC giúp Đảng và Nhà nước ban hành chính sách sát với lợi ích, nhu cầu của từng giai cấp, tầng lớp.",
+    "difficulty": "application",
+    "questionType": "scenario",
+    "sourcePage": 43,
+    "tags": ["chính sách", "vận dụng", "căn cứ cơ bản", "5.1.1"]
+  },
+  {
+    "id": "ch5-q012",
+    "chapterId": 5,
+    "sectionId": "ch5-5.1.2",
+    "question": "Theo mục 5.1.2 (Slides 172–173, trang 43–44), sự biến đổi có tính quy luật của cơ cấu xã hội – giai cấp trong thời kỳ quá độ lên chủ nghĩa xã hội thể hiện qua bao nhiêu quy luật?",
+    "options": [
+      {
+        "id": "a",
+        "text": "2 quy luật."
+      },
+      {
+        "id": "b",
+        "text": "4 quy luật."
+      },
+      {
+        "id": "c",
+        "text": "3 quy luật."
+      },
+      {
+        "id": "d",
+        "text": "5 quy luật."
+      }
+    ],
+    "correctAnswerId": "c",
+    "explanation": "Slides 172–173 (trang 43–44) trình bày 3 quy luật biến đổi: Một là bị quy định bởi cơ cấu kinh tế TKQĐ; Hai là biến đổi phức tạp, đa dạng, làm xuất hiện tầng lớp xã hội mới; Ba là vừa đấu tranh vừa liên minh, từng bước xóa bỏ bất bình đẳng dẫn đến xích lại gần nhau.",
+    "optionExplanations": {
+      "a": "Sai. Thiếu 1 quy luật so với nội dung Slide 172–173.",
+      "b": "Sai. Slide chỉ tổng kết 3 quy luật, không phải 4.",
+      "c": "Đúng. Slide 172 vẽ 3 khung và Slide 173 đánh số 'Một là', 'Hai là', 'Ba là'.",
+      "d": "Sai. 5 là số phương hướng cơ bản ở mục 5.3.3 (Slides 195–197)."
+    },
+    "relatedKnowledge": "Ba quy luật biến đổi CCXH-GC là nền tảng lý luận để lý giải đặc điểm biến đổi CCXH-GC ở Việt Nam trong mục 5.3.1.",
+    "difficulty": "recognition",
+    "questionType": "count",
+    "sourcePage": 43,
+    "tags": ["3 quy luật", "biến đổi CCXH-GC", "5.1.2"]
+  },
+  {
+    "id": "ch5-q013",
+    "chapterId": 5,
+    "sectionId": "ch5-5.1.2",
+    "question": "Điền cụm từ đúng vào chỗ trống trong quy luật thứ nhất (Slide 173, trang 44): \"Một là, cơ cấu xã hội – giai cấp biến đổi gắn liền và bị quy định bởi ... của thời kỳ quá độ lên chủ nghĩa xã hội\".",
+    "options": [
+      {
+        "id": "a",
+        "text": "cơ cấu kinh tế"
+      },
+      {
+        "id": "b",
+        "text": "cơ cấu dân tộc"
+      },
+      {
+        "id": "c",
+        "text": "hệ tư tưởng tôn giáo"
+      },
+      {
+        "id": "d",
+        "text": "truyền thống văn hóa làng xã"
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": "Slides 172–173 nêu nguyên văn quy luật thứ nhất: \"Cơ cấu xã hội – giai cấp biến đổi gắn liền và bị quy định bởi cơ cấu kinh tế của thời kỳ quá độ lên chủ nghĩa xã hội\".",
+    "optionExplanations": {
+      "a": "Đúng. Cơ cấu kinh tế của TKQĐ lên CNXH trực tiếp quy định sự biến đổi của CCXH-GC.",
+      "b": "Sai. Cơ cấu dân tộc không quy định CCXH-GC mà ngược lại chịu sự chi phối của CCXH-GC.",
+      "c": "Sai. Hệ tư tưởng tôn giáo không phải nhân tố quy định trong quy luật thứ nhất.",
+      "d": "Sai. Văn hóa làng xã là yếu tố văn hóa – lịch sử, không phải nội dung của quy luật thứ nhất."
+    },
+    "relatedKnowledge": "Đây là biểu hiện trực tiếp của nguyên lý tồn tại xã hội (cơ cấu kinh tế) quyết định cơ cấu giai cấp xã hội.",
+    "difficulty": "recognition",
+    "questionType": "fill_blank",
+    "sourcePage": 44,
+    "tags": ["quy luật 1", "cơ cấu kinh tế", "điền khuyết", "5.1.2"]
+  },
+  {
+    "id": "ch5-q014",
+    "chapterId": 5,
+    "sectionId": "ch5-5.1.2",
+    "question": "Nội dung nào sau đây phản ánh đúng quy luật thứ hai về sự biến đổi cơ cấu xã hội – giai cấp trong thời kỳ quá độ lên chủ nghĩa xã hội (Slide 173, trang 44)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cơ cấu xã hội – giai cấp biến đổi đơn giản hóa nhanh chóng, chỉ còn lại duy nhất giai cấp công nhân."
+      },
+      {
+        "id": "b",
+        "text": "Cơ cấu xã hội – giai cấp giữ nguyên ổn định, không phát sinh bất kỳ nhóm xã hội mới nào."
+      },
+      {
+        "id": "c",
+        "text": "Cơ cấu xã hội – giai cấp biến đổi tách rời hoàn toàn với tiến trình công nghiệp hóa."
+      },
+      {
+        "id": "d",
+        "text": "Cơ cấu xã hội – giai cấp biến đổi phức tạp, đa dạng, làm xuất hiện các tầng lớp xã hội mới."
+      }
+    ],
+    "correctAnswerId": "d",
+    "explanation": "Slide 173 (trang 44) nêu rõ quy luật thứ hai: \"Hai là, cơ cấu xã hội – giai cấp biến đổi phức tạp, đa dạng, làm xuất hiện các tầng lớp xã hội mới.\"",
+    "optionExplanations": {
+      "a": "Sai. Trong TKQĐ vẫn tồn tại nhiều giai cấp, tầng lớp chứ không chỉ còn duy nhất giai cấp công nhân.",
+      "b": "Sai. Trái ngược hoàn toàn với tính chất năng động và sự xuất hiện tầng lớp xã hội mới.",
+      "c": "Sai. Biến đổi CCXH-GC gắn chặt với cơ cấu kinh tế và CNH-HĐH, không tách rời.",
+      "d": "Đúng. Trùng khớp nguyên văn quy luật thứ hai trên Slides 172–173."
+    },
+    "relatedKnowledge": "Kinh tế nhiều thành phần và phân công lao động xã hội mới trong TKQĐ là cơ sở làm xuất hiện các tầng lớp xã hội mới (như đội ngũ doanh nhân, tầng lớp dịch vụ mới...).",
+    "difficulty": "recognition",
+    "questionType": "true_statement",
+    "sourcePage": 44,
+    "tags": ["quy luật 2", "tầng lớp xã hội mới", "5.1.2"]
+  },
+  {
+    "id": "ch5-q015",
+    "chapterId": 5,
+    "sectionId": "ch5-5.1.2",
+    "question": "Theo quy luật thứ ba về sự biến đổi cơ cấu xã hội – giai cấp trong thời kỳ quá độ (Slide 173, trang 44), các giai cấp, tầng lớp biến đổi trong mối quan hệ nào?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Chỉ thuần túy đối kháng gay gắt, loại trừ mọi hình thức hợp tác."
+      },
+      {
+        "id": "b",
+        "text": "Vừa đấu tranh, vừa liên minh, từng bước xóa bỏ bất bình đẳng xã hội dẫn đến sự xích lại gần nhau."
+      },
+      {
+        "id": "c",
+        "text": "Chỉ liên minh một chiều mà hoàn toàn không còn đấu tranh giai cấp."
+      },
+      {
+        "id": "d",
+        "text": "Tách biệt hoàn toàn về lợi ích kinh tế và ngày càng phân hóa sâu sắc hơn."
+      }
+    ],
+    "correctAnswerId": "b",
+    "explanation": "Slide 173 (trang 44) khẳng định: \"Ba là, cơ cấu xã hội – giai cấp biến đổi trong mối quan hệ vừa đấu tranh, vừa liên minh, từng bước xóa bỏ bất bình đẳng xã hội dẫn đến sự xích lại gần nhau.\"",
+    "optionExplanations": {
+      "a": "Sai. Bỏ qua mặt liên minh và xu hướng xích lại gần nhau trong TKQĐ.",
+      "b": "Đúng. Chính xác nguyên văn quy luật thứ ba tại Slides 172–173.",
+      "c": "Sai. Phiến diện vì trong TKQĐ vẫn tồn tại mặt đấu tranh song song với liên minh.",
+      "d": "Sai. Trái với xu hướng từng bước xóa bỏ bất bình đẳng và xích lại gần nhau."
+    },
+    "relatedKnowledge": "Xu hướng xích lại gần nhau giữa các giai cấp, tầng lớp diễn ra từng bước, gắn với quá trình xóa bỏ dần bất bình đẳng xã hội.",
+    "difficulty": "recognition",
+    "questionType": "true_statement",
+    "sourcePage": 44,
+    "tags": ["quy luật 3", "đấu tranh và liên minh", "5.1.2"]
+  },
+  {
+    "id": "ch5-q016",
+    "chapterId": 5,
+    "sectionId": "ch5-5.1.2",
+    "question": "Nhận định nào sau đây là SAI về sự biến đổi có tính quy luật của cơ cấu xã hội – giai cấp trong thời kỳ quá độ lên chủ nghĩa xã hội?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sự biến đổi của cơ cấu xã hội – giai cấp gắn liền và bị quy định bởi cơ cấu kinh tế của thời kỳ quá độ."
+      },
+      {
+        "id": "b",
+        "text": "Quá trình biến đổi diễn ra phức tạp, đa dạng và làm xuất hiện các tầng lớp xã hội mới."
+      },
+      {
+        "id": "c",
+        "text": "Ngay khi bước vào thời kỳ quá độ, mọi bất bình đẳng xã hội lập tức bị xóa bỏ hoàn toàn nên không còn đấu tranh giai cấp."
+      },
+      {
+        "id": "d",
+        "text": "Các giai cấp, tầng lớp biến đổi trong mối quan hệ vừa đấu tranh, vừa liên minh dẫn đến sự xích lại gần nhau."
+      }
+    ],
+    "correctAnswerId": "c",
+    "explanation": "Slide 173 nêu rõ bất bình đẳng xã hội chỉ được xóa bỏ \"từng bước\" trong mối quan hệ \"vừa đấu tranh, vừa liên minh\". Do đó nhận định xóa bỏ lập tức và không còn đấu tranh giai cấp là sai.",
+    "optionExplanations": {
+      "a": "Sai (là nhận định đúng). Đây là quy luật thứ nhất tại Slide 173.",
+      "b": "Sai (là nhận định đúng). Đây là quy luật thứ hai tại Slide 173.",
+      "c": "Đúng (là nhận định SAI). Trong TKQĐ vẫn còn đấu tranh giai cấp và bất bình đẳng xã hội chỉ được xóa bỏ từng bước.",
+      "d": "Sai (là nhận định đúng). Đây là nội dung quy luật thứ ba tại Slide 173."
+    },
+    "relatedKnowledge": "Tránh tư tưởng chủ quan nóng vội: thời kỳ quá độ là quá trình cải biến lâu dài, vừa có liên minh vừa có đấu tranh.",
+    "difficulty": "comprehension",
+    "questionType": "false_statement",
+    "sourcePage": 44,
+    "tags": ["phủ định", "3 quy luật", "bẫy trắc nghiệm", "5.1.2"]
+  },
+  {
+    "id": "ch5-q017",
+    "chapterId": 5,
+    "sectionId": "ch5-5.1.2",
+    "question": "Cách hiểu nào phản ánh đúng nhất tính chất biện chứng của mối quan hệ giai cấp trong quy luật thứ ba (Slide 173, trang 44)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Đấu tranh và liên minh cùng song hành; thông qua đó từng bước xóa bỏ bất bình đẳng xã hội để các giai cấp, tầng lớp xích lại gần nhau."
+      },
+      {
+        "id": "b",
+        "text": "Liên minh chỉ diễn ra sau khi đấu tranh giai cấp đã kết thúc hoàn toàn và xã hội không còn bất kỳ tầng lớp mới nào."
+      },
+      {
+        "id": "c",
+        "text": "Đấu tranh giai cấp là mục tiêu cuối cùng nhằm duy trì khoảng cách lâu dài giữa công nhân, nông dân và trí thức."
+      },
+      {
+        "id": "d",
+        "text": "Sự xích lại gần nhau diễn ra tự phát, không cần đến liên minh giai cấp hay chính sách xóa bỏ bất bình đẳng."
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": "Quy luật thứ ba (Slide 173) thể hiện tính biện chứng: hai mặt \"vừa đấu tranh, vừa liên minh\" tồn tại đồng thời trong quá trình biến đổi, dẫn tới kết quả từng bước xóa bỏ bất bình đẳng xã hội và xích lại gần nhau.",
+    "optionExplanations": {
+      "a": "Đúng. Diễn giải chuẩn xác tinh thần biện chứng của quy luật thứ ba trên Slides 172–173.",
+      "b": "Sai. Đấu tranh và liên minh diễn ra đồng thời ('vừa... vừa...'), không phải nối tiếp tách rời.",
+      "c": "Sai. Mục tiêu xu hướng là xóa bỏ bất bình đẳng và xích lại gần nhau, không phải duy trì khoảng cách.",
+      "d": "Sai. Sự xích lại gần nhau là kết quả của quá trình đấu tranh, liên minh và từng bước xóa bỏ bất bình đẳng, không tự phát."
+    },
+    "relatedKnowledge": "Mối quan hệ 'vừa đấu tranh, vừa liên minh' là đặc trưng riêng của TKQĐ, khác với xã hội bóc lột thuần túy đối kháng và cũng khác với xã hội cộng sản đã hết giai cấp.",
+    "difficulty": "comprehension",
+    "questionType": "distinction",
+    "sourcePage": 44,
+    "tags": ["quy luật 3", "biện chứng", "xích lại gần nhau", "5.1.2"]
+  },
+  {
+    "id": "ch5-q018",
+    "chapterId": 5,
+    "sectionId": "ch5-5.1.2",
+    "question": "Khi phân tích mối quan hệ giữa quy luật thứ nhất và quy luật thứ hai ở Slides 172–173, nguyên nhân sâu xa làm cho cơ cấu xã hội – giai cấp trong thời kỳ quá độ biến đổi phức tạp, đa dạng là gì?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sự gia tăng tỷ lệ người cao tuổi trong cơ cấu dân số."
+      },
+      {
+        "id": "b",
+        "text": "Sự thay đổi tên gọi hành chính của các địa phương."
+      },
+      {
+        "id": "c",
+        "text": "Sự biến mất hoàn toàn của khu vực nông nghiệp ngay đầu thời kỳ quá độ."
+      },
+      {
+        "id": "d",
+        "text": "Sự biến đổi gắn liền và bị quy định bởi cơ cấu kinh tế đặc thù của thời kỳ quá độ lên chủ nghĩa xã hội."
+      }
+    ],
+    "correctAnswerId": "d",
+    "explanation": "Theo quy luật thứ nhất (Slides 172–173), cơ cấu xã hội – giai cấp biến đổi gắn liền và bị quy định bởi cơ cấu kinh tế của thời kỳ quá độ. Chính cơ cấu kinh tế đa dạng, chuyển dịch của TKQĐ làm cho CCXH-GC biến đổi phức tạp, đa dạng và xuất hiện tầng lớp xã hội mới.",
+    "optionExplanations": {
+      "a": "Sai. Già hóa dân số thuộc cơ cấu dân số – độ tuổi, không phải nguyên nhân quy định theo quy luật mục 5.1.2.",
+      "b": "Sai. Địa giới hành chính không quy định sự ra đời của các tầng lớp xã hội mới.",
+      "c": "Sai. Trong TKQĐ, nông nghiệp không biến mất hoàn toàn (thực tế như biểu đồ 2019 vẫn chiếm 14%).",
+      "d": "Đúng. Kết nối logic giữa quy luật 1 (cơ cấu kinh tế quy định) với quy luật 2 (biến đổi phức tạp, đa dạng, tầng lớp mới)."
+    },
+    "relatedKnowledge": "Ba quy luật ở mục 5.1.2 liên hệ chặt chẽ với nhau: cơ cấu kinh tế quy định -> tạo ra tính đa dạng và tầng lớp mới -> đòi hỏi xử lý bằng quan hệ vừa đấu tranh vừa liên minh.",
+    "difficulty": "comprehension",
+    "questionType": "true_statement",
+    "sourcePage": 43,
+    "tags": ["liên hệ quy luật", "cơ cấu kinh tế", "5.1.2"]
+  },
+  {
+    "id": "ch5-q019",
+    "chapterId": 5,
+    "sectionId": "ch5-5.1.2",
+    "question": "Trong thực tiễn phát triển kinh tế nhiều thành phần, bên cạnh công nhân, nông dân và trí thức còn xuất hiện ngày càng đông đảo đội ngũ doanh nhân và các nhóm lao động dịch vụ công nghệ mới. Hiện tượng này minh họa trực tiếp nhất cho quy luật biến đổi nào?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cơ cấu xã hội – giai cấp biến đổi trong quan hệ vừa đấu tranh vừa liên minh."
+      },
+      {
+        "id": "b",
+        "text": "Cơ cấu xã hội – giai cấp biến đổi phức tạp, đa dạng, làm xuất hiện các tầng lớp xã hội mới."
+      },
+      {
+        "id": "c",
+        "text": "Cơ cấu xã hội – giai cấp độc lập hoàn toàn với cơ cấu kinh tế."
+      },
+      {
+        "id": "d",
+        "text": "Giai cấp nông dân không còn vị trí trong cơ cấu xã hội – giai cấp."
+      }
+    ],
+    "correctAnswerId": "b",
+    "explanation": "Sự hình thành các nhóm xã hội mới như đội ngũ doanh nhân, lao động dịch vụ công nghệ trong bối cảnh kinh tế nhiều thành phần là minh chứng trực tiếp cho quy luật thứ hai: CCXH-GC biến đổi phức tạp, đa dạng, làm xuất hiện các tầng lớp xã hội mới (Slide 173).",
+    "optionExplanations": {
+      "a": "Sai. Đây là quy luật thứ ba nói về quan hệ đấu tranh – liên minh và xóa bỏ bất bình đẳng, không nhấn mạnh trực tiếp việc xuất hiện tầng lớp mới.",
+      "b": "Đúng. Khớp trực tiếp với biểu hiện 'phức tạp, đa dạng, làm xuất hiện các tầng lớp xã hội mới' của quy luật thứ hai.",
+      "c": "Sai. Trái với quy luật thứ nhất (CCXH-GC bị quy định bởi cơ cấu kinh tế).",
+      "d": "Sai. Sai với thực tiễn và mục 5.3.1 (giai cấp nông dân vẫn có vị trí chiến lược)."
+    },
+    "relatedKnowledge": "Tại Việt Nam, sự phát triển nhanh của đội ngũ doanh nhân (Slide 183) là ví dụ điển hình cho sự xuất hiện và lớn mạnh của tầng lớp xã hội mới.",
+    "difficulty": "application",
+    "questionType": "scenario",
+    "sourcePage": 44,
+    "tags": ["tình huống", "quy luật 2", "tầng lớp xã hội mới", "5.1.2"]
+  },
+  {
+    "id": "ch5-q020",
+    "chapterId": 5,
+    "sectionId": "ch5-5.1.2",
+    "question": "Các chính sách vừa ngăn chặn hành vi xâm phạm quyền lợi người lao động, vừa khuyến khích hợp tác giữa doanh nghiệp với công nhân và nông dân nhằm thu hẹp khoảng cách giàu nghèo thể hiện rõ nhất quy luật nào trong mục 5.1.2?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Biến đổi trong mối quan hệ vừa đấu tranh, vừa liên minh, từng bước xóa bỏ bất bình đẳng xã hội dẫn đến sự xích lại gần nhau."
+      },
+      {
+        "id": "b",
+        "text": "Biến đổi chỉ phụ thuộc vào yếu tố cơ cấu dân tộc và địa lý tự nhiên."
+      },
+      {
+        "id": "c",
+        "text": "Biến đổi theo chiều hướng xóa bỏ ngay lập tức các giai cấp cơ bản bằng biện pháp hành chính."
+      },
+      {
+        "id": "d",
+        "text": "Biến đổi làm gia tăng không ngừng khoảng cách bất bình đẳng giữa các tầng lớp xã hội."
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": "Ngăn chặn hành vi xâm phạm quyền lợi thể hiện mặt đấu tranh; khuyến khích hợp tác thể hiện mặt liên minh; thu hẹp khoảng cách giàu nghèo hướng tới từng bước xóa bỏ bất bình đẳng và xích lại gần nhau — đúng tinh thần quy luật thứ ba (Slide 173).",
+    "optionExplanations": {
+      "a": "Đúng. Tình huống hội đủ cả ba vế của quy luật thứ ba: đấu tranh, liên minh và từng bước xóa bỏ bất bình đẳng để xích lại gần nhau.",
+      "b": "Sai. Không phù hợp với bất kỳ quy luật nào trong mục 5.1.2.",
+      "c": "Sai. Không thể xóa bỏ giai cấp ngay lập tức bằng mệnh lệnh hành chính.",
+      "d": "Sai. Trái ngược hoàn toàn với mục tiêu thu hẹp khoảng cách và xích lại gần nhau."
+    },
+    "relatedKnowledge": "Vận dụng quy luật thứ ba đòi hỏi kết hợp hài hòa giữa đấu tranh chống tiêu cực, bất công với củng cố liên minh, hợp tác cùng phát triển.",
+    "difficulty": "application",
+    "questionType": "scenario",
+    "sourcePage": 44,
+    "tags": ["tình huống", "quy luật 3", "công bằng xã hội", "5.1.2"]
+  },
+  {
+    "id": "ch5-q021",
+    "chapterId": 5,
+    "sectionId": "ch5-5.2",
+    "question": "Xét dưới góc độ chính trị (Slide 174, trang 44), yếu tố nào đặt ra nhu cầu tất yếu khách quan buộc mỗi giai cấp đứng ở vị trí trung tâm phải liên minh với các giai cấp, tầng lớp xã hội khác có lợi ích phù hợp?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sự gia tăng nhu cầu giao lưu văn hóa quốc tế giữa các quốc gia."
+      },
+      {
+        "id": "b",
+        "text": "Yêu cầu đơn thuần về phân bố lại mật độ dân cư giữa thành thị và nông thôn."
+      },
+      {
+        "id": "c",
+        "text": "Sự biến động tự nhiên của tài nguyên khoáng sản và khí hậu."
+      },
+      {
+        "id": "d",
+        "text": "Cuộc đấu tranh giai cấp của các giai cấp có lợi ích đối lập nhau trong một chế độ xã hội nhất định."
+      }
+    ],
+    "correctAnswerId": "d",
+    "explanation": "Slide 174 (trang 44) nêu rõ: \"Xét dưới góc độ chính trị, trong một chế độ xã hội nhất định, chính cuộc đấu tranh giai cấp của các giai cấp có lợi ích đối lập nhau đặt ra nhu cầu tất yếu khách quan mỗi giai cấp đứng ở vị trí trung tâm đều phải tìm cách liên minh với các giai cấp, tầng lớp xã hội khác có những lợi ích phù hợp với mình...\".",
+    "optionExplanations": {
+      "a": "Sai. Giao lưu văn hóa quốc tế không phải nguyên nhân chính trị trực tiếp được nêu ở Slide 174.",
+      "b": "Sai. Phân bố dân cư thuộc vấn đề dân số – lãnh thổ, không phải nguồn gốc chính trị của liên minh giai cấp.",
+      "c": "Sai. Tài nguyên và khí hậu là điều kiện tự nhiên, không đặt ra tất yếu chính trị của liên minh giai cấp.",
+      "d": "Đúng. Chính cuộc đấu tranh giai cấp giữa các giai cấp có lợi ích đối lập đặt ra nhu cầu tất yếu phải liên minh để tập hợp lực lượng."
+    },
+    "relatedKnowledge": "Góc độ chính trị chỉ ra cơ chế chung: muốn thắng trong đấu tranh giai cấp, giai cấp trung tâm phải liên minh với các lực lượng có lợi ích phù hợp để thực hiện nhu cầu và lợi ích chung.",
+    "difficulty": "recognition",
+    "questionType": "true_statement",
+    "sourcePage": 44,
+    "tags": ["liên minh", "góc độ chính trị", "đấu tranh giai cấp", "5.2"]
+  },
+  {
+    "id": "ch5-q022",
+    "chapterId": 5,
+    "sectionId": "ch5-5.2",
+    "question": "Hoàn thiện nhận định về tính tất yếu chính trị của liên minh giai cấp theo Slide 174 (trang 44): Việc tập hợp lực lượng thực hiện nhu cầu và lợi ích chung là \"... và là động lực lớn cho sự phát triển của các xã hội có giai cấp\".",
+    "options": [
+      {
+        "id": "a",
+        "text": "giải pháp tình thế chỉ có ở Việt Nam"
+      },
+      {
+        "id": "b",
+        "text": "quy luật mang tính phổ biến"
+      },
+      {
+        "id": "c",
+        "text": "hiện tượng ngẫu nhiên tạm thời"
+      },
+      {
+        "id": "d",
+        "text": "đặc thù riêng của xã hội phong kiến"
+      }
+    ],
+    "correctAnswerId": "b",
+    "explanation": "Slide 174 (trang 44) viết nguyên văn: \"...đó là quy luật mang tính phổ biến và là động lực lớn cho sự phát triển của các xã hội có giai cấp\".",
+    "optionExplanations": {
+      "a": "Sai. Liên minh không phải giải pháp tình thế riêng của một nước mà là quy luật phổ biến.",
+      "b": "Đúng. Đúng nguyên văn cụm từ trong Slide 174 (trang 44).",
+      "c": "Sai. Liên minh là nhu cầu tất yếu khách quan, không phải hiện tượng ngẫu nhiên.",
+      "d": "Sai. Quy luật này đúng với mọi xã hội có giai cấp, không riêng xã hội phong kiến."
+    },
+    "relatedKnowledge": "Từ khóa kép của Slide 174: 'quy luật mang tính phổ biến' và 'động lực lớn cho sự phát triển của các xã hội có giai cấp'.",
+    "difficulty": "recognition",
+    "questionType": "fill_blank",
+    "sourcePage": 44,
+    "tags": ["liên minh", "quy luật phổ biến", "điền khuyết", "5.2"]
+  },
+  {
+    "id": "ch5-q023",
+    "chapterId": 5,
+    "sectionId": "ch5-5.2",
+    "question": "Theo Slide 175 (trang 44), trong cách mạng xã hội chủ nghĩa, dưới sự lãnh đạo của Đảng Cộng sản, giai cấp công nhân phải liên minh với những lực lượng nào để tạo sức mạnh tổng hợp?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Giai cấp nông dân và các tầng lớp nhân dân lao động."
+      },
+      {
+        "id": "b",
+        "text": "Các giai cấp bóc lột cũ nhằm duy trì trật tự xã hội tư bản."
+      },
+      {
+        "id": "c",
+        "text": "Chỉ liên minh với đội ngũ công chức hành chính mà tách rời nông dân."
+      },
+      {
+        "id": "d",
+        "text": "Chỉ dựa vào lực lượng công nhân đô thị, không cần liên minh với tầng lớp khác."
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": "Slide 175 (trang 44) khẳng định: \"Trong cách mạng xã hội chủ nghĩa, dưới sự lãnh đạo của Đảng Cộng sản, giai cấp công nhân phải liên minh với giai cấp nông dân và các tầng lớp nhân dân lao động để tạo sức mạnh tổng hợp...\".",
+    "optionExplanations": {
+      "a": "Đúng. Trùng khớp nguyên văn lực lượng liên minh của GCCN nêu tại Slide 175.",
+      "b": "Sai. Liên minh giai cấp dựa trên lợi ích phù hợp và phục vụ cách mạng XHCN, không duy trì trật tự tư bản.",
+      "c": "Sai. Giai cấp nông dân là đồng minh cơ bản, không thể tách rời khỏi khối liên minh.",
+      "d": "Sai. Thiếu liên minh thì GCCN không thể tạo nên sức mạnh tổng hợp đảm bảo thắng lợi cách mạng."
+    },
+    "relatedKnowledge": "Khối liên minh công – nông và các tầng lớp nhân dân lao động dưới sự lãnh đạo của Đảng Cộng sản là điều kiện bảo đảm thắng lợi của cách mạng XHCN.",
+    "difficulty": "recognition",
+    "questionType": "true_statement",
+    "sourcePage": 44,
+    "tags": ["liên minh công nông", "cách mạng XHCN", "5.2"]
+  },
+  {
+    "id": "ch5-q024",
+    "chapterId": 5,
+    "sectionId": "ch5-5.2",
+    "question": "Có ý kiến cho rằng: \"Sau khi giai cấp công nhân đã giành được chính quyền nhà nước, vai trò của liên minh với giai cấp nông dân và nhân dân lao động không còn cần thiết nữa\". Dựa vào Slide 175 (trang 44), nhận định phản biện nào dưới đây là chính xác?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ý kiến đó đúng vì liên minh chỉ mang ý nghĩa quân sự trong thời kỳ khởi nghĩa vũ trang."
+      },
+      {
+        "id": "b",
+        "text": "Ý kiến đó đúng một phần vì sau khi giành chính quyền chỉ cần liên minh về văn hóa, không cần chính trị và kinh tế."
+      },
+      {
+        "id": "c",
+        "text": "Ý kiến đó sai vì liên minh tạo sức mạnh tổng hợp đảm bảo thắng lợi cho cách mạng XHCN CẢ trong giai đoạn giành chính quyền VÀ giai đoạn xây dựng chế độ xã hội mới."
+      },
+      {
+        "id": "d",
+        "text": "Ý kiến đó sai vì giai cấp nông dân sẽ thay thế giai cấp công nhân lãnh đạo cách mạng trong giai đoạn xây dựng chế độ mới."
+      }
+    ],
+    "correctAnswerId": "c",
+    "explanation": "Slide 175 (trang 44) nêu rõ liên minh giữa GCCN với giai cấp nông dân và các tầng lớp nhân dân lao động tạo sức mạnh tổng hợp đảm bảo cho thắng lợi của cách mạng XHCN \"cả trong giai đoạn giành chính quyền và giai đoạn xây dựng chế độ xã hội mới\".",
+    "optionExplanations": {
+      "a": "Sai. Liên minh không chỉ phục vụ khởi nghĩa giành chính quyền mà còn quyết định thắng lợi công cuộc xây dựng chế độ mới.",
+      "b": "Sai. Trong giai đoạn xây dựng chế độ mới, liên minh càng cần thiết toàn diện cả kinh tế, chính trị lẫn văn hóa – xã hội.",
+      "c": "Đúng. Vận dụng chính xác hai giai đoạn được khẳng định ở Slide 175.",
+      "d": "Sai. Trong suốt cách mạng XHCN, giai cấp công nhân vẫn là giai cấp lãnh đạo thông qua Đảng Cộng sản."
+    },
+    "relatedKnowledge": "Nhiều câu hỏi trắc nghiệm hay cắt bớt một trong hai giai đoạn ('giành chính quyền' hoặc 'xây dựng chế độ xã hội mới') để tạo bẫy.",
+    "difficulty": "application",
+    "questionType": "scenario",
+    "sourcePage": 44,
+    "tags": ["tình huống", "giành chính quyền", "xây dựng chế độ mới", "5.2"]
+  },
+  {
+    "id": "ch5-q025",
+    "chapterId": 5,
+    "sectionId": "ch5-5.2",
+    "question": "Xét từ góc độ kinh tế (Slide 176, trang 44), liên minh giai cấp, tầng lớp trong thời kỳ quá độ lên chủ nghĩa xã hội được hình thành xuất phát từ yêu cầu khách quan nào?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Duy trì lâu dài nền sản xuất nhỏ nông nghiệp tự cung tự cấp nhằm ổn định nông thôn."
+      },
+      {
+        "id": "b",
+        "text": "Thu hẹp lĩnh vực dịch vụ và khoa học – công nghệ để dồn toàn bộ nguồn lực cho khai thác tài nguyên thô."
+      },
+      {
+        "id": "c",
+        "text": "Thay thế toàn bộ quan hệ hợp tác kinh tế bằng cơ chế phân phối bình quân tuyệt đối."
+      },
+      {
+        "id": "d",
+        "text": "Đẩy mạnh công nghiệp hóa, hiện đại hóa và chuyển dịch cơ cấu kinh tế từ sản xuất nhỏ nông nghiệp là chính sang sản xuất hàng hóa lớn, phát triển công nghiệp, dịch vụ và khoa học – công nghệ..., xây dựng nền tảng vật chất – kỹ thuật cần thiết cho CNXH."
+      }
+    ],
+    "correctAnswerId": "d",
+    "explanation": "Slide 176 (trang 44) nêu nguyên văn yêu cầu khách quan về kinh tế: đẩy mạnh CNH-HĐH, chuyển dịch cơ cấu kinh tế từ sản xuất nhỏ nông nghiệp là chính sang sản xuất hàng hóa lớn, phát triển công nghiệp, dịch vụ và khoa học – công nghệ..., xây dựng nền tảng vật chất – kỹ thuật cần thiết cho CNXH.",
+    "optionExplanations": {
+      "a": "Sai. Ngược lại, mục tiêu là chuyển dịch TỪ sản xuất nhỏ nông nghiệp SANG sản xuất hàng hóa lớn.",
+      "b": "Sai. Trái với yêu cầu phát triển công nghiệp, dịch vụ và khoa học – công nghệ trong Slide 176.",
+      "c": "Sai. Slide 176 không nói về phân phối bình quân mà nhấn mạnh CNH-HĐH và chuyển dịch cơ cấu kinh tế.",
+      "d": "Đúng. Trùng khớp đầy đủ nội dung góc độ kinh tế tại Slide 176 (trang 44)."
+    },
+    "relatedKnowledge": "Góc độ kinh tế gắn chặt liên minh với nhiệm vụ xây dựng nền tảng vật chất – kỹ thuật cho CNXH thông qua CNH-HĐH.",
+    "difficulty": "recognition",
+    "questionType": "true_statement",
+    "sourcePage": 44,
+    "tags": ["góc độ kinh tế", "CNH-HĐH", "liên minh", "5.2"]
+  },
+  {
+    "id": "ch5-q026",
+    "chapterId": 5,
+    "sectionId": "ch5-5.2",
+    "question": "Sự khác nhau cơ bản giữa việc luận giải tính tất yếu của liên minh dưới góc độ chính trị và dưới góc độ kinh tế (Slides 174–176) là gì?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Góc độ chính trị chỉ áp dụng cho xã hội tư bản, còn góc độ kinh tế chỉ áp dụng cho xã hội phong kiến."
+      },
+      {
+        "id": "b",
+        "text": "Góc độ chính trị nhấn mạnh nhu cầu tập hợp lực lượng từ đấu tranh giai cấp để tạo sức mạnh tổng hợp cho cách mạng, còn góc độ kinh tế nhấn mạnh yêu cầu CNH-HĐH, chuyển dịch cơ cấu kinh tế và xây dựng nền tảng vật chất – kỹ thuật cho CNXH."
+      },
+      {
+        "id": "c",
+        "text": "Góc độ chính trị tập trung xây dựng nền tảng vật chất – kỹ thuật, còn góc độ kinh tế tập trung đấu tranh giành chính quyền."
+      },
+      {
+        "id": "d",
+        "text": "Hai góc độ hoàn toàn mâu thuẫn nhau nên trong mỗi thời kỳ chỉ được chọn một góc độ để thực hiện."
+      }
+    ],
+    "correctAnswerId": "b",
+    "explanation": "Slides 174–175 luận giải góc độ chính trị từ cuộc đấu tranh giai cấp và yêu cầu tập hợp lực lượng, tạo sức mạnh tổng hợp cho cách mạng XHCN; Slide 176 luận giải góc độ kinh tế từ yêu cầu CNH-HĐH, chuyển dịch cơ cấu kinh tế và xây dựng cơ sở vật chất – kỹ thuật cho CNXH.",
+    "optionExplanations": {
+      "a": "Sai. Cả hai góc độ đều dùng để luận giải tính tất yếu của liên minh trong thời kỳ quá độ lên CNXH.",
+      "b": "Đúng. Phân biệt rành mạch trọng tâm lý luận của góc độ chính trị và góc độ kinh tế.",
+      "c": "Sai. Đảo lộn nội dung giữa góc độ chính trị và góc độ kinh tế.",
+      "d": "Sai. Hai góc độ bổ sung, thống nhất biện chứng cho nhau chứ không mâu thuẫn."
+    },
+    "relatedKnowledge": "Góc độ chính trị giải thích vì sao cần liên minh để thắng lợi về quyền lực và chế độ; góc độ kinh tế giải thích vì sao cần liên minh để phát triển sản xuất lớn và cơ sở vật chất – kỹ thuật.",
+    "difficulty": "comprehension",
+    "questionType": "distinction",
+    "sourcePage": 44,
+    "tags": ["phân biệt", "góc độ chính trị", "góc độ kinh tế", "5.2"]
+  },
+  {
+    "id": "ch5-q027",
+    "chapterId": 5,
+    "sectionId": "ch5-5.2",
+    "question": "Nhận định nào sau đây là SAI về tính tất yếu của liên minh giai cấp, tầng lớp trong thời kỳ quá độ lên chủ nghĩa xã hội?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Xét dưới góc độ chính trị, liên minh là quy luật mang tính phổ biến và là động lực lớn cho sự phát triển của các xã hội có giai cấp."
+      },
+      {
+        "id": "b",
+        "text": "Liên minh giữa GCCN với nông dân và nhân dân lao động dưới sự lãnh đạo của Đảng Cộng sản tạo sức mạnh tổng hợp cho cách mạng XHCN."
+      },
+      {
+        "id": "c",
+        "text": "Xét từ góc độ kinh tế, liên minh chỉ hình thành ở những nước đã hoàn thành công nghiệp hóa, KHÔNG xuất phát từ nhu cầu chuyển dịch nền sản xuất nhỏ nông nghiệp."
+      },
+      {
+        "id": "d",
+        "text": "Về kinh tế, liên minh hướng tới phát triển công nghiệp, dịch vụ, khoa học – công nghệ và xây dựng nền tảng vật chất – kỹ thuật cho CNXH."
+      }
+    ],
+    "correctAnswerId": "c",
+    "explanation": "Slide 176 (trang 44) nêu rõ liên minh về kinh tế xuất phát từ yêu cầu khách quan đẩy mạnh CNH-HĐH và chuyển dịch cơ cấu kinh tế từ nền sản xuất nhỏ nông nghiệp là chính sang sản xuất hàng hóa lớn. Vì vậy phương án c là sai.",
+    "optionExplanations": {
+      "a": "Sai (là nhận định đúng). Khớp với Slide 174.",
+      "b": "Sai (là nhận định đúng). Khớp với Slide 175.",
+      "c": "Đúng (là nhận định SAI). Ngược lại hoàn toàn với Slide 176: liên minh xuất phát trực tiếp từ nhu cầu chuyển dịch từ nền sản xuất nhỏ nông nghiệp sang sản xuất hàng hóa lớn.",
+      "d": "Sai (là nhận định đúng). Khớp với Slide 176."
+    },
+    "relatedKnowledge": "Với những nước quá độ đi lên từ nền sản xuất nhỏ nông nghiệp là chính, nhu cầu liên minh về kinh tế càng mang tính cấp thiết khách quan.",
+    "difficulty": "comprehension",
+    "questionType": "false_statement",
+    "sourcePage": 44,
+    "tags": ["phủ định", "tính tất yếu", "liên minh", "5.2"]
+  },
+  {
+    "id": "ch5-q028",
+    "chapterId": 5,
+    "sectionId": "ch5-5.2",
+    "question": "Một quốc gia quá độ lên chủ nghĩa xã hội từ xuất phát điểm nông nghiệp nhỏ lẻ đang đẩy mạnh liên kết giữa nhà máy chế biến công nghiệp, vùng nguyên liệu nông sản, trung tâm nghiên cứu công nghệ và mạng lưới logistics. Thực tiễn này phản ánh trực tiếp tính tất yếu của liên minh dưới góc độ nào?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Góc độ kinh tế: yêu cầu CNH-HĐH, chuyển dịch cơ cấu kinh tế từ sản xuất nhỏ nông nghiệp sang sản xuất hàng hóa lớn, phát triển công nghiệp, dịch vụ và KH-CN."
+      },
+      {
+        "id": "b",
+        "text": "Góc độ tôn giáo: yêu cầu dung hòa các tín ngưỡng truyền thống."
+      },
+      {
+        "id": "c",
+        "text": "Góc độ dân số: yêu cầu kiểm soát tốc độ tăng dân số tự nhiên."
+      },
+      {
+        "id": "d",
+        "text": "Góc độ quân sự thuần túy trong giai đoạn giành chính quyền."
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": "Tình huống mô tả sự gắn kết trực tiếp giữa công nghiệp chế biến, nông nghiệp hàng hóa, dịch vụ logistics và nghiên cứu KH-CN để chuyển từ nông nghiệp nhỏ lên sản xuất hàng hóa lớn — đúng với tính tất yếu xét từ góc độ kinh tế tại Slide 176 (trang 44).",
+    "optionExplanations": {
+      "a": "Đúng. Tình huống ánh xạ trực tiếp toàn bộ chuỗi nhân tố trong Slide 176.",
+      "b": "Sai. Mục 5.2 không luận giải tính tất yếu của liên minh từ góc độ tôn giáo.",
+      "c": "Sai. Không liên quan đến nội dung lý luận về tính tất yếu của liên minh ở mục 5.2.",
+      "d": "Sai. Tình huống thuộc giai đoạn phát triển sản xuất, chuyển dịch cơ cấu kinh tế chứ không phải hoạt động quân sự thuần túy."
+    },
+    "relatedKnowledge": "Mối liên kết kinh tế giữa công nghiệp – nông nghiệp – dịch vụ – khoa học công nghệ chính là biểu hiện sinh động của liên minh giai cấp, tầng lớp trong thời kỳ quá độ.",
+    "difficulty": "application",
+    "questionType": "scenario",
+    "sourcePage": 44,
+    "tags": ["tình huống", "góc độ kinh tế", "chuyển dịch cơ cấu", "5.2"]
+  },
+  {
+    "id": "ch5-q029",
+    "chapterId": 5,
+    "sectionId": "ch5-5.2",
+    "question": "Trong giai đoạn xây dựng chế độ xã hội mới, nếu một chính đảng chỉ kêu gọi đoàn kết chính trị bằng khẩu hiệu mà xem nhẹ việc gắn kết lợi ích trong quá trình CNH-HĐH và chuyển dịch cơ cấu kinh tế thì hệ quả tất yếu nào sẽ xảy ra xét theo quan hệ giữa hai góc độ ở mục 5.2?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Khối liên minh vẫn tự động bền vững vì yếu tố chính trị hoàn toàn độc lập với nền tảng vật chất – kỹ thuật."
+      },
+      {
+        "id": "b",
+        "text": "Nền sản xuất nhỏ nông nghiệp tự nó sẽ chuyển ngay thành sản xuất hàng hóa lớn mà không cần liên kết các lực lượng."
+      },
+      {
+        "id": "c",
+        "text": "Cuộc đấu tranh giai cấp sẽ biến mất ngay lập tức nhờ sự thống nhất khẩu hiệu chính trị."
+      },
+      {
+        "id": "d",
+        "text": "Khối liên minh thiếu nền tảng vật chất – kỹ thuật và lợi ích chung bền vững, làm suy yếu sức mạnh tổng hợp cho thắng lợi của giai đoạn xây dựng chế độ xã hội mới."
+      }
+    ],
+    "correctAnswerId": "d",
+    "explanation": "Tổng hợp Slides 174–176: Góc độ chính trị đòi hỏi tập hợp lực lượng dựa trên \"những lợi ích phù hợp\" để tạo sức mạnh tổng hợp cả khi xây dựng chế độ mới; góc độ kinh tế chỉ ra liên minh phải đáp ứng yêu cầu CNH-HĐH, chuyển dịch cơ cấu kinh tế và xây dựng nền tảng vật chất – kỹ thuật cho CNXH. Thiếu liên minh kinh tế thì liên minh chính trị mất cơ sở lợi ích và nền tảng vật chất.",
+    "optionExplanations": {
+      "a": "Sai. Liên minh chính trị phải dựa trên lợi ích chung và được củng cố bởi nền tảng vật chất – kỹ thuật từ liên minh kinh tế.",
+      "b": "Sai. Quá trình chuyển từ sản xuất nhỏ lên hàng hóa lớn đòi hỏi tất yếu khách quan sự liên minh giữa các giai cấp, tầng lớp (Slide 176).",
+      "c": "Sai. Khẩu hiệu không thể tự làm biến mất mâu thuẫn lợi ích hay đấu tranh giai cấp.",
+      "d": "Đúng. Kết hợp biện chứng góc độ chính trị (Slides 174–175) và góc độ kinh tế (Slide 176), đồng thời nhất quán với khẳng định kinh tế là cơ sở vật chất – kỹ thuật quyết định nhất của liên minh."
+    },
+    "relatedKnowledge": "Góc độ chính trị và góc độ kinh tế của liên minh giai cấp, tầng lớp luôn tác động qua lại: chính trị định hướng lực lượng, còn kinh tế tạo lợi ích thiết thực và cơ sở vật chất – kỹ thuật lâu dài.",
+    "difficulty": "high_application",
+    "questionType": "scenario",
+    "sourcePage": 44,
+    "tags": ["vận dụng cao", "liên minh chính trị và kinh tế", "phân tích tổng hợp", "5.2"]
+  },
+  {
+    "id": "ch5-q030",
+    "chapterId": 5,
+    "sectionId": "ch5-5.3.1",
+    "question": "Điền cụm từ thích hợp theo Slide 177 (trang 45): Sự biến đổi cơ cấu xã hội – giai cấp trong thời kỳ quá độ lên chủ nghĩa xã hội ở nước ta \"..., vừa mang tính đặc thù của xã hội Việt Nam\".",
+    "options": [
+      {
+        "id": "a",
+        "text": "vừa hoàn toàn ngẫu nhiên"
+      },
+      {
+        "id": "b",
+        "text": "vừa đảm bảo tính quy luật"
+      },
+      {
+        "id": "c",
+        "text": "vừa phủ định mọi quy luật chung"
+      },
+      {
+        "id": "d",
+        "text": "vừa đứng yên bất biến"
+      }
+    ],
+    "correctAnswerId": "b",
+    "explanation": "Slide 177 (trang 45) nêu rõ đặc điểm bao quát của mục 5.3.1: \"Sự biến đổi cơ cấu xã hội – giai cấp vừa đảm bảo tính quy luật, vừa mang tính đặc thù của xã hội Việt Nam\".",
+    "optionExplanations": {
+      "a": "Sai. Sự biến đổi tuân theo quy luật khách quan, không mang tính ngẫu nhiên.",
+      "b": "Đúng. Trùng khớp nguyên văn Slide 177 (trang 45).",
+      "c": "Sai. Việt Nam không phủ định quy luật chung mà đảm bảo tính quy luật gắn với đặc thù riêng.",
+      "d": "Sai. CCXH-GC ở Việt Nam đang biến đổi năng động, không đứng yên."
+    },
+    "relatedKnowledge": "Công thức hai vế của mục 5.3.1: vừa đảm bảo tính quy luật (cái chung của TKQĐ), vừa mang tính đặc thù (cái riêng của Việt Nam).",
+    "difficulty": "recognition",
+    "questionType": "fill_blank",
+    "sourcePage": 45,
+    "tags": ["Việt Nam", "tính quy luật", "tính đặc thù", "5.3.1"]
+  },
+  {
+    "id": "ch5-q031",
+    "chapterId": 5,
+    "sectionId": "ch5-5.3.1",
+    "question": "Theo Slide 178 (trang 45), vai trò của giai cấp công nhân Việt Nam trong cơ cấu xã hội – giai cấp hiện nay được khẳng định như thế nào?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Có vai trò quan trọng đặc biệt, là giai cấp lãnh đạo cách mạng thông qua đội tiền phong là Đảng Cộng sản Việt Nam."
+      },
+      {
+        "id": "b",
+        "text": "Là tầng lớp xã hội đặc biệt không tham gia lãnh đạo cách mạng."
+      },
+      {
+        "id": "c",
+        "text": "Chỉ đóng vai trò hỗ trợ kỹ thuật cho đội ngũ doanh nhân trong nền kinh tế thị trường."
+      },
+      {
+        "id": "d",
+        "text": "Trực tiếp lãnh đạo xã hội mà không cần thông qua đội tiền phong là Đảng Cộng sản Việt Nam."
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": "Slide 178 (trang 45) khẳng định nguyên văn: \"Giai cấp công nhân Việt Nam có vai trò quan trọng đặc biệt, là giai cấp lãnh đạo cách mạng thông qua đội tiền phong là Đảng Cộng sản Việt Nam\".",
+    "optionExplanations": {
+      "a": "Đúng. Đúng nguyên văn Slide 178 (trang 45).",
+      "b": "Sai. 'Tầng lớp xã hội đặc biệt' là nhận định về đội ngũ doanh nhân (Slide 183), còn GCCN là giai cấp lãnh đạo cách mạng.",
+      "c": "Sai. Hạ thấp vai trò lãnh đạo đặc biệt quan trọng của giai cấp công nhân.",
+      "d": "Sai. GCCN lãnh đạo cách mạng THÔNG QUA đội tiền phong là Đảng Cộng sản Việt Nam."
+    },
+    "relatedKnowledge": "Slide 178 khẳng định địa vị lãnh đạo; Slide 179 khẳng định xu hướng phát triển tích cực; Slide 180 chỉ ra mặt hạn chế hiện nay của GCCN Việt Nam.",
+    "difficulty": "recognition",
+    "questionType": "true_statement",
+    "sourcePage": 45,
+    "tags": ["giai cấp công nhân", "vai trò lãnh đạo", "ĐCSVN", "5.3.1"]
+  },
+  {
+    "id": "ch5-q032",
+    "chapterId": 5,
+    "sectionId": "ch5-5.3.1",
+    "question": "Theo Slide 180 (trang 45), hạn chế hiện nay của giai cấp công nhân Việt Nam là gì?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Không còn giữ vai trò lãnh đạo cách mạng trong thời kỳ hội nhập quốc tế."
+      },
+      {
+        "id": "b",
+        "text": "Giảm sút tuyệt đối về số lượng và ngày càng đơn điệu về cơ cấu ngành nghề."
+      },
+      {
+        "id": "c",
+        "text": "Chưa đáp ứng được yêu cầu về số lượng, cơ cấu, trình độ chuyên môn, kỹ năng nghề nghiệp."
+      },
+      {
+        "id": "d",
+        "text": "Tách rời hoàn toàn khỏi khối liên minh với giai cấp nông dân và đội ngũ trí thức."
+      }
+    ],
+    "correctAnswerId": "c",
+    "explanation": "Slide 180 (trang 45) nêu nguyên văn mặt hạn chế của GCCN Việt Nam: \"Giai cấp công nhân chưa đáp ứng được yêu cầu về số lượng, cơ cấu, trình độ chuyên môn, kỹ năng nghề nghiệp\".",
+    "optionExplanations": {
+      "a": "Sai. GCCN vẫn là giai cấp lãnh đạo cách mạng thông qua ĐCSVN (Slide 178).",
+      "b": "Sai. Trái với Slide 179: GCCN đang tăng nhanh về số lượng và đa dạng về cơ cấu.",
+      "c": "Đúng. Trùng khớp nguyên văn 4 tiêu chí hạn chế nêu tại Slide 180 (trang 45).",
+      "d": "Sai. GCCN là lực lượng nòng cốt trong khối liên minh công – nông – trí thức."
+    },
+    "relatedKnowledge": "Nhớ đúng 4 phương diện GCCN chưa đáp ứng yêu cầu theo Slide 180: (1) số lượng, (2) cơ cấu, (3) trình độ chuyên môn, (4) kỹ năng nghề nghiệp.",
+    "difficulty": "recognition",
+    "questionType": "true_statement",
+    "sourcePage": 45,
+    "tags": ["giai cấp công nhân", "hạn chế", "slide 180", "5.3.1"]
+  },
+  {
+    "id": "ch5-q033",
+    "chapterId": 5,
+    "sectionId": "ch5-5.3.1",
+    "question": "Theo Slide 181 (trang 46), vị trí, vai trò của giai cấp nông dân Việt Nam được xác định như thế nào?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Là lực lượng lao động sáng tạo đặc biệt quan trọng trong xây dựng kinh tế tri thức."
+      },
+      {
+        "id": "b",
+        "text": "Là giai cấp lãnh đạo cách mạng thông qua đội tiền phong là Đảng Cộng sản Việt Nam."
+      },
+      {
+        "id": "c",
+        "text": "Là tầng lớp xã hội đặc biệt đang phát triển nhanh cả về số lượng và quy mô."
+      },
+      {
+        "id": "d",
+        "text": "Cùng với nông nghiệp, nông thôn có vị trí chiến lược trong sự nghiệp công nghiệp hóa, hiện đại hóa, góp phần xây dựng và bảo vệ Tổ quốc."
+      }
+    ],
+    "correctAnswerId": "d",
+    "explanation": "Slide 181 (trang 46) ghi nguyên văn: \"Giai cấp nông dân cùng với nông nghiệp, nông thôn có vị trí chiến lược trong sự nghiệp công nghiệp hóa, hiện đại hóa, góp phần xây dựng và bảo vệ Tổ quốc\".",
+    "optionExplanations": {
+      "a": "Sai. Đây là vị trí, vai trò của đội ngũ trí thức (Slide 182).",
+      "b": "Sai. Đây là vị trí, vai trò của giai cấp công nhân (Slide 178).",
+      "c": "Sai. Đây là đặc điểm của đội ngũ doanh nhân (Slide 183).",
+      "d": "Đúng. Chính xác nguyên văn Slide 181 về giai cấp nông dân."
+    },
+    "relatedKnowledge": "Từ khóa định danh giai cấp nông dân: gắn với 'nông nghiệp, nông thôn' và giữ 'vị trí chiến lược trong sự nghiệp CNH-HĐH, góp phần xây dựng và bảo vệ Tổ quốc'.",
+    "difficulty": "recognition",
+    "questionType": "definition",
+    "sourcePage": 46,
+    "tags": ["giai cấp nông dân", "vị trí chiến lược", "5.3.1"]
+  },
+  {
+    "id": "ch5-q034",
+    "chapterId": 5,
+    "sectionId": "ch5-5.3.1",
+    "question": "Theo Slide 182 (trang 46), lực lượng nào được xác định là \"lực lượng lao động sáng tạo đặc biệt quan trọng trong tiến trình đẩy mạnh CNH-HĐH đất nước và hội nhập quốc tế, xây dựng kinh tế tri thức, phát triển nền văn hóa Việt Nam tiên tiến, đậm đà bản sắc dân tộc\"?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Giai cấp nông dân."
+      },
+      {
+        "id": "b",
+        "text": "Đội ngũ trí thức."
+      },
+      {
+        "id": "c",
+        "text": "Đội ngũ doanh nhân."
+      },
+      {
+        "id": "d",
+        "text": "Tầng lớp tiểu thương."
+      }
+    ],
+    "correctAnswerId": "b",
+    "explanation": "Slide 182 (trang 46) định nghĩa vai trò đội ngũ trí thức là lực lượng lao động sáng tạo đặc biệt quan trọng trong tiến trình đẩy mạnh CNH-HĐH đất nước và hội nhập quốc tế, xây dựng kinh tế tri thức, phát triển nền văn hóa Việt Nam tiên tiến, đậm đà bản sắc dân tộc; là lực lượng trong khối liên minh.",
+    "optionExplanations": {
+      "a": "Sai. Giai cấp nông dân gắn với vị trí chiến lược cùng nông nghiệp, nông thôn (Slide 181).",
+      "b": "Đúng. Khớp nguyên văn Slide 182 về đội ngũ trí thức.",
+      "c": "Sai. Đội ngũ doanh nhân được xác định là tầng lớp xã hội đặc biệt được Đảng chủ trương xây dựng thành đội ngũ vững mạnh (Slide 183).",
+      "d": "Sai. Không phải đối tượng được định danh với vai trò này trong Slide 182."
+    },
+    "relatedKnowledge": "Đội ngũ trí thức là một bộ phận cấu thành quan trọng của khối liên minh công – nông – trí thức trong thời kỳ mới.",
+    "difficulty": "recognition",
+    "questionType": "definition",
+    "sourcePage": 46,
+    "tags": ["đội ngũ trí thức", "kinh tế tri thức", "5.3.1"]
+  },
+  {
+    "id": "ch5-q035",
+    "chapterId": 5,
+    "sectionId": "ch5-5.3.1",
+    "question": "Nhận định nào sau đây phản ánh đúng đặc điểm và chủ trương của Đảng đối với đội ngũ doanh nhân Việt Nam theo Slide 183 (trang 46)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Là giai cấp giữ vai trò lãnh đạo toàn diện hệ thống chính trị ở Việt Nam."
+      },
+      {
+        "id": "b",
+        "text": "Là nhóm xã hội cần thu hẹp dần về số lượng và quy mô trong thời kỳ quá độ."
+      },
+      {
+        "id": "c",
+        "text": "Đang phát triển nhanh cả về số lượng và quy mô với vai trò không ngừng tăng lên; là tầng lớp xã hội đặc biệt được Đảng ta chủ trương xây dựng thành một đội ngũ vững mạnh."
+      },
+      {
+        "id": "d",
+        "text": "Nằm ngoài phạm vi mở rộng liên kết hợp tác kinh tế của khối liên minh công – nông – trí thức."
+      }
+    ],
+    "correctAnswerId": "c",
+    "explanation": "Slide 183 (trang 46) viết nguyên văn: \"Đội ngũ doanh nhân. Hiện nay ở Việt Nam, đội ngũ doanh nhân đang phát triển nhanh cả về số lượng và quy mô với vai trò không ngừng tăng lên. Đây là tầng lớp xã hội đặc biệt được Đảng ta chủ trương xây dựng thành một đội ngũ vững mạnh.\"",
+    "optionExplanations": {
+      "a": "Sai. Vai trò lãnh đạo cách mạng thuộc về giai cấp công nhân thông qua ĐCSVN.",
+      "b": "Sai. Trái ngược hoàn toàn với chủ trương xây dựng đội ngũ doanh nhân vững mạnh.",
+      "c": "Đúng. Trùng khớp nguyên văn Slide 183 (trang 46).",
+      "d": "Sai. Slide 186 khẳng định nội dung kinh tế của liên minh phải mở rộng liên kết hợp tác với các lực lượng khác, đặc biệt là đội ngũ doanh nhân."
+    },
+    "relatedKnowledge": "Lưu ý cách gọi chính xác trong slide: 'Đội ngũ doanh nhân' là 'tầng lớp xã hội đặc biệt' (không gọi là giai cấp lãnh đạo).",
+    "difficulty": "recognition",
+    "questionType": "definition",
+    "sourcePage": 46,
+    "tags": ["đội ngũ doanh nhân", "tầng lớp xã hội đặc biệt", "5.3.1"]
+  },
+  {
+    "id": "ch5-q036",
+    "chapterId": 5,
+    "sectionId": "ch5-5.3.1",
+    "question": "Ghép nối nào sau đây là CHÍNH XÁC giữa từng lực lượng xã hội ở Việt Nam và vị trí đặc thù của lực lượng đó theo Slides 178–183?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Công nhân: giai cấp lãnh đạo cách mạng qua ĐCSVN; Nông dân: vị trí chiến lược trong CNH-HĐH; Trí thức: lực lượng lao động sáng tạo đặc biệt quan trọng; Doanh nhân: tầng lớp xã hội đặc biệt."
+      },
+      {
+        "id": "b",
+        "text": "Công nhân: vị trí chiến lược trong CNH-HĐH; Nông dân: lực lượng lao động sáng tạo đặc biệt quan trọng; Trí thức: tầng lớp xã hội đặc biệt; Doanh nhân: giai cấp lãnh đạo cách mạng."
+      },
+      {
+        "id": "c",
+        "text": "Công nhân: tầng lớp xã hội đặc biệt; Nông dân: giai cấp lãnh đạo cách mạng; Trí thức: vị trí chiến lược cùng nông thôn; Doanh nhân: lực lượng lao động sáng tạo đặc biệt quan trọng."
+      },
+      {
+        "id": "d",
+        "text": "Công nhân: giai cấp lãnh đạo cách mạng; Nông dân: tầng lớp xã hội đặc biệt; Trí thức: vị trí chiến lược cùng nông nghiệp; Doanh nhân: lực lượng lãnh đạo ĐCSVN."
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": "Đối chiếu 4 slide 178, 181, 182, 183: GCCN = giai cấp lãnh đạo cách mạng thông qua đội tiền phong là ĐCSVN; Nông dân = vị trí chiến lược trong CNH-HĐH; Trí thức = lực lượng lao động sáng tạo đặc biệt quan trọng; Doanh nhân = tầng lớp xã hội đặc biệt.",
+    "optionExplanations": {
+      "a": "Đúng. Ghép chính xác toàn bộ 4 lực lượng xã hội với cụm từ định danh tương ứng trên Slides 178–183.",
+      "b": "Sai. Đảo lộn hoàn toàn vị trí của cả 4 lực lượng.",
+      "c": "Sai. Gán sai vai trò lãnh đạo cho nông dân và vai trò đặc thù của công nhân, trí thức, doanh nhân.",
+      "d": "Sai. Gán sai vai trò của nông dân, trí thức và doanh nhân."
+    },
+    "relatedKnowledge": "Đây là bảng so sánh cốt lõi của mục 5.3.1, thường dùng để kiểm tra khả năng phân biệt cụm từ định danh từng giai cấp, tầng lớp.",
+    "difficulty": "comprehension",
+    "questionType": "distinction",
+    "sourcePage": 46,
+    "tags": ["so sánh 4 lực lượng", "công nông trí doanh nhân", "5.3.1"]
+  },
+  {
+    "id": "ch5-q037",
+    "chapterId": 5,
+    "sectionId": "ch5-5.3.1",
+    "question": "Nhận định nào dưới đây là SAI khi đánh giá về giai cấp công nhân Việt Nam theo Slides 178–180 (trang 45)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Giai cấp công nhân Việt Nam có vai trò quan trọng đặc biệt, là giai cấp lãnh đạo cách mạng thông qua ĐCSVN."
+      },
+      {
+        "id": "b",
+        "text": "Giai cấp công nhân Việt Nam đang tăng nhanh về số lượng, đa dạng về cơ cấu, chất lượng được nâng lên."
+      },
+      {
+        "id": "c",
+        "text": "Giai cấp công nhân hiện vẫn chưa đáp ứng được yêu cầu về số lượng, cơ cấu, trình độ chuyên môn, kỹ năng nghề nghiệp."
+      },
+      {
+        "id": "d",
+        "text": "Giai cấp công nhân Việt Nam đã đáp ứng hoàn toàn và vượt mức mọi yêu cầu về trình độ chuyên môn và kỹ năng nghề nghiệp hiện đại."
+      }
+    ],
+    "correctAnswerId": "d",
+    "explanation": "Slide 180 (trang 45) khẳng định thẳng thắn hạn chế: \"Giai cấp công nhân chưa đáp ứng được yêu cầu về số lượng, cơ cấu, trình độ chuyên môn, kỹ năng nghề nghiệp\". Vì vậy phương án d là sai.",
+    "optionExplanations": {
+      "a": "Sai (là nhận định đúng). Khớp nguyên văn Slide 178.",
+      "b": "Sai (là nhận định đúng). Khớp nguyên văn Slide 179.",
+      "c": "Sai (là nhận định đúng). Khớp nguyên văn Slide 180.",
+      "d": "Đúng (là nhận định SAI). Phủ nhận mặt hạn chế được nêu rõ ở Slide 180."
+    },
+    "relatedKnowledge": "Cần nắm cả hai mặt của GCCN Việt Nam: có bước tiến rõ rệt (Slide 179) nhưng vẫn chưa đáp ứng yêu cầu phát triển mới (Slide 180).",
+    "difficulty": "comprehension",
+    "questionType": "false_statement",
+    "sourcePage": 45,
+    "tags": ["giai cấp công nhân", "phủ định", "bẫy slide 180", "5.3.1"]
+  },
+  {
+    "id": "ch5-q038",
+    "chapterId": 5,
+    "sectionId": "ch5-5.3.1",
+    "question": "Vì sao cả hai nhận định \"tăng nhanh về số lượng, đa dạng về cơ cấu, chất lượng được nâng lên\" (Slide 179) và \"chưa đáp ứng được yêu cầu về số lượng, cơ cấu, trình độ chuyên môn, kỹ năng nghề nghiệp\" (Slide 180) đều đúng khi nói về giai cấp công nhân Việt Nam?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vì hai slide nói về hai quốc gia hoàn toàn khác nhau."
+      },
+      {
+        "id": "b",
+        "text": "Vì nhận định thứ nhất so sánh bước phát triển của GCCN so với trước đây, còn nhận định thứ hai đối chiếu thực trạng GCCN với yêu cầu cao của sự nghiệp CNH-HĐH hiện nay."
+      },
+      {
+        "id": "c",
+        "text": "Vì nhận định thứ nhất chỉ áp dụng cho công nhân nông nghiệp, còn nhận định thứ hai chỉ áp dụng cho doanh nhân."
+      },
+      {
+        "id": "d",
+        "text": "Vì giai cấp công nhân chỉ tăng về số lượng nhưng chất lượng ngày càng suy giảm tuyệt đối."
+      }
+    ],
+    "correctAnswerId": "b",
+    "explanation": "Slide 179 ghi nhận xu hướng vận động tích cực so với quá khứ (tăng nhanh số lượng, đa dạng cơ cấu, chất lượng nâng lên), trong khi Slide 180 đánh giá khách quan khoảng cách giữa thực trạng hiện tại với yêu cầu phát triển mới về số lượng, cơ cấu, chuyên môn, kỹ năng nghề nghiệp.",
+    "optionExplanations": {
+      "a": "Sai. Cả Slide 179 và 180 đều thuộc mục 5.3.1 nói về GCCN Việt Nam.",
+      "b": "Đúng. Lý giải chính xác tính thống nhất khách quan giữa thành tựu (Slide 179) và hạn chế (Slide 180).",
+      "c": "Sai. Cả hai slide đều đánh giá chung về giai cấp công nhân Việt Nam.",
+      "d": "Sai. Slide 179 khẳng định chất lượng 'được nâng lên', chỉ là chưa đáp ứng đủ yêu cầu cao hơn ở Slide 180."
+    },
+    "relatedKnowledge": "Đánh giá biện chứng hai mặt giúp tránh cả cái nhìn tô hồng một chiều lẫn cái nhìn phủ định sạch trơn thành tựu của GCCN.",
+    "difficulty": "comprehension",
+    "questionType": "true_statement",
+    "sourcePage": 45,
+    "tags": ["giai cấp công nhân", "đánh giá hai mặt", "5.3.1"]
+  },
+  {
+    "id": "ch5-q039",
+    "chapterId": 5,
+    "sectionId": "ch5-5.3.1",
+    "question": "Các nhóm nhà khoa học, kỹ sư công nghệ và văn nghệ sĩ Việt Nam đóng góp các sáng chế chuyển đổi số, nghiên cứu công nghệ lõi phục vụ kinh tế tri thức và sáng tạo các tác phẩm giàu bản sắc dân tộc. Hoạt động này tiêu biểu trực tiếp cho vai trò của lực lượng xã hội nào?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Giai cấp nông dân."
+      },
+      {
+        "id": "b",
+        "text": "Đội ngũ doanh nhân."
+      },
+      {
+        "id": "c",
+        "text": "Đội ngũ trí thức."
+      },
+      {
+        "id": "d",
+        "text": "Các dân tộc ít người."
+      }
+    ],
+    "correctAnswerId": "c",
+    "explanation": "Slide 182 (trang 46) xác định đội ngũ trí thức là lực lượng lao động sáng tạo đặc biệt quan trọng trong CNH-HĐH, hội nhập quốc tế, xây dựng kinh tế tri thức và phát triển nền văn hóa Việt Nam tiên tiến, đậm đà bản sắc dân tộc.",
+    "optionExplanations": {
+      "a": "Sai. Vai trò đặc thù của giai cấp nông dân gắn với nông nghiệp, nông thôn trong CNH-HĐH.",
+      "b": "Sai. Đội ngũ doanh nhân chủ yếu tổ chức sản xuất, kinh doanh và quản trị doanh nghiệp.",
+      "c": "Đúng. Khớp trọn vẹn với vai trò sáng tạo kinh tế tri thức và phát triển văn hóa dân tộc của đội ngũ trí thức ở Slide 182.",
+      "d": "Sai. Đây là phạm trù cơ cấu dân tộc, không phải một lực lượng giai cấp/tầng lớp trong 4 lực lượng mục 5.3.1."
+    },
+    "relatedKnowledge": "Đội ngũ trí thức vừa thúc đẩy kinh tế tri thức, vừa góp phần trực tiếp vào phát triển văn hóa tiên tiến đậm đà bản sắc dân tộc.",
+    "difficulty": "application",
+    "questionType": "scenario",
+    "sourcePage": 46,
+    "tags": ["tình huống", "đội ngũ trí thức", "kinh tế tri thức", "5.3.1"]
+  },
+  {
+    "id": "ch5-q040",
+    "chapterId": 5,
+    "sectionId": "ch5-5.3.1",
+    "question": "Trước thực tế giai cấp công nhân Việt Nam giữ vai trò lãnh đạo cách mạng thông qua ĐCSVN (Slide 178) nhưng vẫn chưa đáp ứng yêu cầu về số lượng, cơ cấu, trình độ chuyên môn, kỹ năng nghề nghiệp (Slide 180), giải pháp chiến lược nào phù hợp nhất với toàn bộ tinh thần Chương 5 để khắc phục hạn chế này?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Đẩy mạnh đào tạo nâng cao chất lượng nguồn nhân lực, tăng cường liên kết chặt chẽ công nhân với đội ngũ trí thức, doanh nhân và hoàn thiện chính sách xã hội, phát triển KH-CN."
+      },
+      {
+        "id": "b",
+        "text": "Chuyển giao vai trò lãnh đạo cách mạng từ giai cấp công nhân sang cho đội ngũ doanh nhân để phù hợp kinh tế thị trường."
+      },
+      {
+        "id": "c",
+        "text": "Hạn chế ứng dụng khoa học – công nghệ mới để giữ việc làm cho công nhân trình độ thấp."
+      },
+      {
+        "id": "d",
+        "text": "Giảm tỷ trọng công nghiệp – xây dựng và đưa lao động quay lại sản xuất nhỏ nông nghiệp truyền thống."
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": "Kết hợp Slides 178, 180, 182, 186, 193 và 197: GCCN phải tiếp tục giữ vững vai trò lãnh đạo qua ĐCSVN, đồng thời khắc phục hạn chế chuyên môn, kỹ năng bằng nâng cao chất lượng nguồn nhân lực (Slide 193), mở rộng liên kết công – nông – trí thức – doanh nhân (Slide 186) và phát triển KH-CN, chính sách xã hội tổng thể (Slides 196–197).",
+    "optionExplanations": {
+      "a": "Đúng. Tổng hợp biện chứng giữa nhận diện hạn chế GCCN (5.3.1) với nội dung liên minh (5.3.2) và các phương hướng cơ bản (5.3.3).",
+      "b": "Sai. Trái nguyên tắc giữ vững lập trường GCCN và vai trò lãnh đạo của ĐCSVN (Slide 178, 190).",
+      "c": "Sai. Trái yêu cầu đẩy mạnh CNH-HĐH và phát triển KH-CN (Slide 176, 195, 197).",
+      "d": "Sai. Đi ngược xu hướng chuyển dịch cơ cấu kinh tế từ sản xuất nhỏ nông nghiệp sang sản xuất hàng hóa lớn (Slide 176)."
+    },
+    "relatedKnowledge": "Khắc phục điểm nghẽn trình độ chuyên môn và kỹ năng nghề nghiệp của GCCN là điều kiện trực tiếp để nâng cao sức mạnh lãnh đạo và năng lực liên minh trong kỷ nguyên mới.",
+    "difficulty": "high_application",
+    "questionType": "scenario",
+    "sourcePage": 45,
+    "tags": ["vận dụng cao", "giai cấp công nhân", "nâng cao chất lượng", "5.3.1"]
+  },
+  {
+    "id": "ch5-q041",
+    "chapterId": 5,
+    "sectionId": "ch5-5.3.2-3",
+    "question": "Theo Slide 184 (trang 46), liên minh giai cấp, tầng lớp trong thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam bao gồm mấy nội dung cơ bản?",
+    "options": [
+      {
+        "id": "a",
+        "text": "2 nội dung: Kinh tế và Chính trị."
+      },
+      {
+        "id": "b",
+        "text": "3 nội dung: Kinh tế, Chính trị và Văn hóa – Xã hội."
+      },
+      {
+        "id": "c",
+        "text": "4 nội dung: Kinh tế, Chính trị, Quân sự và Đối ngoại."
+      },
+      {
+        "id": "d",
+        "text": "5 nội dung tương ứng với 5 phương hướng cơ bản."
+      }
+    ],
+    "correctAnswerId": "b",
+    "explanation": "Sơ đồ tại Slide 184 (trang 46) trình bày rõ 3 nội dung của liên minh giai cấp, tầng lớp ở Việt Nam: Kinh tế, Chính trị và Văn hóa – Xã hội (VH-XH).",
+    "optionExplanations": {
+      "a": "Sai. Thiếu nội dung Văn hóa – Xã hội (VH-XH).",
+      "b": "Đúng. Trùng khớp sơ đồ Slide 184 (trang 46) và các slide chi tiết 185–193.",
+      "c": "Sai. Quân sự và Đối ngoại không được liệt kê là các nhóm nội dung cơ bản ở Slide 184.",
+      "d": "Sai. Nhầm giữa số lượng nội dung liên minh (3) với số lượng phương hướng cơ bản (5)."
+    },
+    "relatedKnowledge": "Ba nội dung Kinh tế – Chính trị – VH-XH hợp thành tổng thể thống nhất của liên minh giai cấp, tầng lớp ở Việt Nam.",
+    "difficulty": "recognition",
+    "questionType": "count",
+    "sourcePage": 46,
+    "tags": ["3 nội dung liên minh", "đếm số lượng", "5.3.2"]
+  },
+  {
+    "id": "ch5-q042",
+    "chapterId": 5,
+    "sectionId": "ch5-5.3.2-3",
+    "question": "Trong 3 nội dung của liên minh giai cấp, tầng lớp ở Việt Nam, nội dung nào được Slide 185 (trang 47) xác định là \"nội dung cơ bản quyết định nhất, là cơ sở vật chất – kỹ thuật của liên minh\"?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nội dung chính trị."
+      },
+      {
+        "id": "b",
+        "text": "Nội dung văn hóa – xã hội."
+      },
+      {
+        "id": "c",
+        "text": "Nội dung kinh tế."
+      },
+      {
+        "id": "d",
+        "text": "Nội dung tư tưởng – lý luận."
+      }
+    ],
+    "correctAnswerId": "c",
+    "explanation": "Slide 185 (trang 47) khẳng định nguyên văn về nội dung Kinh tế: \"Đây là nội dung cơ bản quyết định nhất, là cơ sở vật chất – kỹ thuật của liên minh trong thời kỳ quá độ lên chủ nghĩa xã hội.\"",
+    "optionExplanations": {
+      "a": "Sai. Chính trị giữ vai trò định hướng, bảo vệ chế độ và vai trò lãnh đạo của Đảng, không phải cơ sở vật chất – kỹ thuật quyết định nhất.",
+      "b": "Sai. Văn hóa – xã hội xây dựng nền tảng tinh thần, nguồn nhân lực và an sinh, không phải cơ sở vật chất – kỹ thuật quyết định nhất.",
+      "c": "Đúng. Trùng khớp nguyên văn Slide 185 (trang 47).",
+      "d": "Sai. Tư tưởng thuộc phạm vi chính trị – tư tưởng, không phải đáp án của Slide 185."
+    },
+    "relatedKnowledge": "Câu hỏi kinh điển của Chương 5: Nội dung KINH TẾ là nội dung cơ bản quyết định nhất của liên minh.",
+    "difficulty": "recognition",
+    "questionType": "true_statement",
+    "sourcePage": 47,
+    "tags": ["nội dung kinh tế", "quyết định nhất", "5.3.2"]
+  },
+  {
+    "id": "ch5-q043",
+    "chapterId": 5,
+    "sectionId": "ch5-5.3.2-3",
+    "question": "Theo Slide 186 (trang 47), thực chất nội dung kinh tế của liên minh ở nước ta có điểm mở rộng đáng chú ý nào ngoài sự hợp tác giữa công nhân, nông dân và trí thức?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Thu hẹp hợp tác trong phạm vi doanh nghiệp nhà nước để loại trừ các thành phần kinh tế khác."
+      },
+      {
+        "id": "b",
+        "text": "Chỉ tập trung sản xuất lương thực tại chỗ, hạn chế giao lưu thị trường."
+      },
+      {
+        "id": "c",
+        "text": "Thay thế hoàn toàn vai trò của giai cấp nông dân bằng lao động nhập khẩu."
+      },
+      {
+        "id": "d",
+        "text": "Mở rộng liên kết hợp tác với các lực lượng khác, đặc biệt là đội ngũ doanh nhân... để xây dựng nền kinh tế mới xã hội chủ nghĩa hiện đại."
+      }
+    ],
+    "correctAnswerId": "d",
+    "explanation": "Slide 186 (trang 47) nêu rõ: \"Nội dung kinh tế của liên minh giai cấp công nhân với giai cấp nông dân và đội ngũ trí thức ở nước ta thực chất là sự hợp tác giữa họ, đồng thời mở rộng liên kết hợp tác với các lực lượng khác, đặc biệt là đội ngũ doanh nhân... để xây dựng nền kinh tế mới xã hội chủ nghĩa hiện đại.\"",
+    "optionExplanations": {
+      "a": "Sai. Trái với chủ trương mở rộng liên kết hợp tác với các lực lượng khác trong nền kinh tế quá độ.",
+      "b": "Sai. Trái với mục tiêu xây dựng nền kinh tế mới XHCN hiện đại và tổ chức giao lưu hợp tác kinh tế.",
+      "c": "Sai. Giai cấp nông dân là chủ thể nòng cốt của khối liên minh công – nông – trí thức.",
+      "d": "Đúng. Chính xác theo Slide 186 (trang 47), cho thấy tính mở và phù hợp với thực tiễn phát triển đội ngũ doanh nhân ở Việt Nam."
+    },
+    "relatedKnowledge": "Mở rộng liên kết sang đội ngũ doanh nhân kết nối trực tiếp với mô hình liên kết '4 nhà' ở Slide 187.",
+    "difficulty": "comprehension",
+    "questionType": "true_statement",
+    "sourcePage": 47,
+    "tags": ["nội dung kinh tế", "đội ngũ doanh nhân", "5.3.2"]
+  },
+  {
+    "id": "ch5-q044",
+    "chapterId": 5,
+    "sectionId": "ch5-5.3.2-3",
+    "question": "Điền cụm từ còn thiếu vào yêu cầu thứ nhất thực hiện liên minh trên lĩnh vực kinh tế (Slide 187, trang 47): \"Xác định đúng tiềm lực kinh tế và nhu cầu kinh tế của từng giai cấp trong khối liên minh công – nông – trí thức. Thực hiện có hiệu quả việc liên kết ... trong phát triển các lĩnh vực kinh tế\".",
+    "options": [
+      {
+        "id": "a",
+        "text": "\"4 nhà\""
+      },
+      {
+        "id": "b",
+        "text": "\"2 cực\""
+      },
+      {
+        "id": "c",
+        "text": "\"5 tầng\""
+      },
+      {
+        "id": "d",
+        "text": "\"6 vùng\""
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": "Slide 187 (trang 47) nêu rõ: \"Thực hiện có hiệu quả việc liên kết '4 nhà' trong phát triển các lĩnh vực kinh tế\" (kèm ảnh minh họa chú thích \"Nông dân có ruộng đất\").",
+    "optionExplanations": {
+      "a": "Đúng. Trùng khớp nguyên văn cụm từ 'liên kết \"4 nhà\"' trên Slide 187.",
+      "b": "Sai. Không có cụm từ này trong nội dung Chương 5.",
+      "c": "Sai. Không có cụm từ này trong nội dung Chương 5.",
+      "d": "Sai. Không phải thuật ngữ được nêu ở Slide 187."
+    },
+    "relatedKnowledge": "Ba yêu cầu trên lĩnh vực kinh tế (Slides 187–189): (1) Xác định tiềm lực, nhu cầu & liên kết '4 nhà'; (2) Xác định cơ cấu kinh tế hợp lý; (3) Tổ chức các hình thức giao lưu, hợp tác phát triển kinh tế.",
+    "difficulty": "recognition",
+    "questionType": "fill_blank",
+    "sourcePage": 47,
+    "tags": ["liên kết 4 nhà", "nội dung kinh tế", "điền khuyết", "5.3.2"]
+  },
+  {
+    "id": "ch5-q045",
+    "chapterId": 5,
+    "sectionId": "ch5-5.3.2-3",
+    "question": "Theo Slide 190 (trang 48), nội dung chính trị của liên minh giai cấp, tầng lớp ở Việt Nam đòi hỏi phải giữ vững điều gì?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Chế độ đa đảng đối lập nhằm phân chia quyền lực cho các tầng lớp xã hội."
+      },
+      {
+        "id": "b",
+        "text": "Lập trường kinh tế thuần túy của đội ngũ doanh nhân tư nhân."
+      },
+      {
+        "id": "c",
+        "text": "Sự trung lập chính trị của khối liên minh đối với định hướng xã hội chủ nghĩa."
+      },
+      {
+        "id": "d",
+        "text": "Lập trường chính trị – tư tưởng của giai cấp công nhân, đồng thời giữ vững vai trò lãnh đạo của Đảng Cộng sản Việt Nam đối với khối liên minh và đối với toàn xã hội để xây dựng và bảo vệ vững chắc chế độ chính trị, giữ vững độc lập dân tộc và định hướng lên CNXH."
+      }
+    ],
+    "correctAnswerId": "d",
+    "explanation": "Slide 190 (trang 48) khẳng định nguyên văn: giữ vững lập trường chính trị – tư tưởng của GCCN, giữ vững vai trò lãnh đạo của ĐCSVN đối với khối liên minh và toàn xã hội để xây dựng, bảo vệ vững chắc chế độ chính trị, giữ vững độc lập dân tộc và định hướng lên CNXH.",
+    "optionExplanations": {
+      "a": "Sai. Trái hoàn toàn với nguyên tắc giữ vững vai trò lãnh đạo của Đảng Cộng sản Việt Nam.",
+      "b": "Sai. Lập trường chính trị – tư tưởng của khối liên minh phải là lập trường của giai cấp công nhân.",
+      "c": "Sai. Khối liên minh kiên định độc lập dân tộc và định hướng lên CNXH, không trung lập chính trị.",
+      "d": "Đúng. Trùng khớp nguyên văn Slide 190 (trang 48)."
+    },
+    "relatedKnowledge": "Nội dung chính trị của liên minh được trình bày trên hai slide liên tiếp: Slide 190 (lập trường GCCN, lãnh đạo của ĐCSVN) và Slide 191 (đấu tranh chống tiêu cực và âm mưu 'diễn biến hòa bình').",
+    "difficulty": "recognition",
+    "questionType": "true_statement",
+    "sourcePage": 48,
+    "tags": ["nội dung chính trị", "ĐCSVN", "lập trường GCCN", "5.3.2"]
+  },
+  {
+    "id": "ch5-q046",
+    "chapterId": 5,
+    "sectionId": "ch5-5.3.2-3",
+    "question": "Khi các thế lực thù địch lợi dụng không gian mạng tung tin xuyên tạc nhằm chia rẽ công nhân, nông dân với Đảng và Nhà nước, việc các lực lượng trong khối liên minh chủ động phản bác, giữ vững ổn định xã hội trực tiếp thực hiện yêu cầu nào thuộc nội dung chính trị (Slide 191, trang 48)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tổ chức các hình thức giao lưu, hợp tác phát triển kinh tế."
+      },
+      {
+        "id": "b",
+        "text": "Kiên quyết đấu tranh chống mọi biểu hiện tiêu cực và âm mưu \"diễn biến hòa bình\" của các thế lực thù địch và phản động."
+      },
+      {
+        "id": "c",
+        "text": "Xác định cơ cấu kinh tế hợp lý giữa công nghiệp và dịch vụ."
+      },
+      {
+        "id": "d",
+        "text": "Tiếp thu mọi trào lưu văn hóa nước ngoài không cần chọn lọc."
+      }
+    ],
+    "correctAnswerId": "b",
+    "explanation": "Slide 191 (trang 48) nhấn mạnh yêu cầu của nội dung chính trị: \"Kiên quyết đấu tranh chống mọi biểu hiện tiêu cực và âm mưu 'diễn biến hòa bình' của các thế lực thù địch và phản động.\"",
+    "optionExplanations": {
+      "a": "Sai. Đây là yêu cầu thứ ba của nội dung kinh tế (Slide 189).",
+      "b": "Đúng. Vận dụng trực tiếp nhiệm vụ bảo vệ nền tảng chính trị – tư tưởng tại Slide 191.",
+      "c": "Sai. Đây là yêu cầu thứ hai của nội dung kinh tế (Slide 188).",
+      "d": "Sai. Slide 192 yêu cầu tiếp thu 'tinh hoa, giá trị văn hóa của nhân loại và thời đại', không phải tiếp thu thiếu chọn lọc."
+    },
+    "relatedKnowledge": "Từ khóa nhận diện Slide 191 trong nội dung chính trị: chống mọi biểu hiện tiêu cực và âm mưu 'diễn biến hòa bình'.",
+    "difficulty": "application",
+    "questionType": "scenario",
+    "sourcePage": 48,
+    "tags": ["tình huống", "diễn biến hòa bình", "nội dung chính trị", "5.3.2"]
+  },
+  {
+    "id": "ch5-q047",
+    "chapterId": 5,
+    "sectionId": "ch5-5.3.2-3",
+    "question": "Một tỉnh triển khai đồng thời chương trình đào tạo nâng cao tay nghề cho công nhân – nông dân, đầu tư nhà văn hóa giữ gìn di sản dân tộc gắn với giao lưu văn hóa quốc tế và mở rộng chính sách giảm nghèo bền vững. Chuỗi hoạt động này thể hiện trực tiếp nội dung nào của liên minh giai cấp, tầng lớp ở Việt Nam?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Chỉ thuộc nội dung chính trị của liên minh."
+      },
+      {
+        "id": "b",
+        "text": "Chỉ thuộc yêu cầu xác định cơ cấu kinh tế hợp lý."
+      },
+      {
+        "id": "c",
+        "text": "Nội dung văn hóa – xã hội (VH-XH) của liên minh."
+      },
+      {
+        "id": "d",
+        "text": "Quy luật biến đổi thứ hai của cơ cấu xã hội – giai cấp."
+      }
+    ],
+    "correctAnswerId": "c",
+    "explanation": "Slides 192–193 (trang 48–49) xác định nội dung Văn hóa – Xã hội gồm: xây dựng nền văn hóa Việt Nam tiên tiến, đậm đà bản sắc dân tộc, tiếp thu tinh hoa văn hóa nhân loại; nâng cao chất lượng nguồn nhân lực; xóa đói giảm nghèo; thực hiện tốt chính sách xã hội đối với công nhân, nông dân, trí thức và các tầng lớp nhân dân.",
+    "optionExplanations": {
+      "a": "Sai. Nội dung chính trị tập trung giữ lập trường GCCN, lãnh đạo của ĐCSVN và chống 'diễn biến hòa bình'.",
+      "b": "Sai. Tình huống nhấn mạnh văn hóa, nguồn nhân lực và giảm nghèo, thuộc lĩnh vực VH-XH.",
+      "c": "Đúng. Bao trọn cả hai vế của nội dung Văn hóa – Xã hội trên Slides 192 và 193.",
+      "d": "Sai. Quy luật biến đổi thứ hai nói về sự đa dạng và xuất hiện tầng lớp xã hội mới."
+    },
+    "relatedKnowledge": "Nội dung VH-XH kết hợp chặt chẽ hai trụ cột: (1) xây dựng nền văn hóa tiên tiến đậm đà bản sắc + tiếp thu tinh hoa nhân loại (Slide 192) và (2) nâng cao chất lượng nguồn nhân lực, xóa đói giảm nghèo, thực hiện tốt chính sách xã hội (Slide 193).",
+    "difficulty": "application",
+    "questionType": "scenario",
+    "sourcePage": 48,
+    "tags": ["tình huống", "văn hóa - xã hội", "xóa đói giảm nghèo", "5.3.2"]
+  },
+  {
+    "id": "ch5-q048",
+    "chapterId": 5,
+    "sectionId": "ch5-5.3.2-3",
+    "question": "Nội dung nào sau đây KHÔNG nằm trong 3 yêu cầu thực hiện liên minh trên lĩnh vực kinh tế theo Slides 187–189 (trang 47–48)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Kiên quyết đấu tranh chống âm mưu \"diễn biến hòa bình\" của các thế lực thù địch và phản động."
+      },
+      {
+        "id": "b",
+        "text": "Xác định đúng tiềm lực kinh tế và nhu cầu kinh tế của từng giai cấp trong khối liên minh công – nông – trí thức; thực hiện hiệu quả liên kết \"4 nhà\"."
+      },
+      {
+        "id": "c",
+        "text": "Xác định cơ cấu kinh tế hợp lý."
+      },
+      {
+        "id": "d",
+        "text": "Tổ chức các hình thức giao lưu, hợp tác phát triển kinh tế."
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": "Ba yêu cầu trên lĩnh vực kinh tế lần lượt nằm ở Slides 187, 188, 189 (tương ứng các phương án b, c, d). Đấu tranh chống âm mưu 'diễn biến hòa bình' thuộc nội dung Chính trị (Slide 191), không thuộc 3 yêu cầu lĩnh vực kinh tế.",
+    "optionExplanations": {
+      "a": "Đúng (KHÔNG thuộc 3 yêu cầu kinh tế). Đây là nhiệm vụ thuộc nội dung Chính trị ở Slide 191.",
+      "b": "Sai (thuộc yêu cầu 1). Trình bày ở Slide 187 (trang 47).",
+      "c": "Sai (thuộc yêu cầu 2). Trình bày ở Slide 188 (trang 47).",
+      "d": "Sai (thuộc yêu cầu 3). Trình bày ở Slide 189 (trang 48)."
+    },
+    "relatedKnowledge": "Ghi nhớ cụm 3 yêu cầu kinh tế: (1) Tiềm lực, nhu cầu + '4 nhà'; (2) Cơ cấu kinh tế hợp lý; (3) Giao lưu, hợp tác phát triển kinh tế.",
+    "difficulty": "comprehension",
+    "questionType": "false_statement",
+    "sourcePage": 47,
+    "tags": ["3 yêu cầu kinh tế", "phủ định", "5.3.2"]
+  },
+  {
+    "id": "ch5-q049",
+    "chapterId": 5,
+    "sectionId": "ch5-5.3.2-3",
+    "question": "Theo Slides 194–197 (trang 49–50), có bao nhiêu phương hướng cơ bản để xây dựng cơ cấu xã hội – giai cấp và tăng cường liên minh giai cấp, tầng lớp trong thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam?",
+    "options": [
+      {
+        "id": "a",
+        "text": "3 phương hướng cơ bản."
+      },
+      {
+        "id": "b",
+        "text": "4 phương hướng cơ bản."
+      },
+      {
+        "id": "c",
+        "text": "5 phương hướng cơ bản."
+      },
+      {
+        "id": "d",
+        "text": "6 phương hướng cơ bản."
+      }
+    ],
+    "correctAnswerId": "c",
+    "explanation": "Slides 195, 196, 197 (trang 49–50) liệt kê đầy đủ 5 phương hướng cơ bản: Một là (Slide 195), Hai là (Slide 196), Ba là, Bốn là và Năm là (Slide 197).",
+    "optionExplanations": {
+      "a": "Sai. 3 là số nội dung liên minh hoặc số quy luật biến đổi CCXH-GC.",
+      "b": "Sai. 4 là số lực lượng giai cấp, tầng lớp tiêu biểu ở Việt Nam (5.3.1).",
+      "c": "Đúng. Slides 195–197 trình bày đủ 5 phương hướng từ 'Một là' đến 'Năm là'.",
+      "d": "Sai. Vượt quá số lượng phương hướng được trình bày trong slide."
+    },
+    "relatedKnowledge": "Lưu ý: Slide 194 in tiêu đề '3.2.2.' theo đánh số cũ nhưng nằm trong Chương 5 (tương ứng mục 5.3.3), bao gồm 5 phương hướng cơ bản đến hết Slide 197 (trang 50).",
+    "difficulty": "comprehension",
+    "questionType": "count",
+    "sourcePage": 49,
+    "tags": ["5 phương hướng", "đếm số lượng", "5.3.3"]
+  },
+  {
+    "id": "ch5-q050",
+    "chapterId": 5,
+    "sectionId": "ch5-5.3.2-3",
+    "question": "Cặp nhiệm vụ nào sau đây phân loại ĐÚNG giữa nội dung Chính trị và nội dung Văn hóa – Xã hội của liên minh ở Việt Nam (Slides 190–193)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Chính trị: xóa đói giảm nghèo; Văn hóa – Xã hội: giữ vững vai trò lãnh đạo của ĐCSVN."
+      },
+      {
+        "id": "b",
+        "text": "Chính trị: giữ vững lập trường GCCN, vai trò lãnh đạo của ĐCSVN và chống 'diễn biến hòa bình'; Văn hóa – Xã hội: xây dựng văn hóa tiên tiến đậm đà bản sắc dân tộc, nâng cao chất lượng nguồn nhân lực và xóa đói giảm nghèo."
+      },
+      {
+        "id": "c",
+        "text": "Chính trị: liên kết '4 nhà'; Văn hóa – Xã hội: xác định cơ cấu kinh tế hợp lý."
+      },
+      {
+        "id": "d",
+        "text": "Chính trị: nâng cao chất lượng nguồn nhân lực; Văn hóa – Xã hội: chống âm mưu 'diễn biến hòa bình'."
+      }
+    ],
+    "correctAnswerId": "b",
+    "explanation": "Đối chiếu Slides 190–191 (Chính trị) và Slides 192–193 (Văn hóa – Xã hội): Chính trị tập trung lập trường GCCN, lãnh đạo của ĐCSVN, bảo vệ chế độ và chống 'diễn biến hòa bình'; Văn hóa – Xã hội tập trung nền văn hóa tiên tiến đậm đà bản sắc, tinh hoa nhân loại, chất lượng nguồn nhân lực, xóa đói giảm nghèo và chính sách xã hội.",
+    "optionExplanations": {
+      "a": "Sai. Đảo ngược nhiệm vụ giữa Chính trị và Văn hóa – Xã hội.",
+      "b": "Đúng. Phân loại chính xác nhiệm vụ của từng lĩnh vực theo Slides 190–193.",
+      "c": "Sai. Cả liên kết '4 nhà' và xác định cơ cấu kinh tế hợp lý đều thuộc nội dung Kinh tế (Slides 187–188).",
+      "d": "Sai. Đảo ngược nhiệm vụ nâng cao nguồn nhân lực (VH-XH) và chống 'diễn biến hòa bình' (Chính trị)."
+    },
+    "relatedKnowledge": "Phân biệt rõ ranh giới 3 nhóm nội dung Kinh tế – Chính trị – VH-XH giúp xử lý nhanh mọi câu hỏi ghép cặp và tình huống.",
+    "difficulty": "comprehension",
+    "questionType": "distinction",
+    "sourcePage": 48,
+    "tags": ["phân biệt", "nội dung chính trị", "nội dung VH-XH", "5.3.2"]
+  },
+  {
+    "id": "ch5-q051",
+    "chapterId": 5,
+    "sectionId": "ch5-5.3.2-3",
+    "question": "Trong phương hướng \"Một là\" (Slide 195, trang 49), cùng với việc đẩy mạnh công nghiệp hóa, hiện đại hóa, cần giải quyết tốt mối quan hệ nào để thúc đẩy biến đổi cơ cấu xã hội – giai cấp theo hướng tích cực?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mối quan hệ giữa xuất khẩu nông sản và nhập khẩu hàng tiêu dùng."
+      },
+      {
+        "id": "b",
+        "text": "Mối quan hệ giữa dân số đô thị và diện tích đất rừng phòng hộ."
+      },
+      {
+        "id": "c",
+        "text": "Mối quan hệ giữa cơ cấu dân tộc và quy mô doanh nghiệp tư nhân."
+      },
+      {
+        "id": "d",
+        "text": "Mối quan hệ giữa tăng trưởng kinh tế với đảm bảo tiến bộ, công bằng xã hội."
+      }
+    ],
+    "correctAnswerId": "d",
+    "explanation": "Slide 195 (trang 49) ghi nguyên văn phương hướng Một là: \"đẩy mạnh công nghiệp hóa, hiện đại hóa; giải quyết tốt mối quan hệ giữa tăng trưởng kinh tế với đảm bảo tiến bộ, công bằng xã hội tạo môi trường và điều kiện thúc đẩy biến đổi cơ cấu xã hội – giai cấp theo hướng tích cực.\"",
+    "optionExplanations": {
+      "a": "Sai. Đây chỉ là cán cân thương mại cụ thể, không phải mối quan hệ nêu ở Slide 195.",
+      "b": "Sai. Không có trong nội dung phương hướng Một là.",
+      "c": "Sai. Không phải cặp quan hệ được đề cập tại Slide 195.",
+      "d": "Đúng. Trùng khớp nguyên văn cặp quan hệ trọng tâm tại Slide 195 (trang 49)."
+    },
+    "relatedKnowledge": "Tăng trưởng kinh tế đi đôi với tiến bộ, công bằng xã hội là điều kiện tạo môi trường thúc đẩy CCXH-GC biến đổi theo hướng tích cực.",
+    "difficulty": "comprehension",
+    "questionType": "true_statement",
+    "sourcePage": 49,
+    "tags": ["phương hướng 1", "tăng trưởng kinh tế", "công bằng xã hội", "5.3.3"]
+  },
+  {
+    "id": "ch5-q052",
+    "chapterId": 5,
+    "sectionId": "ch5-5.3.2-3",
+    "question": "Tất cả các phương án sau đều thuộc 5 phương hướng cơ bản xây dựng cơ cấu xã hội – giai cấp và tăng cường liên minh ở Việt Nam (Slides 195–197), NGOẠI TRỪ phương án nào?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Xóa bỏ hoàn toàn kinh tế thị trường và tập trung hóa tuyệt đối mọi nguồn lực sản xuất vào khu vực nông nghiệp nhỏ."
+      },
+      {
+        "id": "b",
+        "text": "Xây dựng và thực hiện hệ thống chính sách xã hội tổng thể nhằm tác động tạo sự biến đổi tích cực cơ cấu xã hội, nhất là các chính sách liên quan đến CCXH-GC."
+      },
+      {
+        "id": "c",
+        "text": "Tạo sự đồng thuận và phát huy tinh thần đoàn kết thống nhất giữa các lực lượng trong khối liên minh và toàn xã hội."
+      },
+      {
+        "id": "d",
+        "text": "Đổi mới hoạt động của Đảng, Nhà nước, Mặt trận Tổ quốc Việt Nam nhằm tăng cường khối liên minh giai cấp, tầng lớp và xây dựng khối đại đoàn kết toàn dân."
+      }
+    ],
+    "correctAnswerId": "a",
+    "explanation": "Các phương án b, c, d lần lượt là phương hướng Hai là (Slide 196), Ba là và Năm là (Slide 197). Phương án a trái ngược hoàn toàn với phương hướng Bốn là (hoàn thiện thể chế kinh tế thị trường định hướng XHCN, đẩy mạnh KH-CN) và phương hướng Một là (đẩy mạnh CNH-HĐH).",
+    "optionExplanations": {
+      "a": "Đúng (là phương án NGOẠI TRỪ). Việt Nam chủ trương hoàn thiện thể chế KTTT định hướng XHCN và đẩy mạnh CNH-HĐH, không xóa bỏ KTTT hay quay về nông nghiệp nhỏ.",
+      "b": "Sai (thuộc phương hướng Hai là). Nêu tại Slide 196 (trang 49).",
+      "c": "Sai (thuộc phương hướng Ba là). Nêu tại Slide 197 (trang 50).",
+      "d": "Sai (thuộc phương hướng Năm là). Nêu tại Slide 197 (trang 50)."
+    },
+    "relatedKnowledge": "Slide 197 (trang 50) là slide cuối cùng của Chương 5, chứa trọn 3 phương hướng Ba là, Bốn là và Năm là.",
+    "difficulty": "comprehension",
+    "questionType": "false_statement",
+    "sourcePage": 50,
+    "tags": ["5 phương hướng", "phủ định", "NGOẠI TRỪ", "5.3.3"]
+  },
+  {
+    "id": "ch5-q053",
+    "chapterId": 5,
+    "sectionId": "ch5-5.3.2-3",
+    "question": "Tại một vùng chuyên canh nông nghiệp, nông dân góp ruộng đất và tổ chức sản xuất, nhà khoa học chuyển giao giống cây trồng mới, doanh nghiệp chế biến – bao tiêu đầu ra và Nhà nước hỗ trợ quy hoạch, tín dụng. Mô hình này là biểu hiện thực tiễn của yêu cầu nào trong liên minh kinh tế?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Chống âm mưu \"diễn biến hòa bình\" trên lĩnh vực tư tưởng."
+      },
+      {
+        "id": "b",
+        "text": "Xác định đúng tiềm lực, nhu cầu kinh tế của từng giai cấp và thực hiện hiệu quả việc liên kết \"4 nhà\" trong phát triển các lĩnh vực kinh tế."
+      },
+      {
+        "id": "c",
+        "text": "Đổi mới hoạt động của Mặt trận Tổ quốc Việt Nam trong công tác giám sát."
+      },
+      {
+        "id": "d",
+        "text": "Xây dựng nền văn hóa tiên tiến đậm đà bản sắc dân tộc."
+      }
+    ],
+    "correctAnswerId": "b",
+    "explanation": "Tình huống phản ánh sự phối hợp phát huy thế mạnh riêng của từng chủ thể (nông dân có ruộng đất, nhà khoa học, doanh nghiệp, Nhà nước), trực tiếp hiện thực hóa yêu cầu đầu tiên của liên minh kinh tế tại Slide 187 (trang 47): xác định tiềm lực, nhu cầu và thực hiện hiệu quả liên kết \"4 nhà\".",
+    "optionExplanations": {
+      "a": "Sai. Thuộc nội dung chính trị (Slide 191), không phải mô hình hợp tác sản xuất nông nghiệp.",
+      "b": "Đúng. Trùng khớp trực tiếp với nội dung Slide 187 (kèm chú thích ảnh 'Nông dân có ruộng đất').",
+      "c": "Sai. Đây là nội dung phương hướng Năm là (Slide 197), không phải trọng tâm mô hình liên kết sản xuất '4 nhà'.",
+      "d": "Sai. Thuộc nội dung văn hóa – xã hội (Slide 192)."
+    },
+    "relatedKnowledge": "Slide 187 đặt hình ảnh cánh đồng nông nghiệp kèm chú thích 'Nông dân có ruộng đất' ngay cạnh yêu cầu thực hiện hiệu quả liên kết '4 nhà'.",
+    "difficulty": "application",
+    "questionType": "scenario",
+    "sourcePage": 47,
+    "tags": ["tình huống", "liên kết 4 nhà", "nội dung kinh tế", "5.3.2"]
+  },
+  {
+    "id": "ch5-q054",
+    "chapterId": 5,
+    "sectionId": "ch5-5.3.2-3",
+    "question": "Nhà nước ban hành khung pháp lý mới cho kinh tế số, cải thiện môi trường kinh doanh theo cơ chế thị trường định hướng XHCN và tăng đầu tư nghiên cứu ứng dụng khoa học – công nghệ để công nhân, nông dân, trí thức, doanh nhân phát huy tốt vai trò của mình. Hoạt động này ứng với phương hướng thứ mấy trong Slides 195–197?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Phương hướng Hai là (Slide 196)."
+      },
+      {
+        "id": "b",
+        "text": "Phương hướng Ba là (Slide 197)."
+      },
+      {
+        "id": "c",
+        "text": "Phương hướng Bốn là (Slide 197)."
+      },
+      {
+        "id": "d",
+        "text": "Phương hướng Năm là (Slide 197)."
+      }
+    ],
+    "correctAnswerId": "c",
+    "explanation": "Slide 197 (trang 50) ghi nguyên văn phương hướng Bốn là: \"hoàn thiện thể chế kinh tế thị trường định hướng xã hội chủ nghĩa, đẩy mạnh phát triển khoa học và công nghệ, tạo môi trường và điều kiện thuận lợi để phát huy vai trò của các chủ thể trong khối liên minh.\"",
+    "optionExplanations": {
+      "a": "Sai. Phương hướng Hai là nói về xây dựng và thực hiện hệ thống chính sách xã hội tổng thể.",
+      "b": "Sai. Phương hướng Ba là nói về tạo sự đồng thuận và phát huy tinh thần đoàn kết thống nhất.",
+      "c": "Đúng. Tình huống ánh xạ chính xác hai động lực của phương hướng Bốn là: thể chế KTTT định hướng XHCN và KH-CN.",
+      "d": "Sai. Phương hướng Năm là nói về đổi mới hoạt động của Đảng, Nhà nước và Mặt trận Tổ quốc Việt Nam."
+    },
+    "relatedKnowledge": "Thứ tự 5 phương hướng (Slides 195–197): 1-CNH-HĐH & công bằng; 2-Chính sách XH tổng thể; 3-Đồng thuận & đoàn kết; 4-Thể chế KTTT & KH-CN; 5-Đổi mới Đảng, Nhà nước, MTTQVN.",
+    "difficulty": "application",
+    "questionType": "scenario",
+    "sourcePage": 50,
+    "tags": ["tình huống", "phương hướng 4", "KTTT định hướng XHCN", "KH-CN", "5.3.3"]
+  },
+  {
+    "id": "ch5-q055",
+    "chapterId": 5,
+    "sectionId": "ch5-5.3.2-3",
+    "question": "Trong bối cảnh chuyển dịch cơ cấu kinh tế mạnh mẽ kéo theo nguy cơ gia tăng chênh lệch thu nhập giữa các tầng lớp xã hội, phương án phối hợp giải pháp nào thể hiện ĐẦY ĐỦ và ĐỒNG BỘ nhất tinh thần 5 phương hướng cơ bản ở Slides 195–197 (trang 49–50)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tạm dừng công nghiệp hóa, hiện đại hóa để tập trung chia đều ngân sách an sinh xã hội giữa các giai cấp."
+      },
+      {
+        "id": "b",
+        "text": "Ưu tiên tăng trưởng kinh tế bằng mọi giá, chỉ xử lý vấn đề công bằng xã hội và đồng thuận sau khi kết thúc thời kỳ quá độ."
+      },
+      {
+        "id": "c",
+        "text": "Chỉ dựa vào hoạt động vận động của Mặt trận Tổ quốc Việt Nam, tách rời hoàn thiện thể chế kinh tế và phát triển khoa học – công nghệ."
+      },
+      {
+        "id": "d",
+        "text": "Kết hợp đẩy mạnh CNH-HĐH gắn tăng trưởng với tiến bộ, công bằng xã hội; thực thi hệ thống chính sách xã hội tổng thể; hoàn thiện thể chế KTTT định hướng XHCN và KH-CN; tạo đồng thuận đoàn kết và đổi mới đồng bộ hoạt động của Đảng, Nhà nước, MTTQVN."
+      }
+    ],
+    "correctAnswerId": "d",
+    "explanation": "Năm phương hướng ở Slides 195–197 tạo thành một chỉnh thể đồng bộ: (1) CNH-HĐH gắn tăng trưởng với tiến bộ, công bằng XH; (2) hệ thống chính sách xã hội tổng thể; (3) đồng thuận, đoàn kết; (4) thể chế KTTT định hướng XHCN & KH-CN; (5) đổi mới hoạt động của Đảng, Nhà nước, MTTQVN. Chỉ phương án d tích hợp đầy đủ các trụ cột này mà không rơi vào cực đoan.",
+    "optionExplanations": {
+      "a": "Sai. Tạm dừng CNH-HĐH đi ngược phương hướng Một là và yêu cầu xây dựng cơ sở vật chất – kỹ thuật cho CNXH.",
+      "b": "Sai. Tăng trưởng tách rời tiến bộ, công bằng xã hội trái với phương hướng Một là (Slide 195) và làm suy yếu sự đồng thuận.",
+      "c": "Sai. Phiến diện, tách rời vai trò đổi mới đồng bộ của Đảng – Nhà nước – MTTQVN khỏi thể chế kinh tế và KH-CN.",
+      "d": "Đúng. Kết hợp đồng bộ cả 5 phương hướng cơ bản (Slides 195–197) để định hướng CCXH-GC biến đổi tích cực và tăng cường khối đại đoàn kết toàn dân."
+    },
+    "relatedKnowledge": "Năm phương hướng ở mục 5.3.3 không hoạt động rời rạc mà bổ trợ nhau về kinh tế, thể chế, an sinh xã hội, đồng thuận tinh thần và thiết chế chính trị.",
+    "difficulty": "high_application",
+    "questionType": "scenario",
+    "sourcePage": 49,
+    "tags": ["vận dụng cao", "5 phương hướng", "giải pháp đồng bộ", "5.3.3"]
+  }
+]

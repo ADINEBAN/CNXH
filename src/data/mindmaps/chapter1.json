@@ -1,0 +1,308 @@
+{
+  "chapterId": 1,
+  "chapterTitle": "Chương 1: Nhập môn chủ nghĩa xã hội khoa học",
+  "root": {
+    "id": "ch1-mm-root",
+    "label": "Chương 1: Nhập môn CNXHKH",
+    "level": 0,
+    "summary": "Hệ thống kiến thức nền tảng về sự ra đời, các giai đoạn phát triển cơ bản và đối tượng, phương pháp, ý nghĩa nghiên cứu Chủ nghĩa xã hội khoa học (Slide 3–25).",
+    "sourcePage": 1,
+    "sectionId": "ch1-1.1.1",
+    "children": [
+      {
+        "id": "ch1-mm-1",
+        "label": "1.1. Sự ra đời của CNXHKH",
+        "level": 1,
+        "summary": "Hội tụ hoàn cảnh lịch sử khách quan thập niên 40 thế kỷ XIX và vai trò sáng lập quyết định của C. Mác, Ph. Ăngghen.",
+        "sourcePage": 2,
+        "sectionId": "ch1-1.1.1",
+        "children": [
+          {
+            "id": "ch1-mm-1-1",
+            "label": "1.1.1. Hoàn cảnh lịch sử ra đời",
+            "level": 2,
+            "summary": "Bao gồm điều kiện kinh tế – xã hội, tiền đề khoa học tự nhiên và tiền đề tư tưởng lý luận.",
+            "sourcePage": 2,
+            "sectionId": "ch1-1.1.1",
+            "children": [
+              {
+                "id": "ch1-mm-1-1-1",
+                "label": "Điều kiện kinh tế (thập niên 40 TK XIX)",
+                "level": 3,
+                "summary": "CM công nghiệp hoàn thành ở Anh, chuyển sang Pháp, Đức, tạo ra LLSX mới – nền đại công nghiệp.",
+                "sourcePage": 2,
+                "sectionId": "ch1-1.1.1"
+              },
+              {
+                "id": "ch1-mm-1-1-2",
+                "label": "Phong trào công nhân châu Âu",
+                "level": 3,
+                "summary": "Li-ông 1831 (\"Sống trong lao động hoặc chết trong chiến đấu\"), Li-ông 1834 (đòi lập nền cộng hòa), Hiến chương Anh (1836–1848), dệt Xi-lê-di Đức (1844).",
+                "sourcePage": 2,
+                "sectionId": "ch1-1.1.1"
+              },
+              {
+                "id": "ch1-mm-1-1-3",
+                "label": "3 phát minh khoa học tự nhiên",
+                "level": 3,
+                "summary": "Học thuyết Tiến hóa, Định luật Bảo toàn và chuyển hóa năng lượng, Học thuyết tế bào → khẳng định CNDVBC, CNDVLS và làm cơ sở phương pháp luận cho CNXHKH.",
+                "sourcePage": 3,
+                "sectionId": "ch1-1.1.1"
+              },
+              {
+                "id": "ch1-mm-1-1-4",
+                "label": "3 nguồn gốc tư tưởng lý luận",
+                "level": 3,
+                "summary": "Triết học cổ điển Đức (Ph. Hêghen 1770–1831, L. Phoiơbắc 1804–1872); KTCT cổ điển Anh (A. Smith 1723–1790, D. Ricardo 1772–1823); CNXH không tưởng – phê phán (Xanh Ximông 1760–1825, S. Phuriê 1772–1837, R. Oen 1771–1858).",
+                "sourcePage": 3,
+                "sectionId": "ch1-1.1.1"
+              }
+            ]
+          },
+          {
+            "id": "ch1-mm-1-2",
+            "label": "1.1.2. Vai trò của C. Mác & Ph. Ăngghen",
+            "level": 2,
+            "summary": "Bước chuyển lập trường, ba phát kiến vĩ đại và tác phẩm Tuyên ngôn của Đảng Cộng sản.",
+            "sourcePage": 3,
+            "sectionId": "ch1-1.1.2",
+            "children": [
+              {
+                "id": "ch1-mm-1-2-1",
+                "label": "Chuyển biến lập trường (1843 – 1844)",
+                "level": 3,
+                "summary": "Hai ông hoạt động chung; chuyển từ triết học duy tâm sang duy vật, từ cách mạng dân chủ sang lập trường CSCN.",
+                "sourcePage": 4,
+                "sectionId": "ch1-1.1.2"
+              },
+              {
+                "id": "ch1-mm-1-2-2",
+                "label": "3 phát kiến vĩ đại",
+                "level": 3,
+                "summary": "1) Học thuyết duy vật lịch sử (cốt lõi: hình thái KT–XH); 2) Học thuyết giá trị thặng dư; 3) Học thuyết sứ mệnh lịch sử thế giới của GCCN (khắc phục triệt để CNXH không tưởng – phê phán).",
+                "sourcePage": 4,
+                "sectionId": "ch1-1.1.2"
+              },
+              {
+                "id": "ch1-mm-1-2-3",
+                "label": "Tuyên ngôn của Đảng Cộng sản",
+                "level": 3,
+                "summary": "Đánh dấu sự ra đời của CNXHKH; tác phẩm kinh điển chủ yếu, Cương lĩnh chính trị, kim chỉ nam và ngọn cờ giải phóng loài người.",
+                "sourcePage": 4,
+                "sectionId": "ch1-1.1.2"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ch1-mm-2",
+        "label": "1.2. Các giai đoạn phát triển cơ bản",
+        "level": 1,
+        "summary": "Tiến trình phát triển lý luận và thực tiễn CNXHKH từ năm 1848 qua thời kỳ Mác – Ăngghen, V.I. Lênin đến đương đại.",
+        "sourcePage": 4,
+        "sectionId": "ch1-1.2.1",
+        "children": [
+          {
+            "id": "ch1-mm-2-1",
+            "label": "1.2.1. Mác & Ăngghen phát triển (1848 – 1895)",
+            "level": 2,
+            "summary": "Chia làm hai thời kỳ lấy Công xã Pari (1871) làm mốc và xác định sơ đồ thời kỳ quá độ lên CNCS.",
+            "sourcePage": 5,
+            "sectionId": "ch1-1.2.1",
+            "children": [
+              {
+                "id": "ch1-mm-2-1-1",
+                "label": "Thời kỳ 1848 – 1871 (Công xã Pari)",
+                "level": 3,
+                "summary": "Cách mạng không ngừng; nhà nước chuyên chính vô sản; liên minh giai cấp (C–N); chính đảng cách mạng của GCVS.",
+                "sourcePage": 5,
+                "sectionId": "ch1-1.2.1"
+              },
+              {
+                "id": "ch1-mm-2-1-2",
+                "label": "Sau Công xã Pari đến 1895",
+                "level": 3,
+                "summary": "Nhà nước kiểu mới; xây dựng chính Đảng của GCCN; thời kỳ quá độ lên CNCS; vấn đề gia đình.",
+                "sourcePage": 5,
+                "sectionId": "ch1-1.2.1"
+              },
+              {
+                "id": "ch1-mm-2-1-3",
+                "label": "Sơ đồ thời kỳ quá độ lên CNCS",
+                "level": 3,
+                "summary": "Hình thái KT-XH TBCN → Hình thái KT-XH CSCN gồm Giai đoạn thấp (= Thời kỳ quá độ lên CNCS) và Giai đoạn cao (CNCS).",
+                "sourcePage": 5,
+                "sectionId": "ch1-1.2.1"
+              }
+            ]
+          },
+          {
+            "id": "ch1-mm-2-2",
+            "label": "1.2.2. V.I. Lênin vận dụng & phát triển",
+            "level": 2,
+            "summary": "Vận dụng sáng tạo trong điều kiện mới qua hai thời kỳ trước và sau Cách mạng tháng Mười Nga.",
+            "sourcePage": 5,
+            "sectionId": "ch1-1.2.2",
+            "children": [
+              {
+                "id": "ch1-mm-2-2-1",
+                "label": "Công lao lớn nhất của Lênin",
+                "level": 3,
+                "summary": "Làm cho lý luận Chủ nghĩa xã hội khoa học trở thành hiện thực.",
+                "sourcePage": 5,
+                "sectionId": "ch1-1.2.2"
+              },
+              {
+                "id": "ch1-mm-2-2-2",
+                "label": "Trước CM tháng Mười Nga",
+                "level": 3,
+                "summary": "Chống trào lưu phi mác-xít; lý luận CM dân chủ tư sản kiểu mới; Đảng kiểu mới của GCCN; diễn biến CMXHCN.",
+                "sourcePage": 5,
+                "sectionId": "ch1-1.2.2"
+              },
+              {
+                "id": "ch1-mm-2-2-3",
+                "label": "Sau CM tháng Mười Nga",
+                "level": 3,
+                "summary": "Chính trị (dân chủ và chuyên chính vô sản); kinh tế (thành phần KT…); văn hóa, giáo dục…; biện pháp xây dựng CNXH.",
+                "sourcePage": 6,
+                "sectionId": "ch1-1.2.2"
+              }
+            ]
+          },
+          {
+            "id": "ch1-mm-2-3",
+            "label": "1.2.3. CNXH sau khi Lênin qua đời đến nay",
+            "level": 2,
+            "summary": "Sự vận dụng đa dạng CN Mác – Lênin gắn với tư tưởng đặc thù ở nhiều nước và thế kỷ XXI.",
+            "sourcePage": 6,
+            "sectionId": "ch1-1.2.3",
+            "children": [
+              {
+                "id": "ch1-mm-2-3-1",
+                "label": "Liên Xô & Trung Quốc",
+                "level": 3,
+                "summary": "Liên Xô (Stalin); Trung Quốc (TT Mao Trạch Đông, LL Đặng Tiểu Bình, 3 đại diện – Giang Trạch Dân, CNXH hài hòa – Hồ Cẩm Đào, 4 toàn diện / đặc sắc TQ thời đại mới – Tập Cận Bình).",
+                "sourcePage": 6,
+                "sectionId": "ch1-1.2.3"
+              },
+              {
+                "id": "ch1-mm-2-3-2",
+                "label": "Việt Nam, Lào, Cu Ba, Triều Tiên",
+                "level": 3,
+                "summary": "Việt Nam (TT Hồ Chí Minh); Lào (TT Cayxon Phômvihan); Cu Ba (TT Hoxemacti kết tinh ở Phiđen); Triều Tiên (Chủ thuyết Kim Nhật Thành).",
+                "sourcePage": 6,
+                "sectionId": "ch1-1.2.3"
+              },
+              {
+                "id": "ch1-mm-2-3-3",
+                "label": "CNXH thế kỷ XXI",
+                "level": 3,
+                "summary": "Kết hợp CN Mác – Lênin, TT Bôlivia và Kinh thánh…",
+                "sourcePage": 6,
+                "sectionId": "ch1-1.2.3"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ch1-mm-3",
+        "label": "1.3. Đối tượng, phương pháp & ý nghĩa",
+        "level": 1,
+        "summary": "Xác định phạm vi khoa học, hệ thống phương pháp và giá trị của môn học CNXHKH.",
+        "sourcePage": 6,
+        "sectionId": "ch1-1.3",
+        "children": [
+          {
+            "id": "ch1-mm-3-1",
+            "label": "1.3.1. Đối tượng nghiên cứu",
+            "level": 2,
+            "summary": "Quy luật chính trị – xã hội và phương thức đấu tranh hiện thực hóa sự chuyển biến từ CNTB lên CNXH và CNCS.",
+            "sourcePage": 6,
+            "sectionId": "ch1-1.3",
+            "children": [
+              {
+                "id": "ch1-mm-3-1-1",
+                "label": "Quy luật chính trị – xã hội của HT KT-XH CSCN",
+                "level": 3,
+                "summary": "Quy luật, tính quy luật chính trị – xã hội của quá trình phát sinh, hình thành, phát triển hình thái KT-XH CSCN mà giai đoạn thấp là CNXH.",
+                "sourcePage": 6,
+                "sectionId": "ch1-1.3"
+              },
+              {
+                "id": "ch1-mm-3-1-2",
+                "label": "Nguyên tắc, điều kiện, con đường & phương pháp đấu tranh",
+                "level": 3,
+                "summary": "Hoạt động đấu tranh cách mạng của GCCN và nhân dân lao động nhằm hiện thực hóa chuyển biến từ CNTB lên CNXH và CNCS.",
+                "sourcePage": 6,
+                "sectionId": "ch1-1.3"
+              }
+            ]
+          },
+          {
+            "id": "ch1-mm-3-2",
+            "label": "1.3.2. Bốn phương pháp nghiên cứu",
+            "level": 2,
+            "summary": "Hệ thống 4 phương pháp (nhóm phương pháp) đặc trưng của CNXHKH.",
+            "sourcePage": 6,
+            "sectionId": "ch1-1.3",
+            "children": [
+              {
+                "id": "ch1-mm-3-2-1",
+                "label": "Kết hợp lịch sử – lôgíc",
+                "level": 3,
+                "summary": "Phân tích hiện tượng chính trị – xã hội gắn với bối cảnh lịch sử cụ thể để khái quát bản chất, quy luật.",
+                "sourcePage": 6,
+                "sectionId": "ch1-1.3"
+              },
+              {
+                "id": "ch1-mm-3-2-2",
+                "label": "Khảo sát & phân tích chính trị – xã hội",
+                "level": 3,
+                "summary": "Tiếp cận trực tiếp thực tiễn chính trị – xã hội làm cơ sở đánh giá và tổng kết.",
+                "sourcePage": 6,
+                "sectionId": "ch1-1.3"
+              },
+              {
+                "id": "ch1-mm-3-2-3",
+                "label": "Phương pháp so sánh & liên ngành",
+                "level": 3,
+                "summary": "Đối chiếu các mô hình/giai đoạn (so sánh) và kết hợp nhiều ngành khoa học khác nhau (liên ngành).",
+                "sourcePage": 6,
+                "sectionId": "ch1-1.3"
+              }
+            ]
+          },
+          {
+            "id": "ch1-mm-3-3",
+            "label": "1.3.3. Ý nghĩa nghiên cứu CNXHKH",
+            "level": 2,
+            "summary": "Hai phương diện cốt lõi chốt lại toàn bộ Chương 1 (Slide 25).",
+            "sourcePage": 7,
+            "sectionId": "ch1-1.3",
+            "children": [
+              {
+                "id": "ch1-mm-3-3-1",
+                "label": "Về mặt lý luận",
+                "level": 3,
+                "summary": "Khung ý nghĩa thứ nhất trên Slide 25 (trang 7) – trang bị cơ sở nhận thức lý luận chính trị – xã hội.",
+                "sourcePage": 7,
+                "sectionId": "ch1-1.3"
+              },
+              {
+                "id": "ch1-mm-3-3-2",
+                "label": "Về mặt thực tiễn",
+                "level": 3,
+                "summary": "Khung ý nghĩa thứ hai trên Slide 25 (trang 7) – định hướng hoạt động thực tiễn xây dựng CNXH.",
+                "sourcePage": 7,
+                "sectionId": "ch1-1.3"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/((?!documents/|assets/|favicon.svg|apple-touch-icon.svg|manifest.webmanifest|sw.js|workbox-).*)",
+      "destination": "/index.html"
+    }
+  ]
+}

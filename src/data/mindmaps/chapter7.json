@@ -1,0 +1,325 @@
+{
+  "chapterId": 7,
+  "chapterTitle": "Chương 7: Vấn đề gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội",
+  "root": {
+    "id": "ch7-root",
+    "label": "Chương 7: Vấn đề gia đình trong TKQĐ lên CNXH",
+    "level": 0,
+    "summary": "Khái niệm, lịch sử, vị trí, chức năng của gia đình; 4 cơ sở xây dựng gia đình trong TKQĐ lên CNXH; sự biến đổi và 4 phương hướng phát triển gia đình Việt Nam.",
+    "sourcePage": 64,
+    "children": [
+      {
+        "id": "ch7-m1",
+        "label": "7.1. Khái niệm, vị trí và chức năng của gia đình",
+        "level": 1,
+        "summary": "Nền tảng lý luận cơ bản về bản chất, các hình thức lịch sử, 3 vị trí và 4 chức năng cơ bản của gia đình.",
+        "sourcePage": 64,
+        "sectionId": "ch7-7.1.1",
+        "children": [
+          {
+            "id": "ch7-m1-1",
+            "label": "7.1.1. Khái niệm & Hình thức lịch sử",
+            "level": 2,
+            "summary": "Định nghĩa cộng đồng xã hội đặc biệt, 2 mối quan hệ hình thành và 2 bảng hình thức hôn nhân, gia đình.",
+            "sourcePage": 64,
+            "sectionId": "ch7-7.1.1",
+            "children": [
+              {
+                "id": "ch7-m1-1-1",
+                "label": "3 cơ sở duy trì & 2 quan hệ hình thành",
+                "level": 3,
+                "summary": "Hôn nhân, huyết thống, nuôi dưỡng (+ quyền & nghĩa vụ); 2 quan hệ cơ bản hình thành là hôn nhân và huyết thống; gia đình hạt nhân là gia đình đơn.",
+                "sourcePage": 64,
+                "sectionId": "ch7-7.1.1"
+              },
+              {
+                "id": "ch7-m1-1-2",
+                "label": "4 hình thức hôn nhân trong lịch sử",
+                "level": 3,
+                "summary": "Monogamy (1 vợ 1 chồng), Polygyny (đa thê), Polyandry (đa phu — Tây Tạng, Nepal...), Group marriage (hôn nhân nhóm — nguyên thủy, sở hữu chung).",
+                "sourcePage": 64,
+                "sectionId": "ch7-7.1.1"
+              },
+              {
+                "id": "ch7-m1-1-3",
+                "label": "4 hình thức gia đình trong lịch sử",
+                "level": 3,
+                "summary": "Hạt nhân/đơn (quy mô nhỏ, độc lập cao), Mở rộng/truyền thống (nhiều thế hệ, phụ thuộc cao), Mẫu hệ (Minangkabau, Chăm xưa — quyền nữ), Phụ hệ (quyền nam).",
+                "sourcePage": 64,
+                "sectionId": "ch7-7.1.1"
+              }
+            ]
+          },
+          {
+            "id": "ch7-m1-2",
+            "label": "7.1.2. Ba vị trí của gia đình trong xã hội",
+            "level": 2,
+            "summary": "Mối quan hệ qua lại giữa cá nhân, gia đình và xã hội.",
+            "sourcePage": 65,
+            "sectionId": "ch7-7.1.2-3",
+            "children": [
+              {
+                "id": "ch7-m1-2-1",
+                "label": "Gia đình là tế bào của xã hội",
+                "level": 3,
+                "summary": "Là đơn vị cơ bản cấu thành nên xã hội.",
+                "sourcePage": 65,
+                "sectionId": "ch7-7.1.2-3"
+              },
+              {
+                "id": "ch7-m1-2-2",
+                "label": "Xã hội là môi trường của gia đình",
+                "level": 3,
+                "summary": "Xã hội là môi trường tồn tại và phát triển của gia đình.",
+                "sourcePage": 65,
+                "sectionId": "ch7-7.1.2-3"
+              },
+              {
+                "id": "ch7-m1-2-3",
+                "label": "Cầu nối giữa cá nhân với xã hội",
+                "level": 3,
+                "summary": "Gia đình là cầu nối gắn kết mỗi cá nhân với cộng đồng xã hội rộng lớn.",
+                "sourcePage": 65,
+                "sectionId": "ch7-7.1.2-3"
+              }
+            ]
+          },
+          {
+            "id": "ch7-m1-3",
+            "label": "7.1.3. Bốn chức năng cơ bản của gia đình",
+            "level": 2,
+            "summary": "4 chức năng cơ bản, nổi bật là chức năng đặc thù tái sản xuất ra con người.",
+            "sourcePage": 65,
+            "sectionId": "ch7-7.1.2-3",
+            "children": [
+              {
+                "id": "ch7-m1-3-1",
+                "label": "Sinh đẻ (tái sản xuất con người)",
+                "level": 3,
+                "summary": "Chức năng cơ bản, riêng có và đặc thù của gia đình, không một cộng đồng nào có thể thay thế.",
+                "sourcePage": 65,
+                "sectionId": "ch7-7.1.2-3"
+              },
+              {
+                "id": "ch7-m1-3-2",
+                "label": "Nuôi dưỡng, giáo dục",
+                "level": 3,
+                "summary": "Chăm sóc, nuôi dưỡng và hình thành nhân cách, tri thức cho các thành viên.",
+                "sourcePage": 65,
+                "sectionId": "ch7-7.1.2-3"
+              },
+              {
+                "id": "ch7-m1-3-3",
+                "label": "Kinh tế, tổ chức tiêu dùng",
+                "level": 3,
+                "summary": "Tạo lập nguồn lực vật chất và tổ chức đời sống tiêu dùng của hộ gia đình.",
+                "sourcePage": 65,
+                "sectionId": "ch7-7.1.2-3"
+              },
+              {
+                "id": "ch7-m1-3-4",
+                "label": "Tâm sinh lý, duy trì tình cảm gia đình",
+                "level": 3,
+                "summary": "Chức năng thỏa mãn nhu cầu tâm sinh lý và duy trì sự gắn bó tình cảm giữa các thành viên.",
+                "sourcePage": 65,
+                "sectionId": "ch7-7.1.2-3"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ch7-m2",
+        "label": "7.2. Cơ sở xây dựng gia đình trong TKQĐ lên CNXH",
+        "level": 1,
+        "summary": "4 cơ sở nền tảng về chính trị, kinh tế, văn hóa và chế độ hôn nhân tiến bộ.",
+        "sourcePage": 65,
+        "sectionId": "ch7-7.2",
+        "children": [
+          {
+            "id": "ch7-m2-1",
+            "label": "Cơ sở Chính trị - xã hội",
+            "level": 2,
+            "summary": "Nền tảng quyền lực nhà nước kiểu mới bảo vệ gia đình XHCN.",
+            "sourcePage": 66,
+            "sectionId": "ch7-7.2",
+            "children": [
+              {
+                "id": "ch7-m2-1-1",
+                "label": "Thiết lập Nhà nước XHCN",
+                "level": 3,
+                "summary": "Thiết lập chính quyền nhà nước của giai cấp công nhân và nhân dân lao động, nhà nước xã hội chủ nghĩa.",
+                "sourcePage": 66,
+                "sectionId": "ch7-7.2"
+              }
+            ]
+          },
+          {
+            "id": "ch7-m2-2",
+            "label": "Cơ sở Kinh tế - xã hội",
+            "level": 2,
+            "summary": "Phát triển LLSX gắn với QHSX mới XHCN và chế độ sở hữu XHCN về TLSX.",
+            "sourcePage": 66,
+            "sectionId": "ch7-7.2",
+            "children": [
+              {
+                "id": "ch7-m2-2-1",
+                "label": "Phát triển LLSX & QHSX mới XHCN",
+                "level": 3,
+                "summary": "Sự phát triển của lực lượng sản xuất tương ứng với quan hệ sản xuất mới, xã hội chủ nghĩa.",
+                "sourcePage": 66,
+                "sectionId": "ch7-7.2"
+              },
+              {
+                "id": "ch7-m2-2-2",
+                "label": "Sở hữu XHCN đối với TLSX",
+                "level": 3,
+                "summary": "Chế độ sở hữu xã hội chủ nghĩa đối với tư liệu sản xuất từng bước hình thành và củng cố.",
+                "sourcePage": 66,
+                "sectionId": "ch7-7.2"
+              }
+            ]
+          },
+          {
+            "id": "ch7-m2-3",
+            "label": "Cơ sở Văn hóa",
+            "level": 2,
+            "summary": "Nâng cao nền tảng tri thức, khoa học và giáo dục cho gia đình mới.",
+            "sourcePage": 66,
+            "sectionId": "ch7-7.2",
+            "children": [
+              {
+                "id": "ch7-m2-3-1",
+                "label": "Giáo dục, đào tạo & KH&CN",
+                "level": 3,
+                "summary": "Sự phát triển hệ thống giáo dục, đào tạo, khoa học và công nghệ.",
+                "sourcePage": 66,
+                "sectionId": "ch7-7.2"
+              }
+            ]
+          },
+          {
+            "id": "ch7-m2-4",
+            "label": "Chế độ hôn nhân tiến bộ",
+            "level": 2,
+            "summary": "3 nguyên tắc cốt lõi của quan hệ hôn nhân trong thời kỳ quá độ lên CNXH.",
+            "sourcePage": 66,
+            "sectionId": "ch7-7.2",
+            "children": [
+              {
+                "id": "ch7-m2-4-1",
+                "label": "Hôn nhân tự nguyện",
+                "level": 3,
+                "summary": "Xuất phát từ tình yêu, tất yếu dẫn đến tự nguyện và bao hàm quyền tự do ly hôn khi tình yêu giữa nam và nữ không còn nữa.",
+                "sourcePage": 66,
+                "sectionId": "ch7-7.2"
+              },
+              {
+                "id": "ch7-m2-4-2",
+                "label": "Một vợ một chồng, vợ chồng bình đẳng",
+                "level": 3,
+                "summary": "Xóa bỏ bất bình đẳng giới và đa thê, bảo đảm vị thế ngang nhau giữa vợ và chồng.",
+                "sourcePage": 66,
+                "sectionId": "ch7-7.2"
+              },
+              {
+                "id": "ch7-m2-4-3",
+                "label": "Đảm bảo về pháp lý",
+                "level": 3,
+                "summary": "Hôn nhân được pháp luật công nhận và bảo vệ (nhấn mạnh đặc biệt trong slide 264).",
+                "sourcePage": 66,
+                "sectionId": "ch7-7.2"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ch7-m3",
+        "label": "7.3. Xây dựng gia đình Việt Nam trong TKQĐ lên CNXH",
+        "level": 1,
+        "summary": "Thực trạng biến đổi của “gia đình quá độ” ở Việt Nam và 4 phương hướng xây dựng, phát triển.",
+        "sourcePage": 67,
+        "sectionId": "ch7-7.3.1",
+        "children": [
+          {
+            "id": "ch7-m3-1",
+            "label": "7.3.1. Sự biến đổi của gia đình Việt Nam",
+            "level": 2,
+            "summary": "Tính chất quá độ sang công nghiệp hiện đại và 3 phương diện biến đổi cơ bản.",
+            "sourcePage": 67,
+            "sectionId": "ch7-7.3.1",
+            "children": [
+              {
+                "id": "ch7-m3-1-1",
+                "label": "Tính chất “gia đình quá độ”",
+                "level": 3,
+                "summary": "Chuyển từ xã hội nông nghiệp cổ truyền sang công nghiệp hiện đại; cấu trúc truyền thống giải thể tất yếu, gia đình đơn/hạt nhân rất phổ biến ở cả đô thị và nông thôn.",
+                "sourcePage": 67,
+                "sectionId": "ch7-7.3.1"
+              },
+              {
+                "id": "ch7-m3-1-2",
+                "label": "Biến đổi quy mô, kết cấu",
+                "level": 3,
+                "summary": "Thu nhỏ quy mô, chuyển từ nhiều thế hệ sang gia đình hạt nhân 2 thế hệ.",
+                "sourcePage": 67,
+                "sectionId": "ch7-7.3.1"
+              },
+              {
+                "id": "ch7-m3-1-3",
+                "label": "Biến đổi các chức năng & quan hệ cơ bản",
+                "level": 3,
+                "summary": "Hai phương diện biến đổi song hành với quy mô kết cấu: sự biến đổi các chức năng và sự biến đổi quan hệ cơ bản của gia đình.",
+                "sourcePage": 67,
+                "sectionId": "ch7-7.3.1"
+              }
+            ]
+          },
+          {
+            "id": "ch7-m3-2",
+            "label": "7.3.2. Bốn phương hướng cơ bản xây dựng & phát triển",
+            "level": 2,
+            "summary": "4 định hướng lớn xây dựng và phát triển gia đình Việt Nam trong TKQĐ lên CNXH.",
+            "sourcePage": 67,
+            "sectionId": "ch7-7.3.2",
+            "children": [
+              {
+                "id": "ch7-m3-2-1",
+                "label": "Lãnh đạo của Đảng & nhận thức xã hội",
+                "level": 3,
+                "summary": "Tăng cường sự lãnh đạo của Đảng, nâng cao nhận thức của xã hội về xây dựng và phát triển gia đình Việt Nam.",
+                "sourcePage": 67,
+                "sectionId": "ch7-7.3.2"
+              },
+              {
+                "id": "ch7-m3-2-2",
+                "label": "Kế thừa truyền thống & tiếp thu tiến bộ",
+                "level": 3,
+                "summary": "Kế thừa những giá trị của gia đình truyền thống đồng thời tiếp thu những tiến bộ của nhân loại về gia đình.",
+                "sourcePage": 67,
+                "sectionId": "ch7-7.3.2"
+              },
+              {
+                "id": "ch7-m3-2-3",
+                "label": "Phong trào xây dựng gia đình văn hóa",
+                "level": 3,
+                "summary": "Tiếp tục phát triển và nâng cao chất lượng phong trào xây dựng gia đình văn hóa.",
+                "sourcePage": 67,
+                "sectionId": "ch7-7.3.2"
+              },
+              {
+                "id": "ch7-m3-2-4",
+                "label": "Xã hội hóa xây dựng, phát triển gia đình",
+                "level": 3,
+                "summary": "Xã hội hóa việc xây dựng và phát triển gia đình Việt Nam.",
+                "sourcePage": 67,
+                "sectionId": "ch7-7.3.2"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
