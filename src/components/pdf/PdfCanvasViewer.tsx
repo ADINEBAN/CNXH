@@ -27,8 +27,8 @@ export function PdfCanvasViewer({
   compact = false,
   onPageChange,
 }: PdfCanvasViewerProps) {
-  const [pageNumber, setPageNumber] = useState(Math.max(1, Math.min(67, initialPage)));
-  const [numPages, setNumPages] = useState(67);
+  const [pageNumber, setPageNumber] = useState(Math.max(1, Math.min(68, initialPage)));
+  const [numPages, setNumPages] = useState(68);
   const [scale, setScale] = useState(compact ? 1.15 : 1.3);
   const [loadingDoc, setLoadingDoc] = useState(true);
   const [renderingPage, setRenderingPage] = useState(false);

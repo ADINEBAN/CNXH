@@ -6,7 +6,7 @@
   "icon": "Layers",
   "accentColor": "#0EA5E9",
   "pdfStartPage": 18,
-  "pdfEndPage": 26,
+  "pdfEndPage": 27,
   "slideRange": "Slide 69 – 104",
   "description": "Hệ thống hóa lý luận Mác - Lênin về chủ nghĩa xã hội (4 cách tiếp cận, phân kỳ hình thái kinh tế - xã hội cộng sản chủ nghĩa, điều kiện kinh tế và chính trị - xã hội ra đời, 6 đặc trưng bản chất), thời kỳ quá độ lên chủ nghĩa xã hội (2 kiểu quá độ trực tiếp và gián tiếp, thực chất và đặc điểm đan xen trên 4 lĩnh vực) và con đường quá độ lên chủ nghĩa xã hội bỏ qua chế độ tư bản chủ nghĩa ở Việt Nam cùng mô hình 8 đặc trưng, 8 phương hướng theo Cương lĩnh 2011.",
   "abbreviations": [
@@ -121,7 +121,11 @@
       "id": "ch3-3.1.1-2",
       "code": "3.1.1 – 3.1.2",
       "title": "Chủ nghĩa xã hội – Giai đoạn đầu của hình thái KT-XH CSCN và Điều kiện ra đời",
-      "sourcePages": [18, 19, 20],
+      "sourcePages": [
+        18,
+        19,
+        20
+      ],
       "keywords": [
         "4 cách tiếp cận CNXH",
         "Quá trình lịch sử - tự nhiên",
@@ -163,7 +167,8 @@
             "Giai đoạn thấp: Thời kỳ quá độ lên chủ nghĩa cộng sản (Giai đoạn thấp = TKQĐ lên CNCS theo cách phân kỳ của C. Mác và Ph. Ăngghen).",
             "Giai đoạn cao: Xã hội cộng sản chủ nghĩa (CNCS)."
           ],
-          "sourcePage": 19
+          "sourcePage": 19,
+          "slideColor": "blue"
         },
         {
           "type": "paragraph",
@@ -208,7 +213,11 @@
       "id": "ch3-3.1.3",
       "code": "3.1.3",
       "title": "Những đặc trưng bản chất của chủ nghĩa xã hội",
-      "sourcePages": [20, 21, 22],
+      "sourcePages": [
+        20,
+        21,
+        22
+      ],
       "keywords": [
         "6 đặc trưng bản chất",
         "Giải phóng toàn diện",
@@ -239,7 +248,15 @@
             "Đặc trưng 5 (Slide 84 – tr. 21): Chủ nghĩa xã hội có nền văn hóa phát triển cao, kế thừa và phát huy những giá trị của văn hóa dân tộc và tinh hoa văn hóa nhân loại.",
             "Đặc trưng 6 (Slide 85 – tr. 22): Chủ nghĩa xã hội bảo đảm bình đẳng, đoàn kết giữa các dân tộc và có quan hệ hữu nghị, hợp tác với nhân dân các nước trên thế giới."
           ],
-          "sourcePage": 21
+          "sourcePage": 21,
+          "slideColor": "red",
+          "itemColors": {
+            "0": "red",
+            "1": "red",
+            "2": "red",
+            "4": "red",
+            "5": "red"
+          }
         },
         {
           "type": "callout",
@@ -260,7 +277,9 @@
       "id": "ch3-3.2.1",
       "code": "3.2.1",
       "title": "Tính tất yếu khách quan và thực chất của thời kỳ quá độ lên CNXH",
-      "sourcePages": [22],
+      "sourcePages": [
+        22
+      ],
       "keywords": [
         "Những cơn đau đẻ kéo dài",
         "Tính tất yếu khách quan",
@@ -332,7 +351,8 @@
             ],
             "sourcePage": 22
           },
-          "sourcePage": 22
+          "sourcePage": 22,
+          "slideColor": "blue"
         }
       ],
       "quickCheckQuestionIds": [
@@ -347,7 +367,10 @@
       "id": "ch3-3.2.2",
       "code": "3.2.2",
       "title": "Đặc điểm của thời kỳ quá độ lên chủ nghĩa xã hội",
-      "sourcePages": [22, 23],
+      "sourcePages": [
+        22,
+        23
+      ],
       "keywords": [
         "Đan xen cũ và mới",
         "Lâu dài gian khổ",
@@ -424,7 +447,10 @@
       "id": "ch3-3.3.1",
       "code": "3.3.1",
       "title": "Quá độ lên chủ nghĩa xã hội ở Việt Nam bỏ qua chế độ TBCN",
-      "sourcePages": [24, 25],
+      "sourcePages": [
+        24,
+        25
+      ],
       "keywords": [
         "Thuộc địa nửa phong kiến",
         "Lực lượng sản xuất rất thấp",
@@ -446,7 +472,8 @@
             "Bối cảnh khoa học - công nghệ (Slide 94 – tr. 24): Cuộc cách mạng khoa học và công nghệ hiện đại đang diễn ra mạnh mẽ.",
             "Bối cảnh quốc tế (Slide 95 – tr. 24): Các nước với chế độ xã hội và trình độ phát triển khác nhau cùng tồn tại, vừa hợp tác vừa đấu tranh, cạnh tranh gay gắt vì lợi ích quốc gia, dân tộc."
           ],
-          "sourcePage": 24
+          "sourcePage": 24,
+          "slideColor": "blue"
         },
         {
           "type": "list",
@@ -483,7 +510,10 @@
       "id": "ch3-3.3.2",
       "code": "3.3.2",
       "title": "Đặc trưng của CNXH và phương hướng xây dựng CNXH ở Việt Nam hiện nay",
-      "sourcePages": [25, 26],
+      "sourcePages": [
+        25,
+        26
+      ],
       "keywords": [
         "Cương lĩnh 1991",
         "Đại hội XI",
@@ -554,7 +584,8 @@
             "7. Có Nhà nước pháp quyền xã hội chủ nghĩa của nhân dân, do nhân dân, vì nhân dân do Đảng Cộng sản lãnh đạo.",
             "8. Có quan hệ hữu nghị, hợp tác với các nước trên thế giới."
           ],
-          "sourcePage": 26
+          "sourcePage": 26,
+          "slideColor": "blue"
         },
         {
           "type": "list",
@@ -890,5 +921,70 @@
       }
     ],
     "examDisclaimer": "Tài liệu ôn nhanh Chương 3 được biên soạn bám sát 100% nội dung PDF gốc trang 18 – 26 (Slide 69 – 104, GV Lương Xuân Thành). Lưu ý đặc biệt: Slide 104 (trang 26) bị thiếu mục phương hướng \"Bảy là\" (nhảy thẳng từ \"Sáu là\" sang \"Tám là\"); người học nên đối chiếu thêm Giáo trình CNXHKH chuẩn của Bộ GD&ĐT hoặc Văn kiện Đại hội XI để tránh thiếu sót nếu đề thi hỏi vượt ngoài phạm vi bản slide in."
-  }
+  },
+  "slideExamHighlights": [
+    {
+      "id": "ch3-hl-01",
+      "color": "blue",
+      "text": "Phân kỳ hình thái KT–XH CSCN: Giai đoạn thấp (TKQĐ lên CNCS theo Mác – Ăngghen; hoặc TKQĐ lên CNXH → CNXH theo V.I. Lênin) và Giai đoạn cao (CNCS).",
+      "sourcePage": 20,
+      "sectionId": "ch3-3.1.1-2"
+    },
+    {
+      "id": "ch3-hl-02",
+      "color": "red",
+      "text": "Đặc trưng 1: Chủ nghĩa xã hội giải phóng giai cấp, giải phóng dân tộc, giải phóng xã hội, giải phóng con người, tạo điều kiện để con người phát triển toàn diện.",
+      "sourcePage": 21,
+      "sectionId": "ch3-3.1.3"
+    },
+    {
+      "id": "ch3-hl-03",
+      "color": "red",
+      "text": "Đặc trưng 2 (phương diện kinh tế): Chủ nghĩa xã hội có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và chế độ công hữu về tư liệu sản xuất chủ yếu.",
+      "sourcePage": 21,
+      "sectionId": "ch3-3.1.3"
+    },
+    {
+      "id": "ch3-hl-04",
+      "color": "red",
+      "text": "Đặc trưng 3: Chủ nghĩa xã hội là xã hội do nhân dân lao động làm chủ.",
+      "sourcePage": 21,
+      "sectionId": "ch3-3.1.3"
+    },
+    {
+      "id": "ch3-hl-05",
+      "color": "red",
+      "text": "Đặc trưng 5: Chủ nghĩa xã hội có nền văn hóa phát triển cao, kế thừa và phát huy những giá trị của văn hóa dân tộc và tinh hoa văn hóa nhân loại.",
+      "sourcePage": 22,
+      "sectionId": "ch3-3.1.3"
+    },
+    {
+      "id": "ch3-hl-06",
+      "color": "red",
+      "text": "Đặc trưng 6: Chủ nghĩa xã hội bảo đảm bình đẳng, đoàn kết giữa các dân tộc và có quan hệ hữu nghị, hợp tác với nhân dân các nước trên thế giới.",
+      "sourcePage": 22,
+      "sectionId": "ch3-3.1.3"
+    },
+    {
+      "id": "ch3-hl-07",
+      "color": "blue",
+      "text": "Hai kiểu quá độ: Quá độ trực tiếp (từ CNTB lên CNCS ở những nước tư bản phát triển) và Quá độ gián tiếp (từ những nước tiền tư bản hoặc chưa qua CNTB phát triển).",
+      "sourcePage": 22,
+      "sectionId": "ch3-3.2.1"
+    },
+    {
+      "id": "ch3-hl-08",
+      "color": "blue",
+      "text": "Đặc trưng bối cảnh Việt Nam quá độ bỏ qua TBCN: Xuất phát từ xã hội thuộc địa, nửa phong kiến, LLSX rất thấp; Cuộc CM khoa học và công nghệ hiện đại diễn ra mạnh mẽ; Các nước có chế độ XH và trình độ khác nhau cùng tồn tại, vừa hợp tác vừa đấu tranh, cạnh tranh gay gắt vì lợi ích quốc gia, dân tộc.",
+      "sourcePage": 24,
+      "sectionId": "ch3-3.3.1"
+    },
+    {
+      "id": "ch3-hl-09",
+      "color": "blue",
+      "text": "8 đặc trưng của CNXH ở Việt Nam (Cương lĩnh 2011): (1) Dân giàu, Nước mạnh, Dân chủ, Công bằng, Văn minh; (2) Do nhân dân làm chủ; (3) Nền KT phát triển cao dựa trên LLSX hiện đại & QHSX tiến bộ, phù hợp; (4) Nền văn hóa tiên tiến, đậm đà bản sắc dân tộc; (5) Con người có cuộc sống ấm no, tự do, HP, PT toàn diện; (6) Các DT bình đẳng, đoàn kết, tôn trọng giúp nhau cùng phát triển; (7) Có NNPQ XHCN của ND, do ND, vì ND do ĐCS lãnh đạo; (8) Có quan hệ hữu nghị, hợp tác với các nước trên thế giới.",
+      "sourcePage": 26,
+      "sectionId": "ch3-3.3.2"
+    }
+  ]
 }

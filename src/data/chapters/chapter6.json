@@ -85,7 +85,11 @@
       "id": "ch6-6.1.1",
       "code": "6.1.1",
       "title": "Khái niệm, đặc trưng cơ bản của dân tộc",
-      "sourcePages": [50, 51, 52],
+      "sourcePages": [
+        50,
+        51,
+        52
+      ],
       "keywords": [
         "Thị tộc",
         "Bộ lạc",
@@ -105,7 +109,8 @@
           "type": "paragraph",
           "title": "Tiến trình hình thành cộng đồng dân tộc",
           "text": "Dân tộc là sản phẩm của một quá trình phát triển lâu dài của lịch sử xã hội loài người, phát triển tuần tự qua các hình thức cộng đồng người từ thấp đến cao: Thị tộc → Bộ lạc → Bộ tộc → Dân tộc. Sự biến đổi của phương thức sản xuất chính là nguyên nhân quyết định sự biến đổi của cộng đồng dân tộc.",
-          "sourcePage": 50
+          "sourcePage": 50,
+          "slideColor": "green"
         },
         {
           "type": "timeline",
@@ -144,7 +149,11 @@
           "sourcePage": 50,
           "table": {
             "title": "Sự hình thành dân tộc ở phương Tây và phương Đông (Slide 200)",
-            "headers": ["Tiêu chí", "Ở phương Tây", "Ở phương Đông"],
+            "headers": [
+              "Tiêu chí",
+              "Ở phương Tây",
+              "Ở phương Đông"
+            ],
             "rows": [
               [
                 "Thời điểm / Bối cảnh xuất hiện",
@@ -163,7 +172,8 @@
               ]
             ],
             "sourcePage": 50
-          }
+          },
+          "slideColor": "green"
         },
         {
           "type": "paragraph",
@@ -181,13 +191,15 @@
             "Thứ tư, có chung một nền văn hóa và tâm lý.",
             "Thứ năm, có chung một nhà nước (nhà nước dân tộc)."
           ],
-          "sourcePage": 51
+          "sourcePage": 51,
+          "slideColor": "green"
         },
         {
           "type": "paragraph",
           "title": "Khái niệm dân tộc theo nghĩa hẹp (Ethnie – Tộc người)",
           "text": "Theo nghĩa hẹp, dân tộc (ethnie) là khái niệm dùng để chỉ một cộng đồng tộc người được hình thành trong lịch sử, có mối liên hệ chặt chẽ và bền vững, có chung ý thức tự giác tộc người, ngôn ngữ và văn hóa. Ví dụ: Việt Nam gồm 54 dân tộc hay 54 tộc người.",
-          "sourcePage": 52
+          "sourcePage": 52,
+          "slideColor": "green"
         },
         {
           "type": "list",
@@ -197,7 +209,8 @@
             "Cộng đồng về văn hóa: Văn hóa bao gồm văn hóa vật thể và phi vật thể ở mỗi tộc người, phản ánh truyền thống, lối sống, phong tục, tập quán, tín ngưỡng, tôn giáo của tộc người đó.",
             "Ý thức tự giác tộc người: Đây là tiêu chí quan trọng nhất để phân định một tộc người và có vị trí quyết định đối với sự tồn tại và phát triển của mỗi tộc người."
           ],
-          "sourcePage": 52
+          "sourcePage": 52,
+          "slideColor": "green"
         },
         {
           "type": "table",
@@ -205,7 +218,11 @@
           "sourcePage": 52,
           "table": {
             "title": "Phân biệt dân tộc nghĩa rộng (nation) và nghĩa hẹp (ethnie)",
-            "headers": ["Tiêu chí", "Dân tộc theo nghĩa rộng (Nation)", "Dân tộc theo nghĩa hẹp (Ethnie)"],
+            "headers": [
+              "Tiêu chí",
+              "Dân tộc theo nghĩa rộng (Nation)",
+              "Dân tộc theo nghĩa hẹp (Ethnie)"
+            ],
             "rows": [
               [
                 "Đối tượng chỉ định",
@@ -239,13 +256,15 @@
               ]
             ],
             "sourcePage": 52
-          }
+          },
+          "slideColor": "green"
         },
         {
           "type": "callout",
           "title": "Điểm hay nhầm trong đề thi",
           "text": "Cần phân biệt rạch ròi 3 cụm từ khóa: (1) Đặc trưng QUAN TRỌNG NHẤT của dân tộc nghĩa rộng (nation) là 'có chung một phương thức sinh hoạt kinh tế'; (2) Tiêu chí CƠ BẢN để phân biệt các tộc người (ethnie) là 'cộng đồng về ngôn ngữ'; (3) Tiêu chí QUAN TRỌNG NHẤT để phân định một tộc người (ethnie) là 'ý thức tự giác tộc người'.",
-          "sourcePage": 52
+          "sourcePage": 52,
+          "slideColor": "green"
         },
         {
           "type": "example_ai",
@@ -254,13 +273,22 @@
           "sourcePage": 52
         }
       ],
-      "quickCheckQuestionIds": ["ch6-q001", "ch6-q004", "ch6-q007", "ch6-q010", "ch6-q012"]
+      "quickCheckQuestionIds": [
+        "ch6-q001",
+        "ch6-q004",
+        "ch6-q007",
+        "ch6-q010",
+        "ch6-q012"
+      ]
     },
     {
       "id": "ch6-6.1.2",
       "code": "6.1.2",
       "title": "Chủ nghĩa Mác – Lênin về vấn đề dân tộc",
-      "sourcePages": [53, 54],
+      "sourcePages": [
+        53,
+        54
+      ],
       "keywords": [
         "Hai xu hướng khách quan",
         "Tách ra độc lập",
@@ -286,7 +314,8 @@
           "type": "paragraph",
           "title": "1.2.1. Hai xu hướng khách quan của sự phát triển quan hệ dân tộc",
           "text": "Nghiên cứu vấn đề dân tộc, chủ nghĩa Mác – Lênin phát hiện hai xu hướng khách quan của sự phát triển quan hệ dân tộc: (1) Xu hướng thứ nhất, cộng đồng dân cư muốn tách ra để hình thành cộng đồng dân tộc độc lập; (2) Xu hướng thứ hai, các dân tộc trong từng quốc gia, thậm chí các dân tộc ở nhiều quốc gia muốn liên hiệp lại với nhau.",
-          "sourcePage": 53
+          "sourcePage": 53,
+          "slideColor": "green"
         },
         {
           "type": "table",
@@ -294,7 +323,11 @@
           "sourcePage": 53,
           "table": {
             "title": "Hai xu hướng khách quan trong quan hệ dân tộc (Slide 209 – 211)",
-            "headers": ["Xu hướng", "Nội dung cốt lõi", "Biểu hiện & Minh họa trong slide"],
+            "headers": [
+              "Xu hướng",
+              "Nội dung cốt lõi",
+              "Biểu hiện & Minh họa trong slide"
+            ],
             "rows": [
               [
                 "Xu hướng thứ nhất (Tách ra độc lập)",
@@ -308,7 +341,8 @@
               ]
             ],
             "sourcePage": 53
-          }
+          },
+          "slideColor": "green"
         },
         {
           "type": "list",
@@ -318,7 +352,8 @@
             "Hai là: Các dân tộc được quyền tự quyết — Đó là quyền của các dân tộc tự quyết định lấy vận mệnh của dân tộc mình, quyền tự lựa chọn chế độ chính trị và con đường phát triển của dân tộc mình.",
             "Ba là: Liên hiệp công nhân tất cả các dân tộc — Phản ánh sự thống nhất giữa giải phóng dân tộc và giải phóng giai cấp; phản ánh sự gắn bó chặt chẽ giữa tinh thần của chủ nghĩa yêu nước và chủ nghĩa quốc tế chân chính."
           ],
-          "sourcePage": 54
+          "sourcePage": 54,
+          "slideColor": "green"
         },
         {
           "type": "example_ai",
@@ -327,13 +362,22 @@
           "sourcePage": 53
         }
       ],
-      "quickCheckQuestionIds": ["ch6-q014", "ch6-q016", "ch6-q018", "ch6-q020", "ch6-q022"]
+      "quickCheckQuestionIds": [
+        "ch6-q014",
+        "ch6-q016",
+        "ch6-q018",
+        "ch6-q020",
+        "ch6-q022"
+      ]
     },
     {
       "id": "ch6-6.1.3",
       "code": "6.1.3",
       "title": "Dân tộc và quan hệ dân tộc ở Việt Nam",
-      "sourcePages": [54, 55],
+      "sourcePages": [
+        54,
+        55
+      ],
       "keywords": [
         "6 đặc điểm dân tộc Việt Nam",
         "Chênh lệch số dân",
@@ -363,7 +407,8 @@
             "Thứ năm: Các dân tộc Việt Nam có truyền thống đoàn kết gắn bó lâu đời trong cộng đồng dân tộc – quốc gia thống nhất. Đặc trưng này được hình thành do yêu cầu của quá trình cải biến tự nhiên và nhu cầu phải hợp sức, hợp quần để cùng đấu tranh chống ngoại xâm nên dân tộc Việt Nam đã hình thành từ rất sớm và tạo ra độ kết dính cao giữa các dân tộc.",
             "Thứ sáu: Mỗi dân tộc có bản sắc văn hóa riêng, góp phần tạo nên sự phong phú, đa dạng của nền văn hóa Việt Nam thống nhất."
           ],
-          "sourcePage": 55
+          "sourcePage": 55,
+          "slideColor": "green"
         },
         {
           "type": "list",
@@ -383,7 +428,10 @@
           "sourcePage": 55,
           "table": {
             "title": "Nội dung chính sách dân tộc trên 4 lĩnh vực (Slide 220)",
-            "headers": ["Lĩnh vực", "Nội dung cơ bản theo slide"],
+            "headers": [
+              "Lĩnh vực",
+              "Nội dung cơ bản theo slide"
+            ],
             "rows": [
               [
                 "Về chính trị",
@@ -403,7 +451,8 @@
               ]
             ],
             "sourcePage": 55
-          }
+          },
+          "slideColor": "green"
         },
         {
           "type": "example_ai",
@@ -412,13 +461,25 @@
           "sourcePage": 55
         }
       ],
-      "quickCheckQuestionIds": ["ch6-q024", "ch6-q027", "ch6-q029", "ch6-q031", "ch6-q033"]
+      "quickCheckQuestionIds": [
+        "ch6-q024",
+        "ch6-q027",
+        "ch6-q029",
+        "ch6-q031",
+        "ch6-q033"
+      ]
     },
     {
       "id": "ch6-6.2.1.1",
       "code": "6.2.1.1",
       "title": "Bản chất, nguồn gốc và tính chất của tôn giáo",
-      "sourcePages": [56, 57, 58, 59, 60],
+      "sourcePages": [
+        56,
+        57,
+        58,
+        59,
+        60
+      ],
       "keywords": [
         "Hình thái ý thức xã hội",
         "Phản ánh hư ảo",
@@ -441,14 +502,26 @@
           "type": "paragraph",
           "title": "Khái niệm tôn giáo theo chủ nghĩa Mác – Lênin",
           "text": "Chủ nghĩa Mác – Lênin cho rằng tôn giáo là một hình thái ý thức xã hội phản ánh hư ảo hiện thực khách quan. Trong các tôn giáo cụ thể, những lực lượng tự nhiên và xã hội chi phối đời sống con người được thần thánh hóa (slide minh họa hình ảnh Phật, Chúa và Thần Brahma – Phạm Thiên theo thần thoại Hindu là người sáng tạo và lèo lái vũ trụ).",
-          "sourcePage": 56
+          "sourcePage": 56,
+          "slideColor": "green"
         },
         {
           "type": "quote",
           "title": "Định nghĩa của Ph.Ăngghen về tôn giáo (Slide 223)",
           "text": "Tất cả mọi tôn giáo chẳng qua chỉ là sự phản ánh hư ảo vào trong đầu óc con người - của những lực lượng bên ngoài chi phối cuộc sống của họ, chỉ là sự phản ánh trong đó những lực lượng ở trần thế đã mang những hình thức của lực lượng siêu trần thế.",
           "author": "Ph.Ăngghen",
-          "sourcePage": 56
+          "sourcePage": 56,
+          "slideColor": "green",
+          "highlights": [
+            {
+              "text": "sự phản ánh hư ảo vào trong đầu óc con người",
+              "color": "red"
+            },
+            {
+              "text": "lực lượng ở trần thế đã mang những hình thức của lực lượng siêu trần thế",
+              "color": "red"
+            }
+          ]
         },
         {
           "type": "list",
@@ -468,7 +541,11 @@
           "sourcePage": 57,
           "table": {
             "title": "Phân biệt Tôn giáo, Tín ngưỡng và Mê tín dị đoan",
-            "headers": ["Khái niệm", "Bản chất & Đặc điểm chính", "Mối quan hệ / Ví dụ"],
+            "headers": [
+              "Khái niệm",
+              "Bản chất & Đặc điểm chính",
+              "Mối quan hệ / Ví dụ"
+            ],
             "rows": [
               [
                 "Tôn giáo",
@@ -487,7 +564,8 @@
               ]
             ],
             "sourcePage": 57
-          }
+          },
+          "slideColor": "green"
         },
         {
           "type": "list",
@@ -497,7 +575,8 @@
             "Tôn giáo là một hiện tượng xã hội – văn hóa do con người sáng tạo ra.",
             "Về phương diện thế giới quan, về cơ bản, các tôn giáo mang thế giới quan duy tâm."
           ],
-          "sourcePage": 58
+          "sourcePage": 58,
+          "slideColor": "green"
         },
         {
           "type": "list",
@@ -507,7 +586,8 @@
             "Nguồn gốc nhận thức: Ở một giai đoạn lịch sử nhất định, nhận thức của con người về tự nhiên, xã hội và bản thân có giới hạn. Khi khoảng cách giữa 'biết' và 'chưa biết' còn tồn tại, hoặc ngay cả khi khoa học đã chứng minh nhưng do trình độ dân trí thấp chưa nhận thức đầy đủ, đó vẫn là mảnh đất cho tôn giáo tồn tại. Thực chất nguồn gốc nhận thức là sự tuyệt đối hóa, sự cường điệu mặt chủ thể của nhận thức con người, biến nội dung khách quan thành cái siêu nhiên, thần thánh.",
             "Nguồn gốc tâm lý: Sự sợ hãi trước những hiện tượng tự nhiên, xã hội, hay trong lúc ốm đau, bệnh tật; những may, rủi bất ngờ xảy ra; hoặc tâm lý muốn được bình yên khi làm việc lớn (ví dụ: ma chay, cưới xin, làm nhà, khởi đầu sự nghiệp kinh doanh...)."
           ],
-          "sourcePage": 59
+          "sourcePage": 59,
+          "slideColor": "green"
         },
         {
           "type": "list",
@@ -517,7 +597,8 @@
             "Tính quần chúng: Tôn giáo là một hiện tượng xã hội phổ biến ở tất cả các dân tộc, quốc gia, châu lục.",
             "Tính chính trị: Khi các giai cấp bóc lột, thống trị sử dụng tôn giáo để phục vụ cho lợi ích giai cấp mình, chống lại các giai cấp lao động và tiến bộ xã hội, tôn giáo mang tính chính trị tiêu cực, phản tiến bộ."
           ],
-          "sourcePage": 60
+          "sourcePage": 60,
+          "slideColor": "green"
         },
         {
           "type": "example_ai",
@@ -526,13 +607,22 @@
           "sourcePage": 57
         }
       ],
-      "quickCheckQuestionIds": ["ch6-q035", "ch6-q039", "ch6-q042", "ch6-q045", "ch6-q048"]
+      "quickCheckQuestionIds": [
+        "ch6-q035",
+        "ch6-q039",
+        "ch6-q042",
+        "ch6-q045",
+        "ch6-q048"
+      ]
     },
     {
       "id": "ch6-6.2.1.2",
       "code": "6.2.1.2",
       "title": "Nguyên tắc giải quyết vấn đề tôn giáo trong thời kỳ quá độ lên CNXH",
-      "sourcePages": [60, 61],
+      "sourcePages": [
+        60,
+        61
+      ],
       "keywords": [
         "4 nguyên tắc giải quyết vấn đề tôn giáo",
         "Tự do tín ngưỡng và không tín ngưỡng",
@@ -551,7 +641,8 @@
             "Phân biệt hai mặt chính trị và tư tưởng, tín ngưỡng tôn giáo và lợi dụng tín ngưỡng tôn giáo trong quá trình giải quyết vấn đề tôn giáo.",
             "Quan điểm lịch sử cụ thể trong giải quyết vấn đề tôn giáo, tín ngưỡng."
           ],
-          "sourcePage": 61
+          "sourcePage": 61,
+          "slideColor": "green"
         },
         {
           "type": "table",
@@ -559,7 +650,11 @@
           "sourcePage": 61,
           "table": {
             "title": "Tóm tắt 4 nguyên tắc giải quyết vấn đề tôn giáo (Slide 240 – 244)",
-            "headers": ["STT", "Nguyên tắc", "Trọng tâm ghi nhớ"],
+            "headers": [
+              "STT",
+              "Nguyên tắc",
+              "Trọng tâm ghi nhớ"
+            ],
             "rows": [
               [
                 "1",
@@ -583,7 +678,8 @@
               ]
             ],
             "sourcePage": 61
-          }
+          },
+          "slideColor": "green"
         },
         {
           "type": "example_ai",
@@ -592,13 +688,22 @@
           "sourcePage": 61
         }
       ],
-      "quickCheckQuestionIds": ["ch6-q051", "ch6-q052", "ch6-q053", "ch6-q054", "ch6-q055"]
+      "quickCheckQuestionIds": [
+        "ch6-q051",
+        "ch6-q052",
+        "ch6-q053",
+        "ch6-q054",
+        "ch6-q055"
+      ]
     },
     {
       "id": "ch6-6.2.2",
       "code": "6.2.2",
       "title": "Đặc điểm tôn giáo ở Việt Nam",
-      "sourcePages": [62, 63],
+      "sourcePages": [
+        62,
+        63
+      ],
       "keywords": [
         "5 đặc điểm tôn giáo ở Việt Nam",
         "Quốc gia nhiều tôn giáo",
@@ -619,7 +724,8 @@
             "Thứ tư: Hàng ngũ chức sắc các tôn giáo có vai trò, vị trí quan trọng trong giáo hội, có uy tín, ảnh hưởng với tín đồ.",
             "Thứ năm: Các tôn giáo ở Việt Nam đều có quan hệ với các tổ chức, cá nhân tôn giáo ở nước ngoài."
           ],
-          "sourcePage": 63
+          "sourcePage": 63,
+          "slideColor": "green"
         },
         {
           "type": "needs_check",
@@ -634,13 +740,22 @@
           "sourcePage": 62
         }
       ],
-      "quickCheckQuestionIds": ["ch6-q057", "ch6-q058", "ch6-q059", "ch6-q060", "ch6-q061"]
+      "quickCheckQuestionIds": [
+        "ch6-q057",
+        "ch6-q058",
+        "ch6-q059",
+        "ch6-q060",
+        "ch6-q061"
+      ]
     },
     {
       "id": "ch6-6.3",
       "code": "6.3",
       "title": "Quan hệ giữa dân tộc và tôn giáo ở Việt Nam",
-      "sourcePages": [63, 64],
+      "sourcePages": [
+        63,
+        64
+      ],
       "keywords": [
         "Quan hệ dân tộc và tôn giáo",
         "Cộng đồng quốc gia – dân tộc thống nhất",
@@ -661,7 +776,8 @@
             "Quan hệ dân tộc và tôn giáo ở Việt Nam chịu sự chi phối mạnh mẽ bởi tín ngưỡng truyền thống. Ở cấp độ gia đình, thờ cúng tổ tiên là hoạt động phổ biến, thậm chí trở thành truyền thống, nét đẹp văn hóa của mỗi gia đình, dòng họ; đồng thời là sợi dây kết dính các thành viên trong dòng họ, dòng tộc, kể cả họ có thể sinh sống ở mọi miền của đất nước.",
             "Các hiện tượng tôn giáo mới có xu hướng phát triển mạnh tác động đến đời sống cộng đồng và khối đại đoàn kết toàn dân tộc."
           ],
-          "sourcePage": 63
+          "sourcePage": 63,
+          "slideColor": "green"
         },
         {
           "type": "list",
@@ -679,7 +795,10 @@
           "sourcePage": 64,
           "table": {
             "title": "Liên kết đặc điểm và định hướng giải quyết quan hệ dân tộc – tôn giáo ở Việt Nam",
-            "headers": ["Đặc điểm thực tiễn (6.3.1)", "Định hướng giải quyết tương ứng (6.3.2)"],
+            "headers": [
+              "Đặc điểm thực tiễn (6.3.1)",
+              "Định hướng giải quyết tương ứng (6.3.2)"
+            ],
             "rows": [
               [
                 "Quốc gia đa dân tộc, đa tôn giáo; quan hệ dân tộc – tôn giáo thiết lập và củng cố trên cơ sở cộng đồng quốc gia – dân tộc thống nhất.",
@@ -695,7 +814,8 @@
               ]
             ],
             "sourcePage": 64
-          }
+          },
+          "slideColor": "green"
         },
         {
           "type": "example_ai",
@@ -704,7 +824,13 @@
           "sourcePage": 63
         }
       ],
-      "quickCheckQuestionIds": ["ch6-q063", "ch6-q065", "ch6-q066", "ch6-q068", "ch6-q069"]
+      "quickCheckQuestionIds": [
+        "ch6-q063",
+        "ch6-q065",
+        "ch6-q066",
+        "ch6-q068",
+        "ch6-q069"
+      ]
     }
   ],
   "summary": {
@@ -925,20 +1051,48 @@
     "distinctionTables": [
       {
         "title": "Nhớ nhanh: Phương Tây vs Phương Đông (Hình thành dân tộc)",
-        "headers": ["Khía cạnh", "Phương Tây", "Phương Đông"],
+        "headers": [
+          "Khía cạnh",
+          "Phương Tây",
+          "Phương Đông"
+        ],
         "rows": [
-          ["Điều kiện hình thành", "PTSX TBCN xác lập thay thế PTSX phong kiến", "Nền văn hóa & tâm lý dân tộc phát triển tương đối chín muồi"],
-          ["Đặc điểm kinh tế", "Kinh tế TBCN phát triển", "Cộng đồng kinh tế đạt mức độ nhất định nhưng còn kém phát triển, phân tán"]
+          [
+            "Điều kiện hình thành",
+            "PTSX TBCN xác lập thay thế PTSX phong kiến",
+            "Nền văn hóa & tâm lý dân tộc phát triển tương đối chín muồi"
+          ],
+          [
+            "Đặc điểm kinh tế",
+            "Kinh tế TBCN phát triển",
+            "Cộng đồng kinh tế đạt mức độ nhất định nhưng còn kém phát triển, phân tán"
+          ]
         ],
         "sourcePage": 50
       },
       {
         "title": "Nhớ nhanh: 3 cặp khái niệm dễ nhầm về Tôn giáo",
-        "headers": ["Khái niệm", "Từ khóa nhận diện cốt lõi", "Ví dụ / Hệ quả"],
+        "headers": [
+          "Khái niệm",
+          "Từ khóa nhận diện cốt lõi",
+          "Ví dụ / Hệ quả"
+        ],
         "rows": [
-          ["Tôn giáo", "5 tiêu chí thực thể XH (niềm tin, giáo thuyết, cơ sở thờ tự, nhân sự, tín đồ)", "Công giáo, Tin lành, Phật giáo..."],
-          ["Tín ngưỡng", "Niềm tin, ngưỡng mộ trước lực lượng linh thiêng cầu che chở; giao thoa với tôn giáo", "Thờ cúng tổ tiên, Thờ anh hùng dân tộc, Thờ Mẫu"],
-          ["Mê tín dị đoan", "Mê muội, cuồng tín → hành vi cực đoan, sai lệch quá mức, trái văn hóa/đạo đức/pháp luật", "Gây tổn hại cho cá nhân, xã hội và cộng đồng"]
+          [
+            "Tôn giáo",
+            "5 tiêu chí thực thể XH (niềm tin, giáo thuyết, cơ sở thờ tự, nhân sự, tín đồ)",
+            "Công giáo, Tin lành, Phật giáo..."
+          ],
+          [
+            "Tín ngưỡng",
+            "Niềm tin, ngưỡng mộ trước lực lượng linh thiêng cầu che chở; giao thoa với tôn giáo",
+            "Thờ cúng tổ tiên, Thờ anh hùng dân tộc, Thờ Mẫu"
+          ],
+          [
+            "Mê tín dị đoan",
+            "Mê muội, cuồng tín → hành vi cực đoan, sai lệch quá mức, trái văn hóa/đạo đức/pháp luật",
+            "Gây tổn hại cho cá nhân, xã hội và cộng đồng"
+          ]
         ],
         "sourcePage": 57
       }
@@ -986,5 +1140,98 @@
       }
     ],
     "examDisclaimer": "Tài liệu ôn cấp tốc này được tổng hợp bám sát 100% nội dung Chương 6 từ slide bài giảng gốc (trang 50–64, slide 198–253). Các mục gắn nhãn [Ví dụ minh họa AI] chỉ nhằm hỗ trợ hiểu bản chất và không thay thế giáo trình chính thức hoặc đề cương ôn tập của giảng viên."
-  }
+  },
+  "slideExamHighlights": [
+    {
+      "id": "ch6-hl-01",
+      "color": "green",
+      "text": "Sự biến đổi của phương thức sản xuất chính là nguyên nhân quyết định sự biến đổi của cộng đồng dân tộc (Thị tộc → Bộ lạc → Bộ tộc → Dân tộc). Phương Tây: PTSX TBCN thay thế PK; Phương Đông: trên cơ sở nền văn hóa, tâm lý dân tộc chín muồi và cộng đồng kinh tế còn kém phát triển, phân tán.",
+      "sourcePage": 51,
+      "sectionId": "ch6-6.1.1"
+    },
+    {
+      "id": "ch6-hl-02",
+      "color": "green",
+      "text": "Dân tộc theo nghĩa rộng (nation): Cộng đồng người ổn định làm thành nhân dân một nước, có lãnh thổ riêng, nền kinh tế thống nhất, ngôn ngữ chung và ý thức về sự thống nhất... Đặc trưng quan trọng nhất: có chung một phương thức sinh hoạt kinh tế.",
+      "sourcePage": 51,
+      "sectionId": "ch6-6.1.1"
+    },
+    {
+      "id": "ch6-hl-03",
+      "color": "green",
+      "text": "Dân tộc theo nghĩa hẹp (ethnie, VD: Việt Nam gồm 54 dân tộc) và 3 đặc trưng: Cộng đồng ngôn ngữ (tiêu chí cơ bản để phân biệt các tộc người); Cộng đồng văn hóa (vật thể & phi vật thể); Ý thức tự giác tộc người (tiêu chí quan trọng nhất để phân định và quyết định sự tồn tại, phát triển của tộc người).",
+      "sourcePage": 53,
+      "sectionId": "ch6-6.1.1"
+    },
+    {
+      "id": "ch6-hl-04",
+      "color": "green",
+      "text": "Hai xu hướng khách quan của quan hệ dân tộc: (1) Cộng đồng dân cư muốn tách ra để hình thành cộng đồng dân tộc độc lập; (2) Các dân tộc trong từng quốc gia, thậm chí ở nhiều quốc gia muốn liên hiệp lại với nhau.",
+      "sourcePage": 53,
+      "sectionId": "ch6-6.1.2"
+    },
+    {
+      "id": "ch6-hl-05",
+      "color": "green",
+      "text": "Cương lĩnh dân tộc của chủ nghĩa Mác – Lênin (3 nội dung): (1) Các dân tộc hoàn toàn bình đẳng (quyền thiêng liêng); (2) Các dân tộc được quyền tự quyết; (3) Liên hiệp công nhân tất cả các dân tộc (thống nhất giải phóng dân tộc & giai cấp, gắn bó chủ nghĩa yêu nước & quốc tế chân chính).",
+      "sourcePage": 54,
+      "sectionId": "ch6-6.1.2"
+    },
+    {
+      "id": "ch6-hl-06",
+      "color": "green",
+      "text": "Đặc trưng đoàn kết lâu đời của dân tộc Việt Nam hình thành do yêu cầu cải biến tự nhiên và chống ngoại xâm, tạo độ kết dính cao; Chính sách dân tộc về chính trị: thực hiện bình đẳng, đoàn kết, tôn trọng, giúp nhau cùng phát triển.",
+      "sourcePage": 55,
+      "sectionId": "ch6-6.1.3"
+    },
+    {
+      "id": "ch6-hl-07",
+      "color": "red",
+      "text": "Định nghĩa của Ph. Ăngghen (nhấn đỏ): Tôn giáo chẳng qua chỉ là “sự phản ánh hư ảo vào trong đầu óc con người” của những lực lượng bên ngoài chi phối cuộc sống của họ, trong đó “lực lượng ở trần thế đã mang những hình thức của lực lượng siêu trần thế”.",
+      "sourcePage": 57,
+      "sectionId": "ch6-6.2.1.1"
+    },
+    {
+      "id": "ch6-hl-08",
+      "color": "green",
+      "text": "Bản chất tôn giáo: Hình thái ý thức xã hội phản ánh hư ảo hiện thực khách quan, chứa đựng yếu tố tiêu cực, lạc hậu nhất định; là một hiện tượng xã hội – văn hóa do con người sáng tạo ra; có hệ thống giáo thuyết (giáo lý, giáo luật, lễ nghi).",
+      "sourcePage": 57,
+      "sectionId": "ch6-6.2.1.1"
+    },
+    {
+      "id": "ch6-hl-09",
+      "color": "green",
+      "text": "Nguồn gốc tôn giáo: Nguồn gốc tự nhiên, kinh tế – xã hội (bất lực trước thiên nhiên hùng vĩ và trước áp bức bóc lột giai cấp) & Nguồn gốc tâm lý (sợ hãi, ốm đau, may rủi, tâm lý muốn bình yên khi làm việc lớn).",
+      "sourcePage": 59,
+      "sectionId": "ch6-6.2.1.1"
+    },
+    {
+      "id": "ch6-hl-10",
+      "color": "green",
+      "text": "Ba tính chất của tôn giáo: Tính lịch sử (hình thành, tồn tại, biến đổi thích nghi); Tính quần chúng (phổ biến ở tất cả các dân tộc, quốc gia, châu lục); Tính chính trị (khi giai cấp bóc lột sử dụng tôn giáo phục vụ lợi ích giai cấp mình → tiêu cực, phản tiến bộ).",
+      "sourcePage": 60,
+      "sectionId": "ch6-6.2.1.1"
+    },
+    {
+      "id": "ch6-hl-11",
+      "color": "green",
+      "text": "Bốn nguyên tắc giải quyết vấn đề tôn giáo trong TKQĐ: (1) Tôn trọng, bảo đảm quyền tự do tín ngưỡng và không tín ngưỡng; (2) Khắc phục dần ảnh hưởng tiêu cực; (3) Phân biệt hai mặt chính trị & tư tưởng, tín ngưỡng tôn giáo & lợi dụng tín ngưỡng tôn giáo; (4) Quan điểm lịch sử cụ thể.",
+      "sourcePage": 62,
+      "sectionId": "ch6-6.2.1.2"
+    },
+    {
+      "id": "ch6-hl-12",
+      "color": "green",
+      "text": "Năm đặc điểm tôn giáo ở Việt Nam: Quốc gia nhiều tôn giáo; Đa dạng, đan xen, chung sống hòa bình không xung đột chiến tranh tôn giáo; Tín đồ phần lớn là nhân dân lao động yêu nước; Chức sắc có vai trò quan trọng, uy tín với tín đồ; Đều có quan hệ với tổ chức, cá nhân tôn giáo nước ngoài.",
+      "sourcePage": 64,
+      "sectionId": "ch6-6.2.2"
+    },
+    {
+      "id": "ch6-hl-13",
+      "color": "green",
+      "text": "Thờ cúng tổ tiên ở cấp độ gia đình là hoạt động phổ biến, truyền thống, nét đẹp văn hóa và sợi dây kết dính các thành viên trong dòng họ, dòng tộc ở mọi miền đất nước.",
+      "sourcePage": 64,
+      "sectionId": "ch6-6.3"
+    }
+  ]
 }

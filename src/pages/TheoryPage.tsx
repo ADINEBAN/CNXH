@@ -13,6 +13,8 @@ import {
   ChevronUp,
   Circle,
   FileText,
+  Filter,
+  Highlighter,
   Info,
   Lightbulb,
   ListChecks,
@@ -25,7 +27,14 @@ import {
 } from 'lucide-react';
 import { CHAPTERS, CHAPTER_BY_ID, QUESTION_BY_ID } from '@/services/dataService';
 import { useStudyStore } from '@/stores/useStudyStore';
-import type { ContentBlock, LessonSection, Question } from '@/types';
+import type {
+  ContentBlock,
+  InlineHighlight,
+  LessonSection,
+  Question,
+  SlideColor,
+  SlideExamHighlight,
+} from '@/types';
 import { getChapterIcon } from '@/utils/chapterIcons';
 import { cn } from '@/utils/cn';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/Card';
@@ -36,7 +45,97 @@ import { PdfSlideModal } from '@/components/pdf/PdfSlideModal';
 
 type StudyMode = 'full' | 'summary' | 'cram';
 
-function highlightKeywords(text: string, keywords: string[]) {
+const SLIDE_COLOR_STYLE: Record<
+  SlideColor,
+  {
+    label: string;
+    shortLabel: string;
+    blockClass: string;
+    itemClass: string;
+    markClass: string;
+    badgeClass: string;
+    dotClass: string;
+    tableWrapClass: string;
+  }
+> = {
+  red: {
+    label: 'Slide chữ Đỏ · Trọng tâm thi',
+    shortLabel: 'Chữ Đỏ',
+    blockClass:
+      'rounded-xl border border-rose-500/30 border-l-4 border-l-rose-500 bg-rose-500/[0.08] p-4 dark:bg-rose-500/[0.14]',
+    itemClass:
+      'rounded-xl border-l-4 border-rose-500 bg-rose-500/[0.09] px-3 py-2 text-rose-950 dark:bg-rose-500/[0.16] dark:text-rose-100',
+    markClass:
+      'rounded bg-rose-500/20 px-1 py-0.5 font-semibold text-rose-900 ring-1 ring-rose-500/30 dark:bg-rose-500/30 dark:text-rose-100',
+    badgeClass:
+      'border-rose-500/30 bg-rose-500/15 text-rose-700 dark:text-rose-300',
+    dotClass: 'bg-rose-500',
+    tableWrapClass: 'border-rose-500/35 ring-1 ring-rose-500/20',
+  },
+  green: {
+    label: 'Slide chữ Xanh lá · Trọng tâm thi',
+    shortLabel: 'Chữ Xanh lá',
+    blockClass:
+      'rounded-xl border border-emerald-500/30 border-l-4 border-l-emerald-500 bg-emerald-500/[0.08] p-4 dark:bg-emerald-500/[0.14]',
+    itemClass:
+      'rounded-xl border-l-4 border-emerald-500 bg-emerald-500/[0.09] px-3 py-2 text-emerald-950 dark:bg-emerald-500/[0.15] dark:text-emerald-100',
+    markClass:
+      'rounded bg-emerald-500/20 px-1 py-0.5 font-semibold text-emerald-950 ring-1 ring-emerald-500/30 dark:bg-emerald-500/30 dark:text-emerald-100',
+    badgeClass:
+      'border-emerald-500/30 bg-emerald-500/15 text-emerald-700 dark:text-emerald-300',
+    dotClass: 'bg-emerald-500',
+    tableWrapClass: 'border-emerald-500/35 ring-1 ring-emerald-500/20',
+  },
+  blue: {
+    label: 'Slide chữ Xanh dương · Trọng tâm thi',
+    shortLabel: 'Chữ Xanh dương',
+    blockClass:
+      'rounded-xl border border-blue-500/30 border-l-4 border-l-blue-500 bg-blue-500/[0.08] p-4 dark:bg-blue-500/[0.14]',
+    itemClass:
+      'rounded-xl border-l-4 border-blue-500 bg-blue-500/[0.09] px-3 py-2 text-blue-950 dark:bg-blue-500/[0.15] dark:text-blue-100',
+    markClass:
+      'rounded bg-blue-500/20 px-1 py-0.5 font-semibold text-blue-950 ring-1 ring-blue-500/30 dark:bg-blue-500/30 dark:text-blue-100',
+    badgeClass:
+      'border-blue-500/30 bg-blue-500/15 text-blue-700 dark:text-blue-300',
+    dotClass: 'bg-blue-500',
+    tableWrapClass: 'border-blue-500/35 ring-1 ring-blue-500/20',
+  },
+};
+
+function highlightKeywords(
+  text: string,
+  keywords: string[],
+  inlineHighlights?: InlineHighlight[],
+  enableSlideColor = true
+) {
+  if (enableSlideColor && inlineHighlights && inlineHighlights.length > 0) {
+    const valid = inlineHighlights
+      .filter((h) => h.text.trim().length >= 2)
+      .sort((a, b) => b.text.length - a.text.length);
+    if (valid.length > 0) {
+      const escaped = valid.map((h) =>
+        h.text.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+      );
+      const regex = new RegExp(`(${escaped.join('|')})`, 'gi');
+      const parts = text.split(regex);
+      return parts.map((part, idx) => {
+        const matched = valid.find(
+          (h) => h.text.toLowerCase() === part.toLowerCase()
+        );
+        if (matched) {
+          return (
+            <mark key={`hl-${idx}`} className={SLIDE_COLOR_STYLE[matched.color].markClass}>
+              {part}
+            </mark>
+          );
+        }
+        return (
+          <span key={`kw-${idx}`}>{highlightKeywords(part, keywords, undefined, false)}</span>
+        );
+      });
+    }
+  }
+
   if (!keywords || keywords.length === 0) return text;
   const clean = keywords
     .filter((k) => k.trim().length >= 3)
@@ -60,6 +159,146 @@ function highlightKeywords(text: string, keywords: string[]) {
       <span key={idx}>{part}</span>
     );
   });
+}
+
+function SlideExamHighlightsPanel({
+  chapterNumber,
+  highlights,
+  onSelectSection,
+  onOpenPdf,
+}: {
+  chapterNumber: string;
+  highlights: SlideExamHighlight[];
+  onSelectSection: (sectionId: string) => void;
+  onOpenPdf: (page: number, title?: string) => void;
+}) {
+  const [colorFilter, setColorFilter] = useState<'all' | SlideColor>('all');
+
+  if (!highlights || highlights.length === 0) return null;
+
+  const counts = {
+    red: highlights.filter((h) => h.color === 'red').length,
+    green: highlights.filter((h) => h.color === 'green').length,
+    blue: highlights.filter((h) => h.color === 'blue').length,
+  };
+
+  const visible =
+    colorFilter === 'all'
+      ? highlights
+      : highlights.filter((h) => h.color === colorFilter);
+
+  return (
+    <Card className="p-5 sm:p-6 border-primary/25">
+      <div className="flex flex-col justify-between gap-3 sm:flex-row sm:items-center">
+        <div>
+          <h3 className="flex items-center gap-2 text-base font-bold">
+            <Highlighter className="h-4 w-4 text-primary" />
+            Nội dung tô màu Đỏ & Xanh trọng tâm thi — {chapterNumber}
+          </h3>
+          <p className="mt-0.5 text-xs text-muted-foreground">
+            Trích chuẩn theo bản SLIDE gửi sinh viên (21/08/2025) — bôi sáng đúng màu giảng viên đánh dấu ra thi.
+          </p>
+        </div>
+
+        <div className="flex flex-wrap items-center gap-1.5">
+          <button
+            onClick={() => setColorFilter('all')}
+            className={cn(
+              'rounded-lg border px-2.5 py-1 text-xs font-semibold transition-colors',
+              colorFilter === 'all'
+                ? 'border-primary bg-primary text-white'
+                : 'border-border bg-background text-muted-foreground hover:text-foreground'
+            )}
+          >
+            Tất cả ({highlights.length})
+          </button>
+          {counts.red > 0 && (
+            <button
+              onClick={() => setColorFilter('red')}
+              className={cn(
+                'inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1 text-xs font-semibold transition-colors',
+                colorFilter === 'red'
+                  ? 'border-rose-500 bg-rose-500 text-white'
+                  : 'border-rose-500/30 bg-rose-500/10 text-rose-700 dark:text-rose-300'
+              )}
+            >
+              <span className={cn('h-2 w-2 rounded-full', colorFilter === 'red' ? 'bg-white' : 'bg-rose-500')} />
+              Đỏ ({counts.red})
+            </button>
+          )}
+          {counts.green > 0 && (
+            <button
+              onClick={() => setColorFilter('green')}
+              className={cn(
+                'inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1 text-xs font-semibold transition-colors',
+                colorFilter === 'green'
+                  ? 'border-emerald-500 bg-emerald-500 text-white'
+                  : 'border-emerald-500/30 bg-emerald-500/10 text-emerald-700 dark:text-emerald-300'
+              )}
+            >
+              <span className={cn('h-2 w-2 rounded-full', colorFilter === 'green' ? 'bg-white' : 'bg-emerald-500')} />
+              Xanh lá ({counts.green})
+            </button>
+          )}
+          {counts.blue > 0 && (
+            <button
+              onClick={() => setColorFilter('blue')}
+              className={cn(
+                'inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1 text-xs font-semibold transition-colors',
+                colorFilter === 'blue'
+                  ? 'border-blue-500 bg-blue-500 text-white'
+                  : 'border-blue-500/30 bg-blue-500/10 text-blue-700 dark:text-blue-300'
+              )}
+            >
+              <span className={cn('h-2 w-2 rounded-full', colorFilter === 'blue' ? 'bg-white' : 'bg-blue-500')} />
+              Xanh dương ({counts.blue})
+            </button>
+          )}
+        </div>
+      </div>
+
+      <div className="mt-4 space-y-2.5">
+        {visible.map((hl) => {
+          const st = SLIDE_COLOR_STYLE[hl.color];
+          return (
+            <div key={hl.id} className={cn(st.blockClass, 'p-3.5 space-y-2')}>
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <span
+                  className={cn(
+                    'inline-flex items-center gap-1.5 rounded-full border px-2.5 py-0.5 text-[11px] font-semibold',
+                    st.badgeClass
+                  )}
+                >
+                  <span className={cn('h-2 w-2 rounded-full', st.dotClass)} />
+                  {st.label}
+                </span>
+                <div className="flex items-center gap-2">
+                  <button
+                    onClick={() => onSelectSection(hl.sectionId)}
+                    className="text-[11px] font-medium text-primary hover:underline"
+                  >
+                    Đọc mục bài →
+                  </button>
+                  <button
+                    onClick={() =>
+                      onOpenPdf(hl.sourcePage, `${chapterNumber} · ${st.shortLabel}`)
+                    }
+                    className="inline-flex items-center gap-1 rounded-md bg-card/80 px-2 py-0.5 text-[11px] font-medium text-foreground border border-border hover:border-primary/40"
+                  >
+                    <FileText className="h-3 w-3" />
+                    PDF tr.{hl.sourcePage}
+                  </button>
+                </div>
+              </div>
+              <p className="text-sm font-medium leading-relaxed text-foreground">
+                {hl.text}
+              </p>
+            </div>
+          );
+        })}
+      </div>
+    </Card>
+  );
 }
 
 function SectionQuickQuiz({
@@ -240,9 +479,34 @@ export function TheoryPage() {
     page: chapter.pdfStartPage,
   });
   const [showGlossary, setShowGlossary] = useState(false);
+  const [showSlideHighlights, setShowSlideHighlights] = useState(true);
+  const [onlyHighlightedBlocks, setOnlyHighlightedBlocks] = useState(false);
+  const [showExamHighlightsDrawer, setShowExamHighlightsDrawer] = useState(false);
   const [noteOpen, setNoteOpen] = useState(false);
   const [noteDraft, setNoteDraft] = useState('');
   const [revealedSelfChecks, setRevealedSelfChecks] = useState<Record<number, boolean>>({});
+
+  const chapterHighlights = chapter.slideExamHighlights ?? [];
+  const chapterHighlightCounts = useMemo(
+    () => ({
+      red: chapterHighlights.filter((h) => h.color === 'red').length,
+      green: chapterHighlights.filter((h) => h.color === 'green').length,
+      blue: chapterHighlights.filter((h) => h.color === 'blue').length,
+    }),
+    [chapterHighlights]
+  );
+
+  const isBlockHighlighted = (block: ContentBlock) =>
+    Boolean(
+      block.slideColor ||
+        (block.itemColors && Object.keys(block.itemColors).length > 0) ||
+        (block.highlights && block.highlights.length > 0)
+    );
+
+  const visibleSectionBlocks = useMemo(() => {
+    if (!onlyHighlightedBlocks) return activeSection.blocks;
+    return activeSection.blocks.filter(isBlockHighlighted);
+  }, [activeSection.blocks, onlyHighlightedBlocks]);
 
   // Sync note draft when switching section
   useEffect(() => {
@@ -352,6 +616,20 @@ export function TheoryPage() {
   };
 
   const renderBlock = (block: ContentBlock, idx: number) => {
+    const activeColor = showSlideHighlights ? block.slideColor : undefined;
+    const colorStyle = activeColor ? SLIDE_COLOR_STYLE[activeColor] : null;
+    const slideBadge = colorStyle ? (
+      <span
+        className={cn(
+          'ml-2 inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-[10px] font-semibold',
+          colorStyle.badgeClass
+        )}
+      >
+        <span className={cn('h-1.5 w-1.5 rounded-full', colorStyle.dotClass)} />
+        {colorStyle.label}
+      </span>
+    ) : null;
+
     const pageTag = block.sourcePage ? (
       <button
         onClick={() => setPdfModal({ open: true, page: block.sourcePage!, title: block.title || activeSection.title })}
@@ -365,54 +643,158 @@ export function TheoryPage() {
     switch (block.type) {
       case 'paragraph':
         return (
-          <div key={idx} className="space-y-1.5">
-            {block.title && (
-              <h4 className="font-semibold text-foreground flex items-center flex-wrap">
-                {block.title}
+          <div
+            key={idx}
+            className={cn('space-y-1.5', colorStyle && colorStyle.blockClass)}
+          >
+            {(block.title || colorStyle) && (
+              <h4 className="font-semibold text-foreground flex items-center flex-wrap gap-y-1">
+                {block.title && <span>{block.title}</span>}
+                {slideBadge}
                 {pageTag}
               </h4>
             )}
-            <p className="leading-[1.8] text-slate-700 dark:text-slate-300">
-              {highlightKeywords(block.text ?? '', activeSection.keywords)}
-              {!block.title && pageTag}
+            <p
+              className={cn(
+                'leading-[1.8]',
+                colorStyle
+                  ? 'font-medium text-foreground'
+                  : 'text-slate-700 dark:text-slate-300'
+              )}
+            >
+              {highlightKeywords(
+                block.text ?? '',
+                activeSection.keywords,
+                block.highlights,
+                showSlideHighlights
+              )}
+              {!block.title && !colorStyle && pageTag}
             </p>
           </div>
         );
 
-      case 'list':
+      case 'list': {
+        const hasItemSpecificColors =
+          showSlideHighlights && block.itemColors && Object.keys(block.itemColors).length > 0;
         return (
-          <div key={idx} className="space-y-2 rounded-xl border border-border bg-background/50 p-4">
-            {block.title && (
-              <h4 className="font-semibold text-foreground flex items-center flex-wrap">
-                {block.title}
+          <div
+            key={idx}
+            className={cn(
+              'space-y-2.5',
+              colorStyle
+                ? colorStyle.blockClass
+                : 'rounded-xl border border-border bg-background/50 p-4'
+            )}
+          >
+            {(block.title || colorStyle) && (
+              <h4 className="font-semibold text-foreground flex items-center flex-wrap gap-y-1">
+                {block.title && <span>{block.title}</span>}
+                {slideBadge}
                 {pageTag}
               </h4>
             )}
-            <ul className="space-y-2 pl-1">
-              {(block.items ?? []).map((item, i) => (
-                <li
-                  key={i}
-                  className="flex items-start gap-2.5 leading-relaxed text-slate-700 dark:text-slate-300"
-                >
-                  <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-primary" />
-                  <span>{highlightKeywords(item, activeSection.keywords)}</span>
-                </li>
-              ))}
+            <ul className="space-y-2 pl-0.5">
+              {(block.items ?? []).map((item, i) => {
+                const itemCol = showSlideHighlights ? block.itemColors?.[i] : undefined;
+                const itemSt = itemCol ? SLIDE_COLOR_STYLE[itemCol] : null;
+                return (
+                  <li
+                    key={i}
+                    className={cn(
+                      'flex items-start gap-2.5 leading-relaxed',
+                      itemSt
+                        ? itemSt.itemClass
+                        : colorStyle
+                          ? 'font-medium text-foreground'
+                          : 'text-slate-700 dark:text-slate-300',
+                      hasItemSpecificColors && !itemSt && 'px-2 py-1'
+                    )}
+                  >
+                    <span
+                      className={cn(
+                        'mt-2 h-1.5 w-1.5 shrink-0 rounded-full',
+                        itemSt
+                          ? itemSt.dotClass
+                          : colorStyle
+                            ? colorStyle.dotClass
+                            : 'bg-primary'
+                      )}
+                    />
+                    <span className="flex-1">
+                      {highlightKeywords(
+                        item,
+                        activeSection.keywords,
+                        block.highlights,
+                        showSlideHighlights
+                      )}
+                    </span>
+                    {itemSt && (
+                      <span
+                        className={cn(
+                          'mt-0.5 hidden shrink-0 rounded-full border px-2 py-0.5 text-[10px] font-semibold sm:inline-flex',
+                          itemSt.badgeClass
+                        )}
+                      >
+                        {itemSt.shortLabel}
+                      </span>
+                    )}
+                  </li>
+                );
+              })}
             </ul>
           </div>
         );
+      }
 
       case 'quote':
         return (
           <blockquote
             key={idx}
-            className="rounded-xl border-l-4 border-primary bg-primary/[0.04] p-4 dark:bg-primary/10"
+            className={cn(
+              colorStyle
+                ? colorStyle.blockClass
+                : 'rounded-xl border-l-4 border-primary bg-primary/[0.04] p-4 dark:bg-primary/10'
+            )}
           >
             <div className="flex items-start gap-2.5">
-              <Quote className="mt-1 h-4 w-4 shrink-0 text-primary" />
-              <div className="space-y-1.5">
+              <Quote
+                className={cn(
+                  'mt-1 h-4 w-4 shrink-0',
+                  activeColor === 'red'
+                    ? 'text-rose-500'
+                    : activeColor === 'green'
+                      ? 'text-emerald-500'
+                      : activeColor === 'blue'
+                        ? 'text-blue-500'
+                        : 'text-primary'
+                )}
+              />
+              <div className="space-y-1.5 flex-1">
+                {colorStyle && (
+                  <div className="flex items-center flex-wrap gap-1.5">
+                    {block.title && (
+                      <span className="text-xs font-bold text-foreground">{block.title}</span>
+                    )}
+                    <span
+                      className={cn(
+                        'inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-[10px] font-semibold',
+                        colorStyle.badgeClass
+                      )}
+                    >
+                      <span className={cn('h-1.5 w-1.5 rounded-full', colorStyle.dotClass)} />
+                      {colorStyle.label}
+                    </span>
+                  </div>
+                )}
                 <p className="italic leading-relaxed text-foreground">
-                  &ldquo;{block.text}&rdquo;
+                  &ldquo;
+                  {highlightKeywords(
+                    block.text ?? '',
+                    [],
+                    block.highlights,
+                    showSlideHighlights
+                  )}
+                  &rdquo;
                 </p>
                 <div className="flex items-center flex-wrap gap-2 text-xs font-medium text-muted-foreground">
                   {block.author && <span>— {block.author}</span>}
@@ -427,27 +809,61 @@ export function TheoryPage() {
         return (
           <div
             key={idx}
-            className="rounded-xl border border-indigo-500/25 bg-indigo-500/[0.05] p-4"
+            className={cn(
+              colorStyle
+                ? colorStyle.blockClass
+                : 'rounded-xl border border-indigo-500/25 bg-indigo-500/[0.05] p-4'
+            )}
           >
             <div className="flex items-start gap-2.5">
-              <Info className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
-              <div className="space-y-1">
-                {block.title && (
-                  <div className="font-semibold text-foreground flex items-center flex-wrap">
-                    {block.title}
+              <Info
+                className={cn(
+                  'mt-0.5 h-4 w-4 shrink-0',
+                  activeColor === 'red'
+                    ? 'text-rose-500'
+                    : activeColor === 'green'
+                      ? 'text-emerald-500'
+                      : activeColor === 'blue'
+                        ? 'text-blue-500'
+                        : 'text-primary'
+                )}
+              />
+              <div className="space-y-1 flex-1">
+                {(block.title || colorStyle) && (
+                  <div className="font-semibold text-foreground flex items-center flex-wrap gap-y-1">
+                    {block.title && <span>{block.title}</span>}
+                    {slideBadge}
                     {pageTag}
                   </div>
                 )}
                 {block.text && (
-                  <p className="leading-relaxed text-slate-700 dark:text-slate-300">
-                    {highlightKeywords(block.text, activeSection.keywords)}
+                  <p
+                    className={cn(
+                      'leading-relaxed',
+                      colorStyle
+                        ? 'font-medium text-foreground'
+                        : 'text-slate-700 dark:text-slate-300'
+                    )}
+                  >
+                    {highlightKeywords(
+                      block.text,
+                      activeSection.keywords,
+                      block.highlights,
+                      showSlideHighlights
+                    )}
                   </p>
                 )}
                 {block.items && block.items.length > 0 && (
                   <ul className="mt-1.5 space-y-1">
                     {block.items.map((it, i) => (
                       <li key={i} className="text-slate-700 dark:text-slate-300">
-                        • {it}
+                        •{' '}
+                        {highlightKeywords(
+                          it,
+                          activeSection.keywords,
+                          block.highlights,
+                          showSlideHighlights
+                        )}
                       </li>
                     ))}
                   </ul>
@@ -507,7 +923,10 @@ export function TheoryPage() {
         return (
           <div key={idx} className="space-y-2">
             <div className="flex items-center justify-between flex-wrap gap-2">
-              <h4 className="font-semibold text-foreground">{block.table.title}</h4>
+              <h4 className="font-semibold text-foreground flex items-center flex-wrap gap-y-1">
+                <span>{block.table.title}</span>
+                {slideBadge}
+              </h4>
               {block.table.sourcePage && (
                 <button
                   onClick={() =>
@@ -523,10 +942,26 @@ export function TheoryPage() {
                 </button>
               )}
             </div>
-            <div className="overflow-x-auto rounded-xl border border-border">
+            <div
+              className={cn(
+                'overflow-x-auto rounded-xl border border-border',
+                colorStyle && colorStyle.tableWrapClass
+              )}
+            >
               <table className="w-full border-collapse text-left text-sm">
                 <thead>
-                  <tr className="border-b border-border bg-muted/60">
+                  <tr
+                    className={cn(
+                      'border-b border-border',
+                      activeColor === 'red'
+                        ? 'bg-rose-500/10'
+                        : activeColor === 'green'
+                          ? 'bg-emerald-500/10'
+                          : activeColor === 'blue'
+                            ? 'bg-blue-500/10'
+                            : 'bg-muted/60'
+                    )}
+                  >
                     {block.table.headers.map((h, i) => (
                       <th key={i} className="px-3.5 py-2.5 font-semibold text-foreground">
                         {h}
@@ -545,7 +980,12 @@ export function TheoryPage() {
                             cIdx === 0 ? 'font-medium text-foreground' : 'text-slate-700 dark:text-slate-300'
                           )}
                         >
-                          {cell}
+                          {highlightKeywords(
+                            cell,
+                            [],
+                            block.highlights,
+                            showSlideHighlights
+                          )}
                         </td>
                       ))}
                     </tr>
@@ -752,6 +1192,84 @@ export function TheoryPage() {
           </div>
         </div>
 
+        {/* Slide 21-08-2025 Exam Highlight Control Bar */}
+        {chapterHighlights.length > 0 && (
+          <div className="mt-4 flex flex-wrap items-center justify-between gap-2.5 rounded-xl border border-border bg-background/70 px-3.5 py-2.5">
+            <div className="flex flex-wrap items-center gap-2 text-xs">
+              <span className="inline-flex items-center gap-1.5 font-semibold text-foreground">
+                <Highlighter className="h-3.5 w-3.5 text-primary" />
+                Bôi màu trọng tâm thi (Slide 21/08/2025):
+              </span>
+              {chapterHighlightCounts.red > 0 && (
+                <span className="inline-flex items-center gap-1 rounded-full border border-rose-500/30 bg-rose-500/10 px-2 py-0.5 text-[11px] font-semibold text-rose-700 dark:text-rose-300">
+                  <span className="h-2 w-2 rounded-full bg-rose-500" />
+                  Đỏ ({chapterHighlightCounts.red})
+                </span>
+              )}
+              {chapterHighlightCounts.green > 0 && (
+                <span className="inline-flex items-center gap-1 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2 py-0.5 text-[11px] font-semibold text-emerald-700 dark:text-emerald-300">
+                  <span className="h-2 w-2 rounded-full bg-emerald-500" />
+                  Xanh lá ({chapterHighlightCounts.green})
+                </span>
+              )}
+              {chapterHighlightCounts.blue > 0 && (
+                <span className="inline-flex items-center gap-1 rounded-full border border-blue-500/30 bg-blue-500/10 px-2 py-0.5 text-[11px] font-semibold text-blue-700 dark:text-blue-300">
+                  <span className="h-2 w-2 rounded-full bg-blue-500" />
+                  Xanh dương ({chapterHighlightCounts.blue})
+                </span>
+              )}
+            </div>
+
+            <div className="flex flex-wrap items-center gap-2">
+              <Button
+                size="sm"
+                variant={showSlideHighlights ? 'subtle' : 'outline'}
+                onClick={() => setShowSlideHighlights((v) => !v)}
+              >
+                <Highlighter className="h-3.5 w-3.5" />
+                Bôi màu: {showSlideHighlights ? 'BẬT' : 'TẮT'}
+              </Button>
+              {mode === 'full' && (
+                <Button
+                  size="sm"
+                  variant={onlyHighlightedBlocks ? 'default' : 'outline'}
+                  onClick={() => {
+                    setOnlyHighlightedBlocks((v) => !v);
+                    if (!showSlideHighlights) setShowSlideHighlights(true);
+                  }}
+                >
+                  <Filter className="h-3.5 w-3.5" />
+                  {onlyHighlightedBlocks ? 'Đang lọc phần thi' : 'Chỉ xem phần bôi màu'}
+                </Button>
+              )}
+              {mode === 'full' && (
+                <Button
+                  size="sm"
+                  variant={showExamHighlightsDrawer ? 'default' : 'outline'}
+                  onClick={() => setShowExamHighlightsDrawer((v) => !v)}
+                >
+                  Tổng hợp {chapterHighlights.length} dòng Đỏ/Xanh
+                </Button>
+              )}
+            </div>
+          </div>
+        )}
+
+        {/* Quick Drawer of All Chapter Red/Green/Blue Highlights in Mode A */}
+        {mode === 'full' && showExamHighlightsDrawer && chapterHighlights.length > 0 && (
+          <div className="mt-4">
+            <SlideExamHighlightsPanel
+              chapterNumber={chapter.number}
+              highlights={chapterHighlights}
+              onSelectSection={(secId) => {
+                selectSection(secId);
+                setShowExamHighlightsDrawer(false);
+              }}
+              onOpenPdf={(page, title) => setPdfModal({ open: true, page, title })}
+            />
+          </div>
+        )}
+
         {/* Abbreviations Drawer */}
         {showGlossary && (
           <div className="mt-4 rounded-xl border border-border bg-background/70 p-4">
@@ -786,6 +1304,13 @@ export function TheoryPage() {
                 {chapter.sections.map((sec) => {
                   const active = sec.id === activeSection.id;
                   const done = completedLessons.includes(sec.id);
+                  const secColors = Array.from(
+                    new Set(
+                      chapterHighlights
+                        .filter((h) => h.sectionId === sec.id)
+                        .map((h) => h.color)
+                    )
+                  );
                   return (
                     <button
                       key={sec.id}
@@ -802,9 +1327,20 @@ export function TheoryPage() {
                       ) : (
                         <Circle className="mt-0.5 h-3.5 w-3.5 shrink-0 opacity-40" />
                       )}
-                      <span className="leading-snug">
+                      <span className="flex-1 leading-snug">
                         <span className="font-semibold">{sec.code}</span> {sec.title}
                       </span>
+                      {secColors.length > 0 && (
+                        <span className="mt-1 flex shrink-0 items-center gap-0.5">
+                          {secColors.map((col) => (
+                            <span
+                              key={col}
+                              title={`Có nội dung bôi ${SLIDE_COLOR_STYLE[col].shortLabel} trọng tâm thi`}
+                              className={cn('h-2 w-2 rounded-full', SLIDE_COLOR_STYLE[col].dotClass)}
+                            />
+                          ))}
+                        </span>
+                      )}
                     </button>
                   );
                 })}
@@ -929,7 +1465,30 @@ export function TheoryPage() {
                 className="mt-6 space-y-5"
                 style={{ fontSize: `${settings.fontSize}px` }}
               >
-                {activeSection.blocks.map((block, idx) => renderBlock(block, idx))}
+                {visibleSectionBlocks.length === 0 ? (
+                  <div className="rounded-xl border border-dashed border-border bg-background/60 p-6 text-center space-y-2">
+                    <p className="text-sm font-semibold">
+                      Mục {activeSection.code} không có đoạn tô màu Đỏ/Xanh riêng trên Slide 21/08/2025.
+                    </p>
+                    <div className="flex flex-wrap justify-center gap-2 pt-1">
+                      <Button
+                        size="sm"
+                        variant="outline"
+                        onClick={() => setOnlyHighlightedBlocks(false)}
+                      >
+                        Hiển thị toàn bộ mục này
+                      </Button>
+                      <Button
+                        size="sm"
+                        onClick={() => setShowExamHighlightsDrawer(true)}
+                      >
+                        Xem {chapterHighlights.length} dòng Đỏ/Xanh cả {chapter.number}
+                      </Button>
+                    </div>
+                  </div>
+                ) : (
+                  visibleSectionBlocks.map((block, idx) => renderBlock(block, idx))
+                )}
               </div>
 
               {/* Prev / Next Lesson Footer */}
@@ -991,6 +1550,17 @@ export function TheoryPage() {
       {/* MODE B: SUMMARY STUDY */}
       {mode === 'summary' && (
         <div className="grid gap-5 lg:grid-cols-2" style={{ fontSize: `${settings.fontSize}px` }}>
+          {chapterHighlights.length > 0 && (
+            <div className="lg:col-span-2">
+              <SlideExamHighlightsPanel
+                chapterNumber={chapter.number}
+                highlights={chapterHighlights}
+                onSelectSection={(secId) => selectSection(secId)}
+                onOpenPdf={(page, title) => setPdfModal({ open: true, page, title })}
+              />
+            </div>
+          )}
+
           <Card className="lg:col-span-2 p-6">
             <h2 className="text-lg font-bold mb-3 flex items-center gap-2">
               <Lightbulb className="h-5 w-5 text-primary" />
@@ -1126,6 +1696,15 @@ export function TheoryPage() {
       {/* MODE C: CRAM MODE */}
       {mode === 'cram' && (
         <div className="space-y-5" style={{ fontSize: `${settings.fontSize}px` }}>
+          {chapterHighlights.length > 0 && (
+            <SlideExamHighlightsPanel
+              chapterNumber={chapter.number}
+              highlights={chapterHighlights}
+              onSelectSection={(secId) => selectSection(secId)}
+              onOpenPdf={(page, title) => setPdfModal({ open: true, page, title })}
+            />
+          )}
+
           <Card className="border-amber-500/30 bg-amber-500/[0.05] p-4">
             <div className="flex items-start gap-2.5 text-sm">
               <Info className="mt-0.5 h-4 w-4 shrink-0 text-warning" />

@@ -126,7 +126,11 @@
       "id": "ch1-1.1.1",
       "code": "1.1.1",
       "title": "Hoàn cảnh lịch sử ra đời Chủ nghĩa xã hội khoa học",
-      "sourcePages": [1, 2, 3],
+      "sourcePages": [
+        1,
+        2,
+        3
+      ],
       "keywords": [
         "Cách mạng công nghiệp",
         "Nền đại công nghiệp",
@@ -148,10 +152,24 @@
           "sourcePage": 1
         },
         {
+          "type": "callout",
+          "title": "Hai nghĩa của Chủ nghĩa xã hội khoa học (Slide 5 – Bản 21/08/2025)",
+          "text": "Chủ nghĩa xã hội khoa học được hiểu theo hai nghĩa: Theo nghĩa rộng, Chủ nghĩa xã hội khoa học là chủ nghĩa Mác – Lênin. Theo nghĩa hẹp, chủ nghĩa xã hội khoa học là một trong ba bộ phận hợp thành chủ nghĩa Mác – Lênin.",
+          "sourcePage": 2,
+          "slideColor": "green"
+        },
+        {
           "type": "paragraph",
           "title": "Điều kiện kinh tế – xã hội",
           "text": "Vào những năm 40 của thế kỷ XIX, cuộc cách mạng công nghiệp đã hoàn thành ở Anh, chuyển sang Pháp, Đức và làm xuất hiện một lực lượng sản xuất mới – nền đại công nghiệp. Cùng với sự phát triển của nền đại công nghiệp, cuộc đấu tranh của giai cấp vô sản chống lại sự thống trị, áp bức của giai cấp tư sản ngày càng phát triển mạnh mẽ.",
-          "sourcePage": 2
+          "sourcePage": 2,
+          "slideColor": "green",
+          "highlights": [
+            {
+              "text": "nền đại công nghiệp",
+              "color": "green"
+            }
+          ]
         },
         {
           "type": "list",
@@ -168,7 +186,8 @@
           "type": "paragraph",
           "title": "Tiền đề khoa học tự nhiên",
           "text": "Cuối thế kỷ XVIII, đầu thế kỷ XIX, nhân loại đạt nhiều thành tựu to lớn trên lĩnh vực khoa học tự nhiên và xã hội, tạo nền tảng cho phát triển tư duy lý luận. Trong khoa học tự nhiên, 3 phát minh vạch thời đại trong vật lý học và sinh học đã tạo bước phát triển đột phá có tính cách mạng: Học thuyết Tiến hóa; Định luật Bảo toàn và chuyển hóa năng lượng; Học thuyết tế bào. Những phát minh này khẳng định tính đúng đắn của CNDVBC và CNDVLS, trở thành cơ sở lý luận và phương pháp luận cho các nhà sáng lập CNXHKH nghiên cứu các vấn đề chính trị – xã hội đương thời.",
-          "sourcePage": 3
+          "sourcePage": 3,
+          "slideColor": "green"
         },
         {
           "type": "table",
@@ -176,7 +195,12 @@
           "sourcePage": 3,
           "table": {
             "title": "Tiền đề tư tưởng lý luận và các đại biểu tiêu biểu",
-            "headers": ["Nguồn gốc lý luận", "Đại biểu tiêu biểu", "Năm sinh – mất", "Vai trò đối với CNXHKH"],
+            "headers": [
+              "Nguồn gốc lý luận",
+              "Đại biểu tiêu biểu",
+              "Năm sinh – mất",
+              "Vai trò đối với CNXHKH"
+            ],
             "rows": [
               [
                 "Triết học cổ điển Đức",
@@ -198,7 +222,8 @@
               ]
             ],
             "sourcePage": 3
-          }
+          },
+          "slideColor": "red"
         },
         {
           "type": "example_ai",
@@ -206,13 +231,22 @@
           "text": "Có thể hình dung sự ra đời của CNXHKH giống như hội tụ đủ 3 yếu tố: \"Đất\" là nền đại công nghiệp và các phong trào công nhân Anh – Pháp – Đức (thực tiễn đòi hỏi lý luận dẫn đường); \"Nước\" là 3 phát minh khoa học tự nhiên chứng minh thế giới vận động biện chứng, thống nhất vật chất; và \"Hạt giống\" là tinh hoa tư tưởng từ Triết học cổ điển Đức, Kinh tế chính trị học cổ điển Anh cùng CNXH không tưởng – phê phán."
         }
       ],
-      "quickCheckQuestionIds": ["ch1-q001", "ch1-q002", "ch1-q006", "ch1-q007", "ch1-q008"]
+      "quickCheckQuestionIds": [
+        "ch1-q001",
+        "ch1-q002",
+        "ch1-q006",
+        "ch1-q007",
+        "ch1-q008"
+      ]
     },
     {
       "id": "ch1-1.1.2",
       "code": "1.1.2",
       "title": "Vai trò của C. Mác và Ph. Ăngghen",
-      "sourcePages": [3, 4],
+      "sourcePages": [
+        3,
+        4
+      ],
       "keywords": [
         "1843 – 1844",
         "Chuyển biến lập trường",
@@ -238,7 +272,12 @@
             "Chuyển biến về lập trường triết học: Từ lập trường triết học duy tâm chuyển sang lập trường duy vật.",
             "Chuyển biến về lập trường chính trị: Từ lập trường cách mạng dân chủ chuyển sang lập trường cộng sản chủ nghĩa (CSCN)."
           ],
-          "sourcePage": 4
+          "sourcePage": 4,
+          "itemColors": {
+            "0": "blue",
+            "1": "green",
+            "2": "red"
+          }
         },
         {
           "type": "list",
@@ -248,24 +287,28 @@
             "2. Học thuyết giá trị thặng dư.",
             "3. Học thuyết sứ mệnh lịch sử thế giới của giai cấp công nhân (GCCN)."
           ],
-          "sourcePage": 4
+          "sourcePage": 4,
+          "slideColor": "green"
         },
         {
           "type": "callout",
           "title": "Ý nghĩa đột phá của phát kiến vĩ đại thứ ba",
           "text": "Trên cơ sở hai phát kiến vĩ đại là chủ nghĩa duy vật lịch sử và học thuyết về giá trị thặng dư, C. Mác và Ph. Ăngghen đã có phát kiến vĩ đại thứ ba: sứ mệnh lịch sử toàn thế giới của giai cấp công nhân – giai cấp có sứ mệnh thủ tiêu chủ nghĩa tư bản, xây dựng thành công chủ nghĩa xã hội và chủ nghĩa cộng sản. Phát kiến này khắc phục triệt để những hạn chế có tính lịch sử của CNXH không tưởng – phê phán; đồng thời luận chứng và khẳng định về phương diện chính trị – xã hội sự diệt vong không tránh khỏi của chủ nghĩa tư bản và sự thắng lợi tất yếu của chủ nghĩa xã hội.",
-          "sourcePage": 4
+          "sourcePage": 4,
+          "slideColor": "green"
         },
         {
           "type": "list",
           "title": "Tác phẩm Tuyên ngôn của Đảng Cộng sản",
           "items": [
+            "Tác phẩm “Tuyên ngôn của Đảng Cộng sản” do C. Mác và Ph. Ăngghen soạn thảo được công bố trước toàn thế giới vào tháng 2 năm 1848.",
             "Là tác phẩm kinh điển chủ yếu của Chủ nghĩa xã hội khoa học.",
             "Là Cương lĩnh chính trị, là kim chỉ nam hành động của toàn bộ phong trào cộng sản và công nhân quốc tế.",
             "Là ngọn cờ dẫn dắt giai cấp công nhân và nhân dân lao động toàn thế giới trong cuộc đấu tranh chống chủ nghĩa tư bản, giải phóng loài người vĩnh viễn thoát khỏi mọi áp bức, bóc lột giai cấp, bảo đảm cho loài người được thực sự sống trong hòa bình, tự do và hạnh phúc.",
             "Đánh dấu sự ra đời của Chủ nghĩa xã hội khoa học."
           ],
-          "sourcePage": 4
+          "sourcePage": 4,
+          "slideColor": "green"
         },
         {
           "type": "quote",
@@ -274,13 +317,22 @@
           "sourcePage": 4
         }
       ],
-      "quickCheckQuestionIds": ["ch1-q011", "ch1-q012", "ch1-q013", "ch1-q014", "ch1-q015"]
+      "quickCheckQuestionIds": [
+        "ch1-q011",
+        "ch1-q012",
+        "ch1-q013",
+        "ch1-q014",
+        "ch1-q015"
+      ]
     },
     {
       "id": "ch1-1.2.1",
       "code": "1.2.1",
       "title": "C. Mác và Ph. Ăngghen phát triển CNXHKH (1848 – 1895)",
-      "sourcePages": [4, 5],
+      "sourcePages": [
+        4,
+        5
+      ],
       "keywords": [
         "1848 – 1871",
         "Công xã Pari",
@@ -299,7 +351,11 @@
           "sourcePage": 5,
           "table": {
             "title": "Nội dung phát triển CNXHKH của C. Mác và Ph. Ăngghen (1848 – 1895)",
-            "headers": ["Thời kỳ", "Mốc lịch sử", "Các nội dung phát triển trọng tâm trên slide"],
+            "headers": [
+              "Thời kỳ",
+              "Mốc lịch sử",
+              "Các nội dung phát triển trọng tâm trên slide"
+            ],
             "rows": [
               [
                 "Thời kỳ từ 1848 đến 1871 (Công xã Pari)",
@@ -313,7 +369,8 @@
               ]
             ],
             "sourcePage": 5
-          }
+          },
+          "slideColor": "blue"
         },
         {
           "type": "callout",
@@ -327,13 +384,22 @@
           "text": "Mốc Công xã Pari (1871) chia giai đoạn 1848–1895 làm đôi: Trước 1871 nhấn mạnh lực lượng và động lực giành chính quyền (cách mạng không ngừng, liên minh C-N, chính đảng GCVS, chuyên chính vô sản); Sau 1871 rút kinh nghiệm từ thực tiễn Công xã Pari nên đi sâu vào mô hình tổ chức xã hội mới (nhà nước kiểu mới, xây dựng chính Đảng của GCCN, thời kỳ quá độ lên CNCS và vấn đề gia đình)."
         }
       ],
-      "quickCheckQuestionIds": ["ch1-q018", "ch1-q019", "ch1-q020", "ch1-q021", "ch1-q022"]
+      "quickCheckQuestionIds": [
+        "ch1-q018",
+        "ch1-q019",
+        "ch1-q020",
+        "ch1-q021",
+        "ch1-q022"
+      ]
     },
     {
       "id": "ch1-1.2.2",
       "code": "1.2.2",
       "title": "V.I. Lênin vận dụng và phát triển CNXHKH trong điều kiện mới",
-      "sourcePages": [5, 6],
+      "sourcePages": [
+        5,
+        6
+      ],
       "keywords": [
         "V.I. Lênin",
         "Lý luận trở thành hiện thực",
@@ -358,7 +424,11 @@
           "sourcePage": 6,
           "table": {
             "title": "So sánh giai đoạn trước và sau Cách mạng tháng Mười Nga",
-            "headers": ["Giai đoạn", "Nguồn trang PDF", "Nội dung trọng tâm theo slide"],
+            "headers": [
+              "Giai đoạn",
+              "Nguồn trang PDF",
+              "Nội dung trọng tâm theo slide"
+            ],
             "rows": [
               [
                 "Thời kỳ trước CM tháng Mười Nga",
@@ -372,7 +442,8 @@
               ]
             ],
             "sourcePage": 6
-          }
+          },
+          "slideColor": "blue"
         },
         {
           "type": "timeline",
@@ -442,13 +513,21 @@
           ]
         }
       ],
-      "quickCheckQuestionIds": ["ch1-q024", "ch1-q025", "ch1-q026", "ch1-q027", "ch1-q028"]
+      "quickCheckQuestionIds": [
+        "ch1-q024",
+        "ch1-q025",
+        "ch1-q026",
+        "ch1-q027",
+        "ch1-q028"
+      ]
     },
     {
       "id": "ch1-1.2.3",
       "code": "1.2.3",
       "title": "CNXH sau khi Lênin qua đời đến nay",
-      "sourcePages": [6],
+      "sourcePages": [
+        6
+      ],
       "keywords": [
         "Liên Xô",
         "Stalin",
@@ -479,21 +558,39 @@
           "sourcePage": 6,
           "table": {
             "title": "Các quốc gia / mô hình và nền tảng tư tưởng – lý luận",
-            "headers": ["Quốc gia / Mô hình", "Nền tảng tư tưởng – lý luận theo slide"],
+            "headers": [
+              "Quốc gia / Mô hình",
+              "Nền tảng tư tưởng – lý luận theo slide"
+            ],
             "rows": [
-              ["Liên Xô", "CN Mác – Lênin, tư tưởng Stalin"],
+              [
+                "Liên Xô",
+                "CN Mác – Lênin, tư tưởng Stalin"
+              ],
               [
                 "Trung Quốc",
                 "CN Mác – Lênin, TT Mao Trạch Đông, LL Đặng Tiểu Bình; Thuyết 3 đại diện của Giang Trạch Dân; CNXH hài hòa của Hồ Cẩm Đào; 4 toàn diện (CNXH đặc sắc TQ thời đại mới) của Tập Cận Bình…"
               ],
-              ["Việt Nam", "CN Mác – Lênin, TT Hồ Chí Minh"],
-              ["CHDCND Lào", "CN Mác – Lênin, TT Cayxon Phômvihan"],
+              [
+                "Việt Nam",
+                "CN Mác – Lênin, TT Hồ Chí Minh"
+              ],
+              [
+                "CHDCND Lào",
+                "CN Mác – Lênin, TT Cayxon Phômvihan"
+              ],
               [
                 "Cu Ba",
                 "CN Mác – Lênin, TT Hoxemacti được kết tinh trong tư tưởng và hành động của Phiđen"
               ],
-              ["CHDCND Triều Tiên", "Chủ thuyết Kim Nhật Thành"],
-              ["CNXH thế kỷ XXI", "CN Mác – Lênin, TT Bôlivia và Kinh thánh…"]
+              [
+                "CHDCND Triều Tiên",
+                "Chủ thuyết Kim Nhật Thành"
+              ],
+              [
+                "CNXH thế kỷ XXI",
+                "CN Mác – Lênin, TT Bôlivia và Kinh thánh…"
+              ]
             ],
             "sourcePage": 6
           }
@@ -505,13 +602,22 @@
           "sourcePage": 6
         }
       ],
-      "quickCheckQuestionIds": ["ch1-q030", "ch1-q031", "ch1-q032", "ch1-q033", "ch1-q034"]
+      "quickCheckQuestionIds": [
+        "ch1-q030",
+        "ch1-q031",
+        "ch1-q032",
+        "ch1-q033",
+        "ch1-q034"
+      ]
     },
     {
       "id": "ch1-1.3",
       "code": "1.3",
       "title": "Đối tượng, phương pháp và ý nghĩa của việc nghiên cứu CNXHKH",
-      "sourcePages": [6, 7],
+      "sourcePages": [
+        6,
+        7
+      ],
       "keywords": [
         "Đối tượng nghiên cứu",
         "Quy luật chính trị - xã hội",
@@ -562,7 +668,13 @@
           "text": "Khi phân tích quá trình đổi mới ở Việt Nam: đặt các chính sách vào từng mốc lịch sử để tìm ra quy luật vận động là phương pháp kết hợp lịch sử – lôgíc; đối chiếu chính sách của Việt Nam với Trung Quốc hay Cu Ba là phương pháp so sánh; kết hợp góc nhìn kinh tế học, xã hội học và chính trị học là các phương pháp có tính liên ngành."
         }
       ],
-      "quickCheckQuestionIds": ["ch1-q035", "ch1-q036", "ch1-q037", "ch1-q038", "ch1-q039"]
+      "quickCheckQuestionIds": [
+        "ch1-q035",
+        "ch1-q036",
+        "ch1-q037",
+        "ch1-q038",
+        "ch1-q039"
+      ]
     }
   ],
   "summary": {
@@ -779,7 +891,11 @@
     "distinctionTables": [
       {
         "title": "Phân biệt 3 cụm \"Bộ ba\" dễ nhầm trong mục 1.1",
-        "headers": ["Cụm kiến thức", "Thành phần cụ thể", "Tính chất"],
+        "headers": [
+          "Cụm kiến thức",
+          "Thành phần cụ thể",
+          "Tính chất"
+        ],
         "rows": [
           [
             "3 phát minh khoa học tự nhiên",
@@ -801,12 +917,32 @@
       },
       {
         "title": "Phân biệt các giai đoạn phát triển CNXHKH",
-        "headers": ["Giai đoạn", "Chủ thể", "Dấu ấn quyết định"],
+        "headers": [
+          "Giai đoạn",
+          "Chủ thể",
+          "Dấu ấn quyết định"
+        ],
         "rows": [
-          ["1848 – 1871", "C. Mác & Ph. Ăngghen", "CM không ngừng, chuyên chính vô sản, liên minh C-N, chính đảng GCVS"],
-          ["Sau 1871 – 1895", "C. Mác & Ph. Ăngghen", "Nhà nước kiểu mới, xây dựng chính Đảng GCCN, thời kỳ quá độ lên CNCS, gia đình"],
-          ["Trước CM tháng Mười", "V.I. Lênin", "Chống phi mác-xít, CM DCTS kiểu mới, Đảng kiểu mới, diễn biến CMXHCN"],
-          ["Sau CM tháng Mười", "V.I. Lênin", "Biến lý luận thành hiện thực: dân chủ – CCVS, thành phần KT, văn hóa – giáo dục, biện pháp xây dựng CNXH"]
+          [
+            "1848 – 1871",
+            "C. Mác & Ph. Ăngghen",
+            "CM không ngừng, chuyên chính vô sản, liên minh C-N, chính đảng GCVS"
+          ],
+          [
+            "Sau 1871 – 1895",
+            "C. Mác & Ph. Ăngghen",
+            "Nhà nước kiểu mới, xây dựng chính Đảng GCCN, thời kỳ quá độ lên CNCS, gia đình"
+          ],
+          [
+            "Trước CM tháng Mười",
+            "V.I. Lênin",
+            "Chống phi mác-xít, CM DCTS kiểu mới, Đảng kiểu mới, diễn biến CMXHCN"
+          ],
+          [
+            "Sau CM tháng Mười",
+            "V.I. Lênin",
+            "Biến lý luận thành hiện thực: dân chủ – CCVS, thành phần KT, văn hóa – giáo dục, biện pháp xây dựng CNXH"
+          ]
         ],
         "sourcePage": 6
       }
@@ -834,5 +970,84 @@
       }
     ],
     "examDisclaimer": "Tài liệu ôn nhanh này được tổng hợp bám sát slide bài giảng CNXHKH (trang 1–7, Slide 3–25) nhằm giúp bạn hệ thống hóa kiến thức trọng tâm hiệu quả. Nội dung chỉ mang tính hỗ trợ ôn tập, không khẳng định chắc chắn câu hỏi hay cấu trúc đề thi chính thức của giảng viên và nhà trường."
-  }
+  },
+  "slideExamHighlights": [
+    {
+      "id": "ch1-hl-01",
+      "color": "green",
+      "text": "Chủ nghĩa xã hội khoa học được hiểu theo hai nghĩa: Theo nghĩa rộng, Chủ nghĩa xã hội khoa học là chủ nghĩa Mác – Lênin. Theo nghĩa hẹp, chủ nghĩa xã hội khoa học là một trong ba bộ phận hợp thành chủ nghĩa Mác – Lênin.",
+      "sourcePage": 2,
+      "sectionId": "ch1-1.1.1"
+    },
+    {
+      "id": "ch1-hl-02",
+      "color": "green",
+      "text": "Điều kiện kinh tế: Nền đại công nghiệp (dẫn đến sự ra đời của Chủ nghĩa xã hội khoa học).",
+      "sourcePage": 2,
+      "sectionId": "ch1-1.1.1"
+    },
+    {
+      "id": "ch1-hl-03",
+      "color": "green",
+      "text": "Tiền đề khoa học tự nhiên (Thuyết tế bào; Thuyết tiến hoá; Định luật bảo toàn và chuyển hoá năng lượng) là tiền đề khoa học cho sự ra đời của chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử, cơ sở phương pháp luận cho các nhà sáng lập CNXHKH.",
+      "sourcePage": 3,
+      "sectionId": "ch1-1.1.1"
+    },
+    {
+      "id": "ch1-hl-04",
+      "color": "red",
+      "text": "Ba nguồn gốc lý luận của Chủ nghĩa xã hội khoa học: Triết học cổ điển Đức; Kinh tế chính trị học cổ điển Anh; Chủ nghĩa xã hội không tưởng – phê phán Pháp, Anh.",
+      "sourcePage": 3,
+      "sectionId": "ch1-1.1.1"
+    },
+    {
+      "id": "ch1-hl-05",
+      "color": "blue",
+      "text": "Sự chuyển biến lập trường triết học và lập trường chính trị của C. Mác và Ph. Ăngghen: Từ năm 1843 – 1844 hai ông hoạt động chung.",
+      "sourcePage": 4,
+      "sectionId": "ch1-1.1.2"
+    },
+    {
+      "id": "ch1-hl-06",
+      "color": "green",
+      "text": "Chuyển biến lập trường triết học: Từ lập trường triết học duy tâm chuyển sang duy vật.",
+      "sourcePage": 4,
+      "sectionId": "ch1-1.1.2"
+    },
+    {
+      "id": "ch1-hl-07",
+      "color": "red",
+      "text": "Chuyển biến lập trường chính trị: Từ lập trường cách mạng dân chủ chuyển sang lập trường cộng sản chủ nghĩa (CSCN).",
+      "sourcePage": 4,
+      "sectionId": "ch1-1.1.2"
+    },
+    {
+      "id": "ch1-hl-08",
+      "color": "green",
+      "text": "Ba phát hiện vĩ đại: (1) Học thuyết duy vật lịch sử (cốt lõi nhất là học thuyết hình thái KT–XH); (2) Học thuyết giá trị thặng dư; (3) Học thuyết sứ mệnh lịch sử thế giới của GCCN — khắc phục triệt để hạn chế của CNXH không tưởng – phê phán, khẳng định sự diệt vong không tránh khỏi của CNTB và thắng lợi tất yếu của CNXH.",
+      "sourcePage": 4,
+      "sectionId": "ch1-1.1.2"
+    },
+    {
+      "id": "ch1-hl-09",
+      "color": "green",
+      "text": "Tác phẩm “Tuyên ngôn của Đảng Cộng sản” do C. Mác và Ph. Ăngghen soạn thảo được công bố trước toàn thế giới vào tháng 2 năm 1848 — đánh dấu sự ra đời của CNXHKH, là tác phẩm kinh điển chủ yếu, Cương lĩnh chính trị, kim chỉ nam hành động và ngọn cờ dẫn dắt GCCN và nhân dân lao động toàn thế giới.",
+      "sourcePage": 4,
+      "sectionId": "ch1-1.1.2"
+    },
+    {
+      "id": "ch1-hl-10",
+      "color": "blue",
+      "text": "Thời kỳ 1848 – 1871 (Công xã Pari): Về tư tưởng cách mạng không ngừng; Về nhà nước chuyên chính vô sản; Về tư tưởng liên minh giai cấp (C–N); Về chính đảng cách mạng của giai cấp vô sản.",
+      "sourcePage": 5,
+      "sectionId": "ch1-1.2.1"
+    },
+    {
+      "id": "ch1-hl-11",
+      "color": "blue",
+      "text": "V.I. Lênin thời kỳ sau Cách mạng tháng Mười Nga: Về chính trị (dân chủ và chuyên chính vô sản); Về kinh tế (thành phần KT...); Về văn hóa, giáo dục...; Biện pháp xây dựng CNXH.",
+      "sourcePage": 6,
+      "sectionId": "ch1-1.2.2"
+    }
+  ]
 }

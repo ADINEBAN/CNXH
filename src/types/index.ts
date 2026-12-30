@@ -53,6 +53,22 @@ export interface TimelineItem {
   sourcePage: number;
 }
 
+export type SlideColor = 'red' | 'green' | 'blue';
+
+export interface InlineHighlight {
+  text: string;
+  color: SlideColor;
+}
+
+export interface SlideExamHighlight {
+  id: string;
+  color: SlideColor;
+  text: string;
+  sourcePage: number;
+  sectionId: string;
+  note?: string;
+}
+
 export interface ContentBlock {
   type: 'paragraph' | 'list' | 'quote' | 'callout' | 'example_ai' | 'needs_check' | 'table' | 'timeline';
   title?: string;
@@ -62,6 +78,9 @@ export interface ContentBlock {
   sourcePage?: number;
   table?: ComparisonTable;
   timeline?: TimelineItem[];
+  slideColor?: SlideColor;
+  itemColors?: Record<number, SlideColor>;
+  highlights?: InlineHighlight[];
 }
 
 export interface LessonSection {
@@ -113,6 +132,7 @@ export interface ChapterData {
   sections: LessonSection[];
   summary: ChapterSummary;
   cram: ChapterCram;
+  slideExamHighlights?: SlideExamHighlight[];
 }
 
 export interface Flashcard {

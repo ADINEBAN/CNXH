@@ -17,7 +17,7 @@ export function PdfSlideModal({ open, page, title, onClose }: PdfSlideModalProps
             {title ? `Slide gốc — ${title}` : `Tài liệu gốc — Trang PDF ${page}`}
           </DialogTitle>
           <DialogDescription className="text-xs">
-            Nguồn: SLIDE - CNXHKH - FULL.pdf (GV: Lương Xuân Thành · VKU) · Tham chiếu trang {page}/67
+            Nguồn: SLIDE - CNXHKH - FULL (bản gửi sinh viên 21-08-2025 · GV: Lương Xuân Thành · VKU) · Tham chiếu trang {page}/68
           </DialogDescription>
         </DialogHeader>
         <PdfCanvasViewer initialPage={page} compact />

@@ -6,37 +6,120 @@
   "icon": "Factory",
   "accentColor": "#8B5CF6",
   "pdfStartPage": 7,
-  "pdfEndPage": 17,
+  "pdfEndPage": 18,
   "slideRange": "Slide 26 – 68",
   "description": "Trình bày quan niệm cơ bản của chủ nghĩa Mác – Lênin về giai cấp công nhân và sứ mệnh lịch sử thế giới của giai cấp công nhân; những điểm ổn định, biến đổi và thực tiễn thực hiện sứ mệnh lịch sử của giai cấp công nhân hiện nay; đồng thời làm rõ đặc điểm, nội dung sứ mệnh lịch sử, phương hướng và 5 giải pháp xây dựng giai cấp công nhân Việt Nam hiện nay.",
   "abbreviations": [
-    { "short": "GCCN", "full": "Giai cấp công nhân", "note": "Giai cấp đại biểu cho lực lượng sản xuất và phương thức sản xuất tiên tiến" },
-    { "short": "SMLS", "full": "Sứ mệnh lịch sử", "note": "Phạm trù cơ bản nhất, xuất phát điểm của chủ nghĩa xã hội khoa học" },
-    { "short": "GCTS", "full": "Giai cấp tư sản", "note": "Giai cấp chiếm hữu tư liệu sản xuất chủ yếu trong chủ nghĩa tư bản" },
-    { "short": "GCVS", "full": "Giai cấp vô sản", "note": "Tên gọi khác của giai cấp công nhân trong xã hội tư bản chủ nghĩa" },
-    { "short": "LLSX", "full": "Lực lượng sản xuất", "note": "Tổng hợp người lao động và tư liệu sản xuất trong quá trình sản xuất vật chất" },
-    { "short": "TLSX", "full": "Tư liệu sản xuất", "note": "Công cụ lao động và đối tượng lao động phục vụ sản xuất vật chất" },
-    { "short": "PTSX", "full": "Phương thức sản xuất", "note": "Cách thức con người tiến hành sản xuất vật chất ở từng giai đoạn lịch sử" },
-    { "short": "ĐCS", "full": "Đảng Cộng sản", "note": "Đội tiền phong của giai cấp công nhân, nhân tố chủ quan quan trọng nhất" },
-    { "short": "ĐCSVN", "full": "Đảng Cộng sản Việt Nam", "note": "Kết quả sự kết hợp giữa CN Mác – Lênin, phong trào công nhân và phong trào yêu nước" },
-    { "short": "CNTB", "full": "Chủ nghĩa tư bản", "note": "Chế độ xã hội dựa trên sở hữu tư nhân tư bản chủ nghĩa về tư liệu sản xuất" },
-    { "short": "CNXH", "full": "Chủ nghĩa xã hội", "note": "Giai đoạn đầu của hình thái kinh tế - xã hội cộng sản chủ nghĩa" },
-    { "short": "XHCN", "full": "Xã hội chủ nghĩa", "note": "Tính từ chỉ chế độ, nhà nước, định hướng hoặc con người mới theo mục tiêu CNXH" },
-    { "short": "CNXHKH", "full": "Chủ nghĩa xã hội khoa học", "note": "Một trong ba bộ phận cấu thành chủ nghĩa Mác – Lênin" },
-    { "short": "GCND", "full": "Giai cấp nông dân", "note": "Đồng minh tự nhiên, quan trọng hàng đầu của giai cấp công nhân" },
-    { "short": "GC", "full": "Giai cấp", "note": "Các tập đoàn người có địa vị khác nhau trong một hệ thống sản xuất xã hội" },
-    { "short": "XD", "full": "Xây dựng", "note": "Ký hiệu viết tắt thường xuất hiện trên slide (VD: XD khối liên minh GC)" },
-    { "short": "GTTD", "full": "Giá trị thặng dư", "note": "Phần giá trị mới do công nhân tạo ra vượt quá giá trị sức lao động, bị nhà tư bản chiếm đoạt" },
-    { "short": "CNH-HĐH", "full": "Công nghiệp hóa, hiện đại hóa", "note": "Sự nghiệp mà GCCN Việt Nam giữ vai trò lực lượng đi đầu" },
-    { "short": "KTTT", "full": "Kinh tế thị trường", "note": "Mô hình phát triển kinh tế mà GCCN là nguồn nhân lực lao động chủ yếu" },
-    { "short": "XH", "full": "Xã hội", "note": "Viết tắt thường dùng trong slide bài giảng (VD: XH hiện đại, văn hóa - XH)" }
+    {
+      "short": "GCCN",
+      "full": "Giai cấp công nhân",
+      "note": "Giai cấp đại biểu cho lực lượng sản xuất và phương thức sản xuất tiên tiến"
+    },
+    {
+      "short": "SMLS",
+      "full": "Sứ mệnh lịch sử",
+      "note": "Phạm trù cơ bản nhất, xuất phát điểm của chủ nghĩa xã hội khoa học"
+    },
+    {
+      "short": "GCTS",
+      "full": "Giai cấp tư sản",
+      "note": "Giai cấp chiếm hữu tư liệu sản xuất chủ yếu trong chủ nghĩa tư bản"
+    },
+    {
+      "short": "GCVS",
+      "full": "Giai cấp vô sản",
+      "note": "Tên gọi khác của giai cấp công nhân trong xã hội tư bản chủ nghĩa"
+    },
+    {
+      "short": "LLSX",
+      "full": "Lực lượng sản xuất",
+      "note": "Tổng hợp người lao động và tư liệu sản xuất trong quá trình sản xuất vật chất"
+    },
+    {
+      "short": "TLSX",
+      "full": "Tư liệu sản xuất",
+      "note": "Công cụ lao động và đối tượng lao động phục vụ sản xuất vật chất"
+    },
+    {
+      "short": "PTSX",
+      "full": "Phương thức sản xuất",
+      "note": "Cách thức con người tiến hành sản xuất vật chất ở từng giai đoạn lịch sử"
+    },
+    {
+      "short": "ĐCS",
+      "full": "Đảng Cộng sản",
+      "note": "Đội tiền phong của giai cấp công nhân, nhân tố chủ quan quan trọng nhất"
+    },
+    {
+      "short": "ĐCSVN",
+      "full": "Đảng Cộng sản Việt Nam",
+      "note": "Kết quả sự kết hợp giữa CN Mác – Lênin, phong trào công nhân và phong trào yêu nước"
+    },
+    {
+      "short": "CNTB",
+      "full": "Chủ nghĩa tư bản",
+      "note": "Chế độ xã hội dựa trên sở hữu tư nhân tư bản chủ nghĩa về tư liệu sản xuất"
+    },
+    {
+      "short": "CNXH",
+      "full": "Chủ nghĩa xã hội",
+      "note": "Giai đoạn đầu của hình thái kinh tế - xã hội cộng sản chủ nghĩa"
+    },
+    {
+      "short": "XHCN",
+      "full": "Xã hội chủ nghĩa",
+      "note": "Tính từ chỉ chế độ, nhà nước, định hướng hoặc con người mới theo mục tiêu CNXH"
+    },
+    {
+      "short": "CNXHKH",
+      "full": "Chủ nghĩa xã hội khoa học",
+      "note": "Một trong ba bộ phận cấu thành chủ nghĩa Mác – Lênin"
+    },
+    {
+      "short": "GCND",
+      "full": "Giai cấp nông dân",
+      "note": "Đồng minh tự nhiên, quan trọng hàng đầu của giai cấp công nhân"
+    },
+    {
+      "short": "GC",
+      "full": "Giai cấp",
+      "note": "Các tập đoàn người có địa vị khác nhau trong một hệ thống sản xuất xã hội"
+    },
+    {
+      "short": "XD",
+      "full": "Xây dựng",
+      "note": "Ký hiệu viết tắt thường xuất hiện trên slide (VD: XD khối liên minh GC)"
+    },
+    {
+      "short": "GTTD",
+      "full": "Giá trị thặng dư",
+      "note": "Phần giá trị mới do công nhân tạo ra vượt quá giá trị sức lao động, bị nhà tư bản chiếm đoạt"
+    },
+    {
+      "short": "CNH-HĐH",
+      "full": "Công nghiệp hóa, hiện đại hóa",
+      "note": "Sự nghiệp mà GCCN Việt Nam giữ vai trò lực lượng đi đầu"
+    },
+    {
+      "short": "KTTT",
+      "full": "Kinh tế thị trường",
+      "note": "Mô hình phát triển kinh tế mà GCCN là nguồn nhân lực lao động chủ yếu"
+    },
+    {
+      "short": "XH",
+      "full": "Xã hội",
+      "note": "Viết tắt thường dùng trong slide bài giảng (VD: XH hiện đại, văn hóa - XH)"
+    }
   ],
   "sections": [
     {
       "id": "ch2-2.1.1",
       "code": "2.1.1",
       "title": "Khái niệm và đặc điểm của giai cấp công nhân",
-      "sourcePages": [7, 8],
+      "sourcePages": [
+        7,
+        8
+      ],
       "keywords": [
         "Phạm trù cơ bản nhất",
         "Khái niệm GCCN",
@@ -69,6 +152,16 @@
           "sourcePage": 8
         },
         {
+          "type": "list",
+          "title": "Hai thuộc tính cơ bản của GCCN (Slide 30 – 31 · Bản 21/08/2025)",
+          "items": [
+            "“Sản phẩm của bản thân nền đại công nghiệp là Giai cấp vô sản” (Slide 30).",
+            "Xét về phương thức lao động, phương thức sản xuất: giai cấp công nhân mang thuộc tính cơ bản là giai cấp tạo ra của cải vật chất làm giàu cho xã hội (Slide 31).",
+            "Xét trong quan hệ sản xuất tư bản chủ nghĩa: giai cấp công nhân là giai cấp không có tư liệu sản xuất, đi làm thuê cho nhà tư bản, bị nhà tư bản bóc lột giá trị thặng dư (Slide 31)."
+          ],
+          "sourcePage": 8
+        },
+        {
           "type": "quote",
           "title": "Luận điểm kinh điển về tính tất yếu lịch sử",
           "text": "Cùng với sự phát triển của đại công nghiệp, chính cái nền tảng trên đó giai cấp tư sản đã sản xuất và chiếm hữu sản phẩm của nó đã bị phá sập dưới chân giai cấp tư sản. Trước hết, giai cấp tư sản sản sinh ra người đào huyệt chôn chính nó. Sự sụp đổ của giai cấp tư sản và thắng lợi của giai cấp vô sản đều là tất yếu như nhau.",
@@ -82,13 +175,22 @@
           "sourcePage": 7
         }
       ],
-      "quickCheckQuestionIds": ["ch2-q001", "ch2-q002", "ch2-q004", "ch2-q005", "ch2-q007"]
+      "quickCheckQuestionIds": [
+        "ch2-q001",
+        "ch2-q002",
+        "ch2-q004",
+        "ch2-q005",
+        "ch2-q007"
+      ]
     },
     {
       "id": "ch2-2.1.2",
       "code": "2.1.2",
       "title": "Nội dung sứ mệnh lịch sử của giai cấp công nhân",
-      "sourcePages": [8, 9],
+      "sourcePages": [
+        8,
+        9
+      ],
       "keywords": [
         "SMLS tổng quát",
         "Mục tiêu cao nhất",
@@ -110,7 +212,12 @@
           "title": "Tổng hợp 3 nội dung cụ thể của sứ mệnh lịch sử GCCN",
           "table": {
             "title": "Ba lĩnh vực nội dung SMLS của giai cấp công nhân",
-            "headers": ["Lĩnh vực", "Nội dung trọng tâm", "Cơ sở / Tiền đề quyết định", "Trang PDF"],
+            "headers": [
+              "Lĩnh vực",
+              "Nội dung trọng tâm",
+              "Cơ sở / Tiền đề quyết định",
+              "Trang PDF"
+            ],
             "rows": [
               [
                 "Nội dung kinh tế",
@@ -133,7 +240,8 @@
             ],
             "sourcePage": 9
           },
-          "sourcePage": 9
+          "sourcePage": 9,
+          "slideColor": "red"
         },
         {
           "type": "needs_check",
@@ -148,13 +256,23 @@
           "sourcePage": 9
         }
       ],
-      "quickCheckQuestionIds": ["ch2-q012", "ch2-q013", "ch2-q015", "ch2-q016", "ch2-q017"]
+      "quickCheckQuestionIds": [
+        "ch2-q012",
+        "ch2-q013",
+        "ch2-q015",
+        "ch2-q016",
+        "ch2-q017"
+      ]
     },
     {
       "id": "ch2-2.1.3",
       "code": "2.1.3",
       "title": "Những điều kiện quy định và thực hiện sứ mệnh lịch sử của GCCN",
-      "sourcePages": [9, 10, 11],
+      "sourcePages": [
+        9,
+        10,
+        11
+      ],
       "keywords": [
         "Điều kiện khách quan",
         "Địa vị kinh tế",
@@ -172,7 +290,18 @@
             "Thứ nhất, do địa vị kinh tế của GCCN: GCCN là người sản xuất ra của cải vật chất chủ yếu cho xã hội, làm giàu cho xã hội, có vai trò quyết định sự phát triển của xã hội hiện đại (Trang 9, Slide 36).",
             "Thứ hai, do địa vị chính trị - xã hội của GCCN quy định: (1) GCCN có lợi ích đối lập trực tiếp với lợi ích của GCTS; (2) GCCN có lợi ích cơ bản thống nhất với lợi ích của đại đa số quần chúng nhân dân lao động; (3) GCCN là giai cấp có ý thức tổ chức kỷ luật cao, được rèn luyện trong nền sản xuất đại công nghiệp cùng tinh thần hợp tác và tâm lý lao động công nghiệp — những phẩm chất cần thiết để giữ vai trò lãnh đạo cách mạng (Trang 10, Slides 37–40)."
           ],
-          "sourcePage": 10
+          "sourcePage": 10,
+          "slideColor": "blue"
+        },
+        {
+          "type": "list",
+          "title": "Bổ sung địa vị & phẩm chất GCCN (Slide 37 & 42 · Bản 21/08/2025)",
+          "items": [
+            "Giai cấp công nhân là lực lượng đại biểu cho tương lai, cho xu thế đi lên của tiến trình phát triển lịch sử (Slide 37).",
+            "Nền sản xuất đại công nghiệp và phương thức sản xuất tiên tiến đã rèn luyện cho giai cấp công nhân những phẩm chất đặc biệt về: Tính tổ chức, Kỷ luật lao động, Tâm lý lao động công nghiệp (Slide 42)."
+          ],
+          "sourcePage": 10,
+          "slideColor": "blue"
         },
         {
           "type": "list",
@@ -182,14 +311,25 @@
             "Đảng Cộng sản là nhân tố chủ quan quan trọng nhất để GCCN thực hiện thắng lợi SMLS của mình. Sự ra đời và đảm nhận vai trò lãnh đạo của ĐCS là dấu hiệu về sự trưởng thành vượt bậc của GCCN với tư cách là giai cấp cách mạng (Trang 11, Slide 42).",
             "Xây dựng được khối liên minh giai cấp giữa GCCN với giai cấp nông dân (GCND) và các tầng lớp lao động khác (Trang 11, Slide 43–44)."
           ],
-          "sourcePage": 11
+          "sourcePage": 11,
+          "slideColor": "blue",
+          "highlights": [
+            {
+              "text": "liên minh",
+              "color": "red"
+            }
+          ]
         },
         {
           "type": "table",
           "title": "So sánh quy luật ra đời ĐCS (phổ biến) và ĐCS Việt Nam (đặc thù)",
           "table": {
             "title": "Quy luật phổ biến và tính đặc thù của sự ra đời Đảng Cộng sản",
-            "headers": ["Tiêu chí", "Quy luật phổ biến trên thế giới", "Quy luật đặc thù ở Việt Nam"],
+            "headers": [
+              "Tiêu chí",
+              "Quy luật phổ biến trên thế giới",
+              "Quy luật đặc thù ở Việt Nam"
+            ],
             "rows": [
               [
                 "Các yếu tố kết hợp",
@@ -218,13 +358,24 @@
           "sourcePage": 11
         }
       ],
-      "quickCheckQuestionIds": ["ch2-q024", "ch2-q025", "ch2-q026", "ch2-q028", "ch2-q031"]
+      "quickCheckQuestionIds": [
+        "ch2-q024",
+        "ch2-q025",
+        "ch2-q026",
+        "ch2-q028",
+        "ch2-q031"
+      ]
     },
     {
       "id": "ch2-2.2",
       "code": "2.2",
       "title": "Giai cấp công nhân và thực hiện sứ mệnh lịch sử hiện nay",
-      "sourcePages": [12, 13, 14, 15],
+      "sourcePages": [
+        12,
+        13,
+        14,
+        15
+      ],
       "keywords": [
         "Điểm tương đối ổn định",
         "Nhà máy robot tự động",
@@ -244,13 +395,15 @@
             "Vẫn bị giai cấp tư sản (GCTS) và chủ nghĩa tư bản (CNTB) bóc lột giá trị thặng dư (Trang 12, Slide 47).",
             "Xung đột lợi ích cơ bản giữa GCTS và GCCN (giữa tư bản và lao động) vẫn tồn tại (Trang 13, Slide 49)."
           ],
-          "sourcePage": 12
+          "sourcePage": 12,
+          "slideColor": "blue"
         },
         {
           "type": "callout",
           "title": "Câu hỏi thảo luận trên lớp (Slide 48)",
           "text": "“Trong xã hội hiện đại, nhà tư bản sử dụng nhà máy sản xuất tự động robot điều khiển vậy còn bóc lột không?”",
-          "sourcePage": 12
+          "sourcePage": 12,
+          "slideColor": "red"
         },
         {
           "type": "example_ai",
@@ -267,7 +420,8 @@
             "Biểu hiện mới về xã hội hóa lao động (chuỗi sản xuất toàn cầu, liên kết đa quốc gia).",
             "Ở một số nước XHCN, GCCN đã trở thành giai cấp lãnh đạo thông qua đội tiền phong là Đảng Cộng sản, giữ vai trò cầm quyền trong quá trình xây dựng CNXH."
           ],
-          "sourcePage": 13
+          "sourcePage": 13,
+          "slideColor": "blue"
         },
         {
           "type": "quote",
@@ -281,7 +435,11 @@
           "title": "Bảng so sánh GCCN truyền thống thế kỷ XIX và GCCN hiện đại",
           "table": {
             "title": "Đối chiếu GCCN thế kỷ XIX với GCCN hiện nay",
-            "headers": ["Phương diện so sánh", "GCCN thế kỷ XIX (truyền thống)", "GCCN hiện đại (ngày nay)"],
+            "headers": [
+              "Phương diện so sánh",
+              "GCCN thế kỷ XIX (truyền thống)",
+              "GCCN hiện đại (ngày nay)"
+            ],
             "rows": [
               [
                 "Vai trò trong sản xuất",
@@ -316,7 +474,8 @@
             ],
             "sourcePage": 14
           },
-          "sourcePage": 14
+          "sourcePage": 14,
+          "slideColor": "blue"
         },
         {
           "type": "list",
@@ -326,7 +485,13 @@
             "Về nội dung chính trị - xã hội: Ở các nước tư bản chủ nghĩa, mục tiêu đấu tranh trực tiếp của GCCN và người lao động là chống bất công và bất bình đẳng xã hội (Trang 15, Slide 57). Ở các nước định hướng XHCN, GCCN lãnh đạo nhân dân xây dựng CNXH (Trang 15, Slide 58).",
             "Về nội dung văn hóa - tư tưởng: Đấu tranh để bảo vệ nền tảng tư tưởng của Đảng Cộng sản, giáo dục nhận thức và củng cố niềm tin khoa học đối với lý tưởng, mục tiêu của chủ nghĩa xã hội (Trang 15, Slide 59)."
           ],
-          "sourcePage": 15
+          "sourcePage": 15,
+          "slideColor": "red",
+          "itemColors": {
+            "0": "blue",
+            "1": "red",
+            "2": "red"
+          }
         },
         {
           "type": "needs_check",
@@ -335,13 +500,23 @@
           "sourcePage": 14
         }
       ],
-      "quickCheckQuestionIds": ["ch2-q035", "ch2-q037", "ch2-q039", "ch2-q041", "ch2-q045"]
+      "quickCheckQuestionIds": [
+        "ch2-q035",
+        "ch2-q037",
+        "ch2-q039",
+        "ch2-q041",
+        "ch2-q045"
+      ]
     },
     {
       "id": "ch2-2.3.1-2",
       "code": "2.3.1 – 2.3.2",
       "title": "Đặc điểm và nội dung sứ mệnh lịch sử của GCCN Việt Nam",
-      "sourcePages": [15, 16, 17],
+      "sourcePages": [
+        15,
+        16,
+        17
+      ],
       "keywords": [
         "Đặc điểm GCCN Việt Nam",
         "Đầu thế kỷ XX",
@@ -368,7 +543,11 @@
           "title": "2.3.2. Nội dung sứ mệnh lịch sử của GCCN Việt Nam hiện nay",
           "table": {
             "title": "Ba lĩnh vực nội dung SMLS của GCCN Việt Nam hiện nay",
-            "headers": ["Lĩnh vực", "Nhiệm vụ cốt lõi theo slide bài giảng", "Trang PDF"],
+            "headers": [
+              "Lĩnh vực",
+              "Nhiệm vụ cốt lõi theo slide bài giảng",
+              "Trang PDF"
+            ],
             "rows": [
               [
                 "Nội dung kinh tế",
@@ -388,7 +567,8 @@
             ],
             "sourcePage": 16
           },
-          "sourcePage": 16
+          "sourcePage": 16,
+          "slideColor": "red"
         },
         {
           "type": "needs_check",
@@ -403,13 +583,21 @@
           "sourcePage": 16
         }
       ],
-      "quickCheckQuestionIds": ["ch2-q048", "ch2-q050", "ch2-q052", "ch2-q054", "ch2-q056"]
+      "quickCheckQuestionIds": [
+        "ch2-q048",
+        "ch2-q050",
+        "ch2-q052",
+        "ch2-q054",
+        "ch2-q056"
+      ]
     },
     {
       "id": "ch2-2.3.3",
       "code": "2.3.3",
       "title": "Phương hướng và giải pháp xây dựng GCCN Việt Nam hiện nay",
-      "sourcePages": [17],
+      "sourcePages": [
+        17
+      ],
       "keywords": [
         "Đại hội XII",
         "Phương hướng xây dựng GCCN",
@@ -451,7 +639,13 @@
           "sourcePage": 17
         }
       ],
-      "quickCheckQuestionIds": ["ch2-q058", "ch2-q059", "ch2-q060", "ch2-q061", "ch2-q063"]
+      "quickCheckQuestionIds": [
+        "ch2-q058",
+        "ch2-q059",
+        "ch2-q060",
+        "ch2-q061",
+        "ch2-q063"
+      ]
     }
   ],
   "summary": {
@@ -526,13 +720,41 @@
       }
     ],
     "keyNumbers": [
-      { "number": "3", "meaning": "Ba đặc điểm cơ bản của giai cấp công nhân (phương thức công nghiệp/máy móc; sản phẩm & chủ thể đại công nghiệp; tính tổ chức, kỷ luật, cách mạng triệt để).", "sourcePage": 8 },
-      { "number": "3", "meaning": "Ba nội dung cụ thể của SMLS GCCN: kinh tế, chính trị - xã hội, văn hóa - tư tưởng.", "sourcePage": 9 },
-      { "number": "5", "meaning": "Năm giá trị của hệ giá trị mới trong nội dung văn hóa - tư tưởng: lao động, công bằng, dân chủ, bình đẳng, tự do.", "sourcePage": 9 },
-      { "number": "2 & 3", "meaning": "2 điều kiện khách quan (địa vị kinh tế; địa vị chính trị - xã hội) và 3 điều kiện chủ quan (phát triển số lượng & chất lượng; ĐCS; liên minh giai cấp).", "sourcePage": 11 },
-      { "number": "3 & 4", "meaning": "3 điểm tương đối ổn định và 4 biến đổi, khác biệt của GCCN hiện đại so với thế kỷ XIX.", "sourcePage": 13 },
-      { "number": "3", "meaning": "Ba đặc điểm nổi bật của GCCN Việt Nam (ra đời trước GCTS đầu thế kỷ XX; đối kháng trực tiếp tư bản thực dân Pháp; gắn bó mật thiết với nhân dân).", "sourcePage": 15 },
-      { "number": "Đại hội XII & 5", "meaning": "Phương hướng xây dựng GCCN VN tại Đại hội XII và 5 giải pháp chủ yếu xây dựng GCCN Việt Nam hiện nay.", "sourcePage": 17 }
+      {
+        "number": "3",
+        "meaning": "Ba đặc điểm cơ bản của giai cấp công nhân (phương thức công nghiệp/máy móc; sản phẩm & chủ thể đại công nghiệp; tính tổ chức, kỷ luật, cách mạng triệt để).",
+        "sourcePage": 8
+      },
+      {
+        "number": "3",
+        "meaning": "Ba nội dung cụ thể của SMLS GCCN: kinh tế, chính trị - xã hội, văn hóa - tư tưởng.",
+        "sourcePage": 9
+      },
+      {
+        "number": "5",
+        "meaning": "Năm giá trị của hệ giá trị mới trong nội dung văn hóa - tư tưởng: lao động, công bằng, dân chủ, bình đẳng, tự do.",
+        "sourcePage": 9
+      },
+      {
+        "number": "2 & 3",
+        "meaning": "2 điều kiện khách quan (địa vị kinh tế; địa vị chính trị - xã hội) và 3 điều kiện chủ quan (phát triển số lượng & chất lượng; ĐCS; liên minh giai cấp).",
+        "sourcePage": 11
+      },
+      {
+        "number": "3 & 4",
+        "meaning": "3 điểm tương đối ổn định và 4 biến đổi, khác biệt của GCCN hiện đại so với thế kỷ XIX.",
+        "sourcePage": 13
+      },
+      {
+        "number": "3",
+        "meaning": "Ba đặc điểm nổi bật của GCCN Việt Nam (ra đời trước GCTS đầu thế kỷ XX; đối kháng trực tiếp tư bản thực dân Pháp; gắn bó mật thiết với nhân dân).",
+        "sourcePage": 15
+      },
+      {
+        "number": "Đại hội XII & 5",
+        "meaning": "Phương hướng xây dựng GCCN VN tại Đại hội XII và 5 giải pháp chủ yếu xây dựng GCCN Việt Nam hiện nay.",
+        "sourcePage": 17
+      }
     ],
     "commonConfusions": [
       {
@@ -590,20 +812,48 @@
     "distinctionTables": [
       {
         "title": "Phân biệt Điều kiện khách quan và Điều kiện chủ quan",
-        "headers": ["Tiêu chí", "Điều kiện khách quan (2.1.3.1)", "Điều kiện chủ quan (2.1.3.2)"],
+        "headers": [
+          "Tiêu chí",
+          "Điều kiện khách quan (2.1.3.1)",
+          "Điều kiện chủ quan (2.1.3.2)"
+        ],
         "rows": [
-          ["Vai trò", "QUY ĐỊNH sứ mệnh lịch sử thuộc về GCCN", "Giúp GCCN THỰC HIỆN thắng lợi sứ mệnh lịch sử"],
-          ["Số lượng yếu tố", "2 yếu tố: Địa vị kinh tế; Địa vị chính trị - xã hội", "3 yếu tố: Phát triển số lượng & chất lượng; ĐCS; Liên minh giai cấp"],
-          ["Yếu tố quan trọng nhất", "Địa vị kinh tế gắn với LLSX và PTSX tiên tiến", "Đảng Cộng sản (nhân tố chủ quan quan trọng nhất)"]
+          [
+            "Vai trò",
+            "QUY ĐỊNH sứ mệnh lịch sử thuộc về GCCN",
+            "Giúp GCCN THỰC HIỆN thắng lợi sứ mệnh lịch sử"
+          ],
+          [
+            "Số lượng yếu tố",
+            "2 yếu tố: Địa vị kinh tế; Địa vị chính trị - xã hội",
+            "3 yếu tố: Phát triển số lượng & chất lượng; ĐCS; Liên minh giai cấp"
+          ],
+          [
+            "Yếu tố quan trọng nhất",
+            "Địa vị kinh tế gắn với LLSX và PTSX tiên tiến",
+            "Đảng Cộng sản (nhân tố chủ quan quan trọng nhất)"
+          ]
         ],
         "sourcePage": 11
       },
       {
         "title": "Phân biệt SMLS chính trị - xã hội hiện nay giữa hai loại hình quốc gia",
-        "headers": ["Nhóm quốc gia", "Mục tiêu / Nội dung chính trị - xã hội", "Trang PDF"],
+        "headers": [
+          "Nhóm quốc gia",
+          "Mục tiêu / Nội dung chính trị - xã hội",
+          "Trang PDF"
+        ],
         "rows": [
-          ["Các nước tư bản chủ nghĩa", "Mục tiêu đấu tranh trực tiếp là chống bất công và bất bình đẳng xã hội", "Trang 15 (Slide 57)"],
-          ["Các nước định hướng XHCN", "GCCN lãnh đạo nhân dân xây dựng chủ nghĩa xã hội", "Trang 15 (Slide 58)"]
+          [
+            "Các nước tư bản chủ nghĩa",
+            "Mục tiêu đấu tranh trực tiếp là chống bất công và bất bình đẳng xã hội",
+            "Trang 15 (Slide 57)"
+          ],
+          [
+            "Các nước định hướng XHCN",
+            "GCCN lãnh đạo nhân dân xây dựng chủ nghĩa xã hội",
+            "Trang 15 (Slide 58)"
+          ]
         ],
         "sourcePage": 15
       }
@@ -636,5 +886,105 @@
       }
     ],
     "examDisclaimer": "Tài liệu ôn cấp tốc được biên soạn bám sát 100% nội dung bài giảng PDF môn Chủ nghĩa xã hội khoa học (VKU, trang 7–17, Slide 26–68) nhằm hệ thống hóa kiến thức trọng tâm, KHÔNG phải đề thi lộ hay ngân hàng đề thi chính thức của nhà trường."
-  }
+  },
+  "slideExamHighlights": [
+    {
+      "id": "ch2-hl-01",
+      "color": "red",
+      "text": "Nội dung kinh tế: GCCN sản xuất ra của cải vật chất ngày càng nhiều đáp ứng nhu cầu ngày càng tăng của con người và xã hội, tạo tiền đề vật chất – kỹ thuật cho sự ra đời của xã hội mới.",
+      "sourcePage": 9,
+      "sectionId": "ch2-2.1.2"
+    },
+    {
+      "id": "ch2-hl-02",
+      "color": "red",
+      "text": "Nội dung chính trị – xã hội: Dưới sự lãnh đạo của ĐCS, GCCN tiến hành đấu tranh giành chính quyền, xây dựng nhà nước mới của nhân dân.",
+      "sourcePage": 9,
+      "sectionId": "ch2-2.1.2"
+    },
+    {
+      "id": "ch2-hl-03",
+      "color": "red",
+      "text": "Nội dung văn hóa, tư tưởng: Cải tạo xã hội cũ và xây dựng xã hội mới trên lĩnh vực văn hóa, tư tưởng cần tập trung xây dựng hệ giá trị mới: lao động; công bằng; dân chủ; bình đẳng và tự do.",
+      "sourcePage": 9,
+      "sectionId": "ch2-2.1.2"
+    },
+    {
+      "id": "ch2-hl-04",
+      "color": "blue",
+      "text": "Điều kiện khách quan: (1) Địa vị kinh tế của GCCN; (2) Địa vị chính trị – xã hội: GCCN có lợi ích cơ bản thống nhất với lợi ích của đại đa số quần chúng nhân dân lao động; GCCN là giai cấp có ý thức tổ chức kỷ luật cao.",
+      "sourcePage": 10,
+      "sectionId": "ch2-2.1.3"
+    },
+    {
+      "id": "ch2-hl-05",
+      "color": "blue",
+      "text": "Ba điều kiện chủ quan để GCCN thực hiện SMLS: (1) Sự phát triển của bản thân GCCN về số lượng và chất lượng; (2) ĐCS là nhân tố chủ quan quan trọng nhất để GCCN thực hiện thắng lợi SMLS; (3) Xây dựng được khối liên minh giai cấp giữa GCCN với GCND & các tầng lớp lao động khác.",
+      "sourcePage": 12,
+      "sectionId": "ch2-2.1.3"
+    },
+    {
+      "id": "ch2-hl-06",
+      "color": "red",
+      "text": "Xây dựng được khối liên minh giai cấp giữa GCCN với GCND và các tầng lớp lao động khác.",
+      "sourcePage": 12,
+      "sectionId": "ch2-2.1.3"
+    },
+    {
+      "id": "ch2-hl-07",
+      "color": "blue",
+      "text": "Điểm tương đối ổn định của GCCN hiện nay so với thế kỷ XIX: Vẫn là LLSX hàng đầu của XH hiện đại; Vẫn bị GCTS & CNTB bóc lột giá trị thặng dư; Xung đột lợi ích cơ bản giữa GCTS & GCCN (giữa tư bản và lao động) vẫn tồn tại.",
+      "sourcePage": 13,
+      "sectionId": "ch2-2.2"
+    },
+    {
+      "id": "ch2-hl-08",
+      "color": "red",
+      "text": "Câu hỏi trọng tâm: Trong xã hội hiện đại, nhà tư bản sử dụng nhà máy sản xuất tự động robot điều khiển vậy còn bóc lột không?",
+      "sourcePage": 13,
+      "sectionId": "ch2-2.2"
+    },
+    {
+      "id": "ch2-hl-09",
+      "color": "blue",
+      "text": "Những biến đổi và khác biệt của GCCN hiện đại: Xu hướng trí tuệ hóa GCCN (công nhân tri thức); Tham gia vào sở hữu (trung lưu hóa); Biểu hiện mới về xã hội hóa lao động; Ở một số nước XHCN, GCCN đã trở thành giai cấp lãnh đạo thông qua đội tiền phong là ĐCS.",
+      "sourcePage": 13,
+      "sectionId": "ch2-2.2"
+    },
+    {
+      "id": "ch2-hl-10",
+      "color": "blue",
+      "text": "Nội dung kinh tế trên thế giới hiện nay: Vẫn là lực lượng giữ vai trò sản xuất vật chất chủ yếu cho xã hội, quyết định sự tồn tại của xã hội.",
+      "sourcePage": 15,
+      "sectionId": "ch2-2.2"
+    },
+    {
+      "id": "ch2-hl-11",
+      "color": "red",
+      "text": "Ở các nước định hướng XHCN: GCCN lãnh đạo nhân dân xây dựng CNXH.",
+      "sourcePage": 15,
+      "sectionId": "ch2-2.2"
+    },
+    {
+      "id": "ch2-hl-12",
+      "color": "red",
+      "text": "Nội dung văn hóa – tư tưởng hiện nay: Đấu tranh để bảo vệ nền tảng tư tưởng của Đảng Cộng sản, giáo dục nhận thức và củng cố niềm tin khoa học đối với lý tưởng, mục tiêu của chủ nghĩa xã hội.",
+      "sourcePage": 16,
+      "sectionId": "ch2-2.2"
+    },
+    {
+      "id": "ch2-hl-13",
+      "color": "red",
+      "text": "GCCN Việt Nam phát huy vai trò và trách nhiệm của lực lượng đi đầu trong sự nghiệp đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước; thực hiện khối liên minh công – nông – trí thức phát triển nông nghiệp – nông thôn – nông dân bền vững.",
+      "sourcePage": 16,
+      "sectionId": "ch2-2.3.1-2"
+    },
+    {
+      "id": "ch2-hl-14",
+      "color": "red",
+      "text": "Nội dung văn hóa tư tưởng GCCN Việt Nam: Xây dựng và phát triển nền văn hóa Việt Nam tiên tiến, đậm đà bản sắc dân tộc có nội dung cốt lõi là xây dựng con người mới XHCN, giáo dục đạo đức cách mạng, rèn luyện lối sống, tác phong công nghiệp, văn minh, hiện đại, xây dựng hệ giá trị văn hóa và con người Việt Nam, hoàn thiện nhân cách.",
+      "sourcePage": 17,
+      "sectionId": "ch2-2.3.1-2"
+    }
+  ]
 }

@@ -8,7 +8,7 @@ import { Card } from '@/components/ui/Card';
 
 export function DocumentsPage() {
   const [searchParams] = useSearchParams();
-  const initialPage = Math.max(1, Math.min(67, Number(searchParams.get('page')) || 1));
+  const initialPage = Math.max(1, Math.min(68, Number(searchParams.get('page')) || 1));
   const [targetPage, setTargetPage] = useState(initialPage);
   const [currentPage, setCurrentPage] = useState(initialPage);
 
@@ -18,7 +18,7 @@ export function DocumentsPage() {
         <div>
           <h1 className="text-2xl font-bold tracking-tight">Tài liệu slide gốc (PDF)</h1>
           <p className="text-sm text-muted-foreground">
-            SLIDE - CNXHKH - FULL.pdf · 67 trang (GV: Lương Xuân Thành · Trường ĐH CNTT & TT Việt – Hàn VKU).
+            SLIDE - CNXHKH - FULL (bản gửi sinh viên 21-08-2025) · 68 trang có bôi màu đỏ & xanh trọng tâm thi (GV: Lương Xuân Thành · VKU).
           </p>
         </div>
         <a
