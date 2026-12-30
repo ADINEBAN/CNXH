@@ -22,8 +22,8 @@ export function DocumentsPage() {
           </p>
         </div>
         <a
-          href="/documents/cnxhkh.pdf"
-          download="SLIDE-CNXHKH-FULL.pdf"
+          href="/documents/cnxhkh.pdf?v=20250821"
+          download="SLIDE-CNXHKH-FULL-21-08-2025.pdf"
           className="inline-flex h-10 items-center justify-center gap-2 rounded-xl bg-primary px-4 text-sm font-medium text-white shadow-sm hover:bg-primary/90"
         >
           <Download className="h-4 w-4" />

@@ -33,10 +33,10 @@ export default defineConfig({
         globPatterns: ['**/*.{js,css,html,ico,png,svg,json,woff2}'],
         runtimeCaching: [
           {
-            urlPattern: /\/documents\/.*\.pdf$/i,
-            handler: 'CacheFirst',
+            urlPattern: /\/documents\/.*\.pdf(\?.*)?$/i,
+            handler: 'NetworkFirst',
             options: {
-              cacheName: 'pdf-documents-cache',
+              cacheName: 'pdf-documents-v2',
               expiration: {
                 maxEntries: 5,
                 maxAgeSeconds: 60 * 60 * 24 * 30,
