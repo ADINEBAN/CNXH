@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
 import { toast } from 'sonner';
 import {
@@ -8,6 +8,7 @@ import {
   Bookmark,
   CheckCircle2,
   Clock,
+  FastForward,
   FileText,
   Flag,
   Lightbulb,
@@ -47,6 +48,8 @@ export function PracticePage() {
   const navigate = useNavigate();
 
   const {
+    settings,
+    updateSettings,
     activeQuiz,
     setActiveQuiz,
     updateActiveQuiz,
@@ -56,6 +59,29 @@ export function PracticePage() {
     toggleQuestionBookmark,
     recordQuestionAnswer,
   } = useStudyStore();
+
+  const autoNext = Boolean(settings.autoNext);
+  const autoNextTimerRef = useRef<number | null>(null);
+  const [pendingAutoNext, setPendingAutoNext] = useState(false);
+
+  const clearAutoNextTimer = useCallback(() => {
+    if (autoNextTimerRef.current !== null) {
+      window.clearTimeout(autoNextTimerRef.current);
+      autoNextTimerRef.current = null;
+    }
+    setPendingAutoNext(false);
+  }, []);
+
+  const toggleAutoNext = useCallback(() => {
+    const nextVal = !autoNext;
+    updateSettings({ autoNext: nextVal });
+    if (!nextVal) clearAutoNextTimer();
+    toast.info(
+      nextVal
+        ? 'Đã BẬT tự động chuyển câu tiếp theo (phím N).'
+        : 'Đã TẮT tự động chuyển câu tiếp theo (phím N).'
+    );
+  }, [autoNext, updateSettings, clearAutoNextTimer]);
 
   // Configurator state
   const preChapter = Number(searchParams.get('chapter'));
@@ -219,11 +245,30 @@ export function PracticePage() {
     [currentQuestion, activeQuiz]
   );
 
+  const goNext = useCallback(() => {
+    clearAutoNextTimer();
+    if (!activeQuiz) return;
+    if (activeQuiz.currentIndex + 1 < sessionQuestions.length) {
+      updateActiveQuiz((prev) => ({ ...prev, currentIndex: prev.currentIndex + 1 }));
+    } else {
+      setViewMode('summary');
+    }
+  }, [activeQuiz, sessionQuestions.length, updateActiveQuiz, clearAutoNextTimer]);
+
+  const goPrev = useCallback(() => {
+    clearAutoNextTimer();
+    if (!activeQuiz) return;
+    if (activeQuiz.currentIndex > 0) {
+      updateActiveQuiz((prev) => ({ ...prev, currentIndex: prev.currentIndex - 1 }));
+    }
+  }, [activeQuiz, updateActiveQuiz, clearAutoNextTimer]);
+
   const handleSelectOption = useCallback(
     (optionId: 'a' | 'b' | 'c' | 'd') => {
       if (!activeQuiz || !currentQuestion) return;
       if (activeQuiz.checkedIds.includes(currentQuestion.id)) return;
 
+      const isCorrect = optionId === currentQuestion.correctAnswerId;
       recordQuestionAnswer(currentQuestion, optionId, activeQuiz.mode === 'wrong_review');
       updateActiveQuiz((prev) => ({
         ...prev,
@@ -231,27 +276,54 @@ export function PracticePage() {
         checkedIds: [...prev.checkedIds, currentQuestion.id],
         skippedIds: prev.skippedIds.filter((id) => id !== currentQuestion.id),
       }));
+
+      if (autoNext) {
+        clearAutoNextTimer();
+        setPendingAutoNext(true);
+        const delayMs = isCorrect ? 850 : 1800;
+        const isLast = activeQuiz.currentIndex + 1 >= sessionQuestions.length;
+        autoNextTimerRef.current = window.setTimeout(() => {
+          autoNextTimerRef.current = null;
+          setPendingAutoNext(false);
+          if (!isLast) {
+            updateActiveQuiz((prev) => ({
+              ...prev,
+              currentIndex: Math.min(prev.questionIds.length - 1, prev.currentIndex + 1),
+            }));
+          } else {
+            setViewMode('summary');
+          }
+        }, delayMs);
+      }
     },
-    [activeQuiz, currentQuestion, recordQuestionAnswer, updateActiveQuiz]
+    [
+      activeQuiz,
+      currentQuestion,
+      recordQuestionAnswer,
+      updateActiveQuiz,
+      autoNext,
+      clearAutoNextTimer,
+      sessionQuestions.length,
+    ]
   );
 
-  const goNext = useCallback(() => {
-    if (!activeQuiz) return;
-    if (activeQuiz.currentIndex + 1 < sessionQuestions.length) {
-      updateActiveQuiz((prev) => ({ ...prev, currentIndex: prev.currentIndex + 1 }));
-    } else {
-      setViewMode('summary');
-    }
-  }, [activeQuiz, sessionQuestions.length, updateActiveQuiz]);
+  // Clear auto-next timer on unmount or when leaving playing view
+  useEffect(() => {
+    return () => {
+      if (autoNextTimerRef.current !== null) {
+        window.clearTimeout(autoNextTimerRef.current);
+      }
+    };
+  }, []);
 
-  const goPrev = useCallback(() => {
-    if (!activeQuiz) return;
-    if (activeQuiz.currentIndex > 0) {
-      updateActiveQuiz((prev) => ({ ...prev, currentIndex: prev.currentIndex - 1 }));
+  useEffect(() => {
+    if (viewMode !== 'playing') {
+      clearAutoNextTimer();
     }
-  }, [activeQuiz, updateActiveQuiz]);
+  }, [viewMode, clearAutoNextTimer]);
 
   const handleSkip = () => {
+    clearAutoNextTimer();
     if (!activeQuiz || !currentQuestion) return;
     if (!activeQuiz.checkedIds.includes(currentQuestion.id)) {
       updateActiveQuiz((prev) => ({
@@ -269,14 +341,39 @@ export function PracticePage() {
     }
   };
 
-  // Keyboard shortcuts: A/B/C/D or 1/2/3/4 select displayed option, Enter moves next after checked
+  // Keyboard shortcuts:
+  // - 1/2/3/4 or A/B/C/D: select displayed option A/B/C/D
+  // - ArrowRight: next question; ArrowLeft: previous question
+  // - Enter: next question after checked
+  // - N: toggle Auto-Next
   useEffect(() => {
-    if (viewMode !== 'playing' || !currentQuestion) return;
+    if (viewMode !== 'playing' || !currentQuestion || pdfModal.open) return;
     const onKeyDown = (e: KeyboardEvent) => {
-      const tag = (e.target as HTMLElement)?.tagName;
-      if (tag === 'INPUT' || tag === 'TEXTAREA') return;
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      const target = e.target as HTMLElement | null;
+      const tag = target?.tagName;
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || target?.isContentEditable) {
+        return;
+      }
+
+      if (e.key === 'ArrowRight') {
+        e.preventDefault();
+        goNext();
+        return;
+      }
+      if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        goPrev();
+        return;
+      }
 
       const key = e.key.toLowerCase();
+      if (key === 'n') {
+        e.preventDefault();
+        toggleAutoNext();
+        return;
+      }
+
       if (!isChecked) {
         const idxMap: Record<string, number> = {
           a: 0,
@@ -300,7 +397,17 @@ export function PracticePage() {
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [viewMode, currentQuestion, isChecked, currentOptionOrder, handleSelectOption, goNext]);
+  }, [
+    viewMode,
+    currentQuestion,
+    pdfModal.open,
+    isChecked,
+    currentOptionOrder,
+    handleSelectOption,
+    goNext,
+    goPrev,
+    toggleAutoNext,
+  ]);
 
   // --- SETUP SCREEN ---
   if (viewMode === 'setup') {
@@ -494,6 +601,15 @@ export function PracticePage() {
                   <label className="flex cursor-pointer items-center gap-2">
                     <input
                       type="checkbox"
+                      checked={autoNext}
+                      onChange={(e) => updateSettings({ autoNext: e.target.checked })}
+                      className="h-4 w-4 rounded accent-primary"
+                    />
+                    <span>Tự động chuyển câu tiếp theo</span>
+                  </label>
+                  <label className="flex cursor-pointer items-center gap-2">
+                    <input
+                      type="checkbox"
                       checked={enableTimer}
                       onChange={(e) => setEnableTimer(e.target.checked)}
                       className="h-4 w-4 rounded accent-primary"
@@ -564,9 +680,10 @@ export function PracticePage() {
               Bắt đầu luyện tập
             </Button>
             <p className="text-[11px] leading-relaxed text-muted-foreground">
-              Mẹo: Trong lúc làm bài, bấm phím <kbd className="rounded border px-1">A–D</kbd> hoặc{' '}
-              <kbd className="rounded border px-1">1–4</kbd> để chọn đáp án nhanh, bấm{' '}
-              <kbd className="rounded border px-1">Enter</kbd> để sang câu tiếp theo.
+              Phím tắt: <kbd className="rounded border px-1">1–4</kbd> hoặc{' '}
+              <kbd className="rounded border px-1">A–D</kbd> chọn đáp án,{' '}
+              <kbd className="rounded border px-1">←</kbd> <kbd className="rounded border px-1">→</kbd> chuyển câu,{' '}
+              <kbd className="rounded border px-1">N</kbd> bật/tắt tự động next.
             </p>
           </Card>
         </div>
@@ -698,7 +815,24 @@ export function PracticePage() {
             </span>
           </div>
 
-          <div className="flex items-center gap-2.5">
+          <div className="flex flex-wrap items-center gap-2">
+            <Button
+              size="sm"
+              variant={autoNext ? 'default' : 'outline'}
+              onClick={toggleAutoNext}
+              title="Bật/tắt tự động chuyển sang câu tiếp theo sau khi chọn đáp án (Phím N)"
+            >
+              <FastForward className="h-3.5 w-3.5" />
+              <span>Tự động next: {autoNext ? 'BẬT' : 'TẮT'}</span>
+              <kbd
+                className={cn(
+                  'hidden rounded px-1 py-0.5 text-[10px] font-bold sm:inline-block',
+                  autoNext ? 'bg-white/20 text-white' : 'bg-muted text-muted-foreground'
+                )}
+              >
+                N
+              </kbd>
+            </Button>
             {secondsLeft !== null && (
               <Badge variant={secondsLeft <= 60 ? 'destructive' : 'warning'}>
                 <Clock className="h-3.5 w-3.5" />
@@ -830,6 +964,11 @@ export function PracticePage() {
                     <span className="flex-1 pt-0.5 text-sm leading-relaxed sm:text-[15px]">
                       {option.text}
                     </span>
+                    {!isChecked && (
+                      <kbd className="mt-1 hidden h-6 min-w-6 shrink-0 items-center justify-center rounded-md border border-border bg-muted/70 px-1.5 text-[11px] font-semibold text-muted-foreground sm:inline-flex">
+                        {displayIdx + 1}
+                      </kbd>
+                    )}
                     {isChecked && isRight && (
                       <CheckCircle2 className="mt-1 h-5 w-5 shrink-0 text-emerald-500" />
                     )}
@@ -939,6 +1078,19 @@ export function PracticePage() {
               </div>
             )}
 
+            {/* Auto-next notice when active */}
+            {pendingAutoNext && (
+              <div className="flex items-center justify-between gap-2 rounded-xl border border-primary/25 bg-primary/[0.06] px-3.5 py-2 text-xs">
+                <span className="flex items-center gap-2 font-medium text-primary">
+                  <FastForward className="h-3.5 w-3.5 animate-pulse" />
+                  Đang tự động chuyển sang câu tiếp theo...
+                </span>
+                <Button size="sm" variant="outline" onClick={clearAutoNextTimer}>
+                  Giữ lại xem giải thích
+                </Button>
+              </div>
+            )}
+
             {/* Navigation Footer */}
             <div className="flex flex-wrap items-center justify-between gap-2 border-t border-border pt-4">
               <Button
@@ -948,6 +1100,9 @@ export function PracticePage() {
               >
                 <ArrowLeft className="h-4 w-4" />
                 Câu trước
+                <kbd className="ml-1 hidden rounded border border-border bg-muted px-1 text-[10px] text-muted-foreground sm:inline-block">
+                  ←
+                </kbd>
               </Button>
               <div className="flex items-center gap-2">
                 {!isChecked && (
@@ -961,8 +1116,29 @@ export function PracticePage() {
                     ? 'Xem kết quả'
                     : 'Câu tiếp theo'}
                   <ArrowRight className="h-4 w-4" />
+                  <kbd className="ml-1 hidden rounded bg-white/20 px-1 text-[10px] text-white sm:inline-block">
+                    →
+                  </kbd>
                 </Button>
               </div>
+            </div>
+
+            <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-[11px] text-muted-foreground">
+              <span>
+                <kbd className="rounded border border-border bg-muted px-1.5 py-0.5 font-semibold">1–4</kbd>{' '}
+                /{' '}
+                <kbd className="rounded border border-border bg-muted px-1.5 py-0.5 font-semibold">A–D</kbd>{' '}
+                chọn đáp án
+              </span>
+              <span>
+                <kbd className="rounded border border-border bg-muted px-1.5 py-0.5 font-semibold">←</kbd>{' '}
+                <kbd className="rounded border border-border bg-muted px-1.5 py-0.5 font-semibold">→</kbd>{' '}
+                chuyển câu
+              </span>
+              <span>
+                <kbd className="rounded border border-border bg-muted px-1.5 py-0.5 font-semibold">N</kbd>{' '}
+                bật/tắt tự động next
+              </span>
             </div>
           </Card>
         </div>
@@ -983,7 +1159,10 @@ export function PracticePage() {
                 return (
                   <button
                     key={q.id}
-                    onClick={() => updateActiveQuiz((prev) => ({ ...prev, currentIndex: idx }))}
+                    onClick={() => {
+                      clearAutoNextTimer();
+                      updateActiveQuiz((prev) => ({ ...prev, currentIndex: idx }));
+                    }}
                     className={cn(
                       'relative flex h-9 items-center justify-center rounded-lg border text-xs font-semibold transition-all',
                       checked

@@ -251,4 +251,5 @@ export interface StudySettings {
   dailyMinutesGoal: number;
   examDate: string | null; // YYYY-MM-DD
   studentName: string;
+  autoNext?: boolean;
 }

@@ -136,6 +136,21 @@ export function SettingsPage() {
             />
           </div>
         </div>
+
+        <label className="flex cursor-pointer items-center justify-between gap-4 rounded-xl border border-border bg-background/70 p-3.5">
+          <div>
+            <div className="text-sm font-semibold">Tự động chuyển câu tiếp theo (Auto-next)</div>
+            <div className="text-xs text-muted-foreground">
+              Tự động sang câu kế tiếp sau khi chọn đáp án trong Luyện trắc nghiệm & Thi thử (bật/tắt nhanh bằng phím N).
+            </div>
+          </div>
+          <input
+            type="checkbox"
+            checked={Boolean(settings.autoNext)}
+            onChange={(e) => updateSettings({ autoNext: e.target.checked })}
+            className="h-4 w-4 shrink-0 rounded accent-primary"
+          />
+        </label>
       </Card>
 
       {/* Appearance */}

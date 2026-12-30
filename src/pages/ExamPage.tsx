@@ -8,6 +8,7 @@ import {
   BookOpen,
   CheckCircle2,
   Clock,
+  FastForward,
   FileCheck2,
   FileText,
   Flag,
@@ -66,12 +67,35 @@ const PRESETS = [
 export function ExamPage() {
   const navigate = useNavigate();
   const {
+    settings,
+    updateSettings,
     activeExam,
     setActiveExam,
     updateActiveExam,
     examHistory,
     recordExamAttempt,
   } = useStudyStore();
+
+  const autoNext = Boolean(settings.autoNext);
+  const autoNextTimerRef = useRef<number | null>(null);
+
+  const clearAutoNextTimer = useCallback(() => {
+    if (autoNextTimerRef.current !== null) {
+      window.clearTimeout(autoNextTimerRef.current);
+      autoNextTimerRef.current = null;
+    }
+  }, []);
+
+  const toggleAutoNext = useCallback(() => {
+    const nextVal = !autoNext;
+    updateSettings({ autoNext: nextVal });
+    if (!nextVal) clearAutoNextTimer();
+    toast.info(
+      nextVal
+        ? 'Đã BẬT tự động chuyển câu tiếp theo (phím N).'
+        : 'Đã TẮT tự động chuyển câu tiếp theo (phím N).'
+    );
+  }, [autoNext, updateSettings, clearAutoNextTimer]);
 
   const [selectedPreset, setSelectedPreset] = useState<'p40' | 'p50' | 'p60' | 'custom'>('p40');
   const [customCount, setCustomCount] = useState(30);
@@ -94,6 +118,125 @@ export function ExamPage() {
       .map((id) => QUESTION_BY_ID[id])
       .filter((q): q is Question => Boolean(q));
   }, [activeExam]);
+
+  const examGoNext = useCallback(() => {
+    clearAutoNextTimer();
+    if (!activeExam) return;
+    if (activeExam.currentIndex < examQuestions.length - 1) {
+      updateActiveExam((prev) => ({
+        ...prev,
+        currentIndex: Math.min(prev.questionIds.length - 1, prev.currentIndex + 1),
+      }));
+    }
+  }, [activeExam, examQuestions.length, updateActiveExam, clearAutoNextTimer]);
+
+  const examGoPrev = useCallback(() => {
+    clearAutoNextTimer();
+    if (!activeExam) return;
+    if (activeExam.currentIndex > 0) {
+      updateActiveExam((prev) => ({
+        ...prev,
+        currentIndex: Math.max(0, prev.currentIndex - 1),
+      }));
+    }
+  }, [activeExam, updateActiveExam, clearAutoNextTimer]);
+
+  const handleExamSelectOption = useCallback(
+    (questionId: string, optId: 'a' | 'b' | 'c' | 'd') => {
+      if (!activeExam || activeExam.submitted) return;
+      updateActiveExam((prev) => ({
+        ...prev,
+        answers: { ...prev.answers, [questionId]: optId },
+      }));
+
+      if (autoNext && activeExam.currentIndex < examQuestions.length - 1) {
+        clearAutoNextTimer();
+        autoNextTimerRef.current = window.setTimeout(() => {
+          autoNextTimerRef.current = null;
+          updateActiveExam((prev) => ({
+            ...prev,
+            currentIndex: Math.min(prev.questionIds.length - 1, prev.currentIndex + 1),
+          }));
+        }, 350);
+      }
+    },
+    [activeExam, autoNext, examQuestions.length, updateActiveExam, clearAutoNextTimer]
+  );
+
+  // Clean up auto-next timer on unmount
+  useEffect(() => {
+    return () => {
+      if (autoNextTimerRef.current !== null) {
+        window.clearTimeout(autoNextTimerRef.current);
+      }
+    };
+  }, []);
+
+  // Keyboard shortcuts during active exam:
+  // - 1/2/3/4 or A/B/C/D: pick displayed option A/B/C/D
+  // - ArrowRight: next question; ArrowLeft: previous question
+  // - N: toggle Auto-Next
+  useEffect(() => {
+    if (!activeExam || activeExam.submitted || confirmSubmitOpen || pdfModal.open) return;
+    const currentQ = examQuestions[activeExam.currentIndex];
+    if (!currentQ) return;
+    const order = activeExam.optionOrders[currentQ.id] ?? ['a', 'b', 'c', 'd'];
+
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      const target = e.target as HTMLElement | null;
+      const tag = target?.tagName;
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || target?.isContentEditable) {
+        return;
+      }
+
+      if (e.key === 'ArrowRight') {
+        e.preventDefault();
+        examGoNext();
+        return;
+      }
+      if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        examGoPrev();
+        return;
+      }
+
+      const key = e.key.toLowerCase();
+      if (key === 'n') {
+        e.preventDefault();
+        toggleAutoNext();
+        return;
+      }
+
+      const idxMap: Record<string, number> = {
+        a: 0,
+        '1': 0,
+        b: 1,
+        '2': 1,
+        c: 2,
+        '3': 2,
+        d: 3,
+        '4': 3,
+      };
+      if (key in idxMap) {
+        e.preventDefault();
+        const chosenOpt = order[idxMap[key]];
+        if (chosenOpt) handleExamSelectOption(currentQ.id, chosenOpt);
+      }
+    };
+
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [
+    activeExam,
+    examQuestions,
+    confirmSubmitOpen,
+    pdfModal.open,
+    examGoNext,
+    examGoPrev,
+    toggleAutoNext,
+    handleExamSelectOption,
+  ]);
 
   const finalizeSubmit = useCallback(
     (isAuto = false) => {
@@ -224,7 +367,24 @@ export function ExamPage() {
               </div>
             </div>
 
-            <div className="flex items-center gap-3">
+            <div className="flex flex-wrap items-center gap-2.5">
+              <Button
+                size="sm"
+                variant={autoNext ? 'default' : 'outline'}
+                onClick={toggleAutoNext}
+                title="Bật/tắt tự động chuyển sang câu tiếp theo sau khi chọn đáp án (Phím N)"
+              >
+                <FastForward className="h-3.5 w-3.5" />
+                <span>Tự động next: {autoNext ? 'BẬT' : 'TẮT'}</span>
+                <kbd
+                  className={cn(
+                    'hidden rounded px-1 py-0.5 text-[10px] font-bold sm:inline-block',
+                    autoNext ? 'bg-white/20 text-white' : 'bg-muted text-muted-foreground'
+                  )}
+                >
+                  N
+                </kbd>
+              </Button>
               <div
                 className={cn(
                   'flex items-center gap-2 rounded-xl border px-3.5 py-2 text-base font-bold tabular-nums',
@@ -299,12 +459,7 @@ export function ExamPage() {
                   return (
                     <button
                       key={optId}
-                      onClick={() =>
-                        updateActiveExam((prev) => ({
-                          ...prev,
-                          answers: { ...prev.answers, [currentQ.id]: optId },
-                        }))
-                      }
+                      onClick={() => handleExamSelectOption(currentQ.id, optId)}
                       className={cn(
                         'flex items-start gap-3.5 rounded-2xl border-2 p-4 text-left transition-all',
                         chosen
@@ -323,6 +478,16 @@ export function ExamPage() {
                       <span className="flex-1 pt-0.5 text-sm leading-relaxed sm:text-[15px]">
                         {opt.text}
                       </span>
+                      <kbd
+                        className={cn(
+                          'mt-1 hidden h-6 min-w-6 shrink-0 items-center justify-center rounded-md border px-1.5 text-[11px] font-semibold sm:inline-flex',
+                          chosen
+                            ? 'border-blue-500/40 bg-blue-500/15 text-blue-600 dark:text-blue-300'
+                            : 'border-border bg-muted/70 text-muted-foreground'
+                        )}
+                      >
+                        {idx + 1}
+                      </kbd>
                     </button>
                   );
                 })}
@@ -332,28 +497,42 @@ export function ExamPage() {
                 <Button
                   variant="outline"
                   disabled={activeExam.currentIndex === 0}
-                  onClick={() =>
-                    updateActiveExam((prev) => ({
-                      ...prev,
-                      currentIndex: Math.max(0, prev.currentIndex - 1),
-                    }))
-                  }
+                  onClick={examGoPrev}
                 >
                   <ArrowLeft className="h-4 w-4" />
                   Câu trước
+                  <kbd className="ml-1 hidden rounded border border-border bg-muted px-1 text-[10px] text-muted-foreground sm:inline-block">
+                    ←
+                  </kbd>
                 </Button>
                 <Button
                   disabled={activeExam.currentIndex >= examQuestions.length - 1}
-                  onClick={() =>
-                    updateActiveExam((prev) => ({
-                      ...prev,
-                      currentIndex: Math.min(examQuestions.length - 1, prev.currentIndex + 1),
-                    }))
-                  }
+                  onClick={examGoNext}
                 >
                   Câu tiếp theo
                   <ArrowRight className="h-4 w-4" />
+                  <kbd className="ml-1 hidden rounded bg-white/20 px-1 text-[10px] text-white sm:inline-block">
+                    →
+                  </kbd>
                 </Button>
+              </div>
+
+              <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-[11px] text-muted-foreground">
+                <span>
+                  <kbd className="rounded border border-border bg-muted px-1.5 py-0.5 font-semibold">1–4</kbd>{' '}
+                  /{' '}
+                  <kbd className="rounded border border-border bg-muted px-1.5 py-0.5 font-semibold">A–D</kbd>{' '}
+                  chọn đáp án
+                </span>
+                <span>
+                  <kbd className="rounded border border-border bg-muted px-1.5 py-0.5 font-semibold">←</kbd>{' '}
+                  <kbd className="rounded border border-border bg-muted px-1.5 py-0.5 font-semibold">→</kbd>{' '}
+                  chuyển câu
+                </span>
+                <span>
+                  <kbd className="rounded border border-border bg-muted px-1.5 py-0.5 font-semibold">N</kbd>{' '}
+                  bật/tắt tự động next
+                </span>
               </div>
             </Card>
           )}
@@ -381,9 +560,10 @@ export function ExamPage() {
                 return (
                   <button
                     key={q.id}
-                    onClick={() =>
-                      updateActiveExam((prev) => ({ ...prev, currentIndex: idx }))
-                    }
+                    onClick={() => {
+                      clearAutoNextTimer();
+                      updateActiveExam((prev) => ({ ...prev, currentIndex: idx }));
+                    }}
                     className={cn(
                       'flex h-9 items-center justify-center rounded-lg border-2 text-xs font-bold transition-all',
                       stateClass,

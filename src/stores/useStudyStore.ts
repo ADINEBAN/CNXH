@@ -98,6 +98,7 @@ const DEFAULT_SETTINGS: StudySettings = {
   dailyMinutesGoal: 30,
   examDate: null,
   studentName: 'Azin',
+  autoNext: false,
 };
 
 const INITIAL_PERSISTED: StudyPersistedState = {
